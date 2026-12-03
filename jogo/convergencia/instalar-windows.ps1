@@ -136,14 +136,14 @@ try {
     if (-not (Test-Path $JavaGui)) { $JavaGui = $Java }
     $Stamp = [DateTime]::UtcNow.ToString('yyyy-MM-ddTHH:mm:ss.fffZ')
     $PackProfile = [PSCustomObject]@{
-        name='Convergencia 2.0'; type='custom'; created=$Stamp; lastUsed=$Stamp;
+        name='Convergencia 2.1'; type='custom'; created=$Stamp; lastUsed=$Stamp;
         lastVersionId="neoforge-$Version"; gameDir=$Root; javaDir=$JavaGui;
         javaArgs='-Xms1G -Xmx4G -XX:+UseG1GC'; icon='Crafting_Table'
     }
     $Profiles.profiles | Add-Member -MemberType NoteProperty -Name 'convergencia-2-0' -Value $PackProfile -Force
     Write-Utf8 $ProfilesPath ($Profiles | ConvertTo-Json -Depth 100)
     Write-Host ''
-    Write-Host 'Pronto! Abra o Minecraft Launcher e selecione Convergencia 2.0.'
+    Write-Host 'Pronto! Abra o Minecraft Launcher e selecione Convergencia 2.1.'
     Write-Host 'Objetivos: tecla L > Convergencia. RAM inicial: 4 GB.'
 } catch {
     Write-Host "Falha: $($_.Exception.Message)" -ForegroundColor Red

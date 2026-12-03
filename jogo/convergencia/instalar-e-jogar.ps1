@@ -1,7 +1,7 @@
 $ErrorActionPreference = 'Stop'
 $Root = Split-Path -Parent $PSScriptRoot
 [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
-$Agent = 'Mozilla/5.0 Convergencia/2.0'
+$Agent = 'Mozilla/5.0 Convergencia/2.1'
 
 function Get-CheckedFile($Url, $Path, $Hash, $Algorithm) {
     if ((Test-Path -LiteralPath $Path) -and ((Get-FileHash -LiteralPath $Path -Algorithm $Algorithm).Hash.ToLowerInvariant() -eq $Hash)) { return }
@@ -59,6 +59,7 @@ try {
     if ($NeedsInstall) { & (Join-Path $PSScriptRoot 'instalar-windows.ps1') }
     $Profiles = Get-Content $ProfilesFile -Raw -Encoding UTF8 | ConvertFrom-Json
     $Pack = $Profiles.profiles.'convergencia-2-0'
+    $Pack.name = 'Convergencia 2.1'
     $Ram = '4G'
     try { if ((Get-CimInstance Win32_ComputerSystem).TotalPhysicalMemory -ge 14GB) { $Ram = '5G' } } catch {}
     $Pack.javaArgs = "-Xms1G -Xmx$Ram -XX:+UseG1GC"
@@ -79,7 +80,7 @@ try {
                 $Writer.Write([byte]10); Write-NbtString $Writer ''
                 $Writer.Write([byte]9); Write-NbtString $Writer 'servers'
                 $Writer.Write([byte[]]@(10,0,0,0,1))
-                $Writer.Write([byte]8); Write-NbtString $Writer 'name'; Write-NbtString $Writer 'Convergencia 2.0'
+                $Writer.Write([byte]8); Write-NbtString $Writer 'name'; Write-NbtString $Writer 'Convergencia 2.1'
                 $Writer.Write([byte]8); Write-NbtString $Writer 'ip'; Write-NbtString $Writer $Server.endereco
                 $Writer.Write([byte[]]@(0,0))
                 [IO.File]::WriteAllBytes($ServersFile, $Memory.ToArray())
@@ -93,12 +94,12 @@ try {
         $Shortcut = $Shell.CreateShortcut((Join-Path $Desktop 'Convergencia.lnk'))
         $Shortcut.TargetPath = Join-Path (Split-Path -Parent $Root) 'JOGAR.bat'
         $Shortcut.WorkingDirectory = Split-Path -Parent $Root
-        $Shortcut.Description = 'Abrir Convergencia 2.0'
+        $Shortcut.Description = 'Abrir Convergencia 2.1'
         $Shortcut.Save()
     } catch { Write-Host 'Use JOGAR.bat para abrir novamente.' }
     Write-Host ''
     Write-Host 'PRONTO! Abrindo SKlauncher.'
-    Write-Host 'Entre na sua conta Microsoft, selecione Convergencia 2.0 e clique Jogar.'
+    Write-Host 'Entre na sua conta Microsoft, selecione Convergencia 2.1 e clique Jogar.'
     $Info = New-Object Diagnostics.ProcessStartInfo
     $Info.FileName = $Pack.javaDir
     $Info.Arguments = '-jar "' + $Launcher + '" --workDir "' + $Root + '"'

@@ -1,0 +1,9 @@
+CONVERGENCIA 2.1
+Minecraft 1.21.1 / NeoForge 21.1.268
+
+Adicionados: End Remastered, Target Dummy, When Dungeons Arise, Industrial Foregoing, SecurityCraft, RFTools Builder, PlayerRevive, Trapped!, SecretRooms, Golem Overhaul, Emotecraft, Create Hypertubes e Walkie-Talkie, com suas dependencias.
+
+92 arquivos JAR no cliente, incluindo bibliotecas. Extrair em uma pasta nova e abrir JOGAR.bat.
+O audio precisa de um tunel UDP publico; sua disponibilidade depende da hospedagem.
+
+Compatibilidade: o JAR oficial de When Dungeons Arise tem uma faixa de Minecraft incorreta. config/fml.toml aplica a excecao nativa do NeoForge apenas a essa dependencia; o JAR original foi preservado.

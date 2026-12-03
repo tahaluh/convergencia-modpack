@@ -4,9 +4,9 @@ Minecraft 1.21.1 | Industria, magia, animais e aventura
 COMO COMEÇAR
 1. Extraia o ZIP inteiro numa pasta, por exemplo Documentos\Convergencia.
 2. Abra JOGAR.bat. Não abra o arquivo de dentro do ZIP.
-3. Aguarde os downloads. Java, launcher, NeoForge e os 74 mods são preparados.
+3. Aguarde os downloads. Java, launcher, NeoForge e os 92 arquivos de mods e bibliotecas são preparados.
 4. No SKlauncher, entre na sua conta Microsoft com Minecraft Java.
-5. Selecione Convergencia 2.0 e clique Jogar.
+5. Selecione Convergencia 2.1 e clique Jogar.
 
 PARA JOGAR DE NOVO
 Abra JOGAR.bat ou o atalho Convergencia na área de trabalho.

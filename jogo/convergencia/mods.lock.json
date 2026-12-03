@@ -1,173 +1,1692 @@
 [
   {
-    "name": "Ad Astra",
-    "slug": "ad-astra",
-    "version": "1.16.26",
-    "filename": "adastra-1.21.1-1.16.26-neoforge.jar",
-    "sha512": "be346a4fa3dc9e26528b6eef597cff90d52e86c9fa46ab2069c41967e2a57338e6d5f780ff8e80a8823e3199049f1e4e8ca13ddfa5292b65df75e4ee16f71ddf",
-    "url": "https://cdn.modrinth.com/data/3ufwT9JF/versions/9pnKHdCG/adastra-1.21.1-1.16.26-neoforge.jar",
-    "page": "https://modrinth.com/mod/ad-astra",
-    "license": {
-      "id": "LicenseRef-Terrarium-Licence",
-      "name": "",
-      "url": "https://github.com/terrarium-earth/Ad-Astra/blob/1.19/LICENSE"
-    },
-    "source_url": "https://github.com/terrarium-earth/Ad-Astra",
-    "project_id": "3ufwT9JF",
-    "version_id": "9pnKHdCG"
-  },
-  {
-    "name": "AppleSkin",
-    "slug": "appleskin",
-    "version": "3.0.9+mc1.21",
-    "filename": "appleskin-neoforge-mc1.21-3.0.9.jar",
-    "sha512": "f4ea46273e407334b63e262e2555c9a8204f7b5e60f23f272fbaa83ad9e88800e0ee186aca840710df2dbe0a18b37758695fef2ae1a902c10b3706e3de772937",
-    "url": "https://cdn.modrinth.com/data/EsAfCjCV/versions/uAKA6Laj/appleskin-neoforge-mc1.21-3.0.9.jar",
-    "page": "https://modrinth.com/mod/appleskin",
-    "license": {
-      "id": "Unlicense",
-      "name": "The Unlicense",
-      "url": null
-    },
-    "source_url": "https://github.com/squeek502/AppleSkin",
-    "project_id": "EsAfCjCV",
-    "version_id": "uAKA6Laj"
-  },
-  {
-    "name": "Applied Energistics 2",
     "slug": "ae2",
+    "name": "Applied Energistics 2",
+    "project_id": "XxWD5pD3",
+    "version_id": "7Ac6mXbf",
     "version": "19.2.20",
-    "filename": "appliedenergistics2-19.2.20.jar",
-    "sha512": "5caab83d4f4134d0161f22307aaf642c6ba89756490a2170986b236efca9ce2b2aa95a1ba82d483227702369bc3cac7aaa4e45fec885059f8b5da4f0d30205b9",
-    "url": "https://cdn.modrinth.com/data/XxWD5pD3/versions/7Ac6mXbf/appliedenergistics2-19.2.20.jar",
-    "page": "https://modrinth.com/mod/ae2",
+    "client_side": "required",
+    "server_side": "required",
     "license": {
       "id": "LicenseRef-Multiple",
       "name": "",
       "url": "https://github.com/AppliedEnergistics/Applied-Energistics-2#license"
     },
     "source_url": "https://github.com/AppliedEnergistics/Applied-Energistics-2",
-    "project_id": "XxWD5pD3",
-    "version_id": "7Ac6mXbf"
+    "page": "https://modrinth.com/mod/ae2",
+    "filename": "appliedenergistics2-19.2.20.jar",
+    "sha512": "5caab83d4f4134d0161f22307aaf642c6ba89756490a2170986b236efca9ce2b2aa95a1ba82d483227702369bc3cac7aaa4e45fec885059f8b5da4f0d30205b9",
+    "url": "https://cdn.modrinth.com/data/XxWD5pD3/versions/7Ac6mXbf/appliedenergistics2-19.2.20.jar"
   },
   {
-    "name": "Architectury API",
-    "slug": "architectury-api",
-    "version": "13.0.12+neoforge",
-    "filename": "architectury-13.0.12-neoforge.jar",
-    "sha512": "286127f99708d1e2723e1dcc9104ebcab258f04db92040fc2394e5b7faf36d731ef3b84e592d94ec0d0f7f899eca84f806b1e012223da4894d4d8af5030ffe0f",
-    "url": "https://cdn.modrinth.com/data/lhGA9TYQ/versions/xGfBrBzj/architectury-13.0.12-neoforge.jar",
-    "page": "https://modrinth.com/mod/architectury-api",
+    "slug": "emi",
+    "name": "EMI",
+    "project_id": "fRiHVvU7",
+    "version_id": "5sIPA1To",
+    "version": "1.1.24+1.21.1+neoforge",
+    "client_side": "required",
+    "server_side": "optional",
     "license": {
-      "id": "LGPL-3.0-only",
-      "name": "GNU Lesser General Public License v3.0 only",
+      "id": "MIT",
+      "name": "MIT License",
       "url": null
     },
-    "source_url": "https://github.com/architectury/architectury",
-    "project_id": "lhGA9TYQ",
-    "version_id": "xGfBrBzj"
+    "source_url": "https://github.com/emilyploszaj/emi/",
+    "page": "https://modrinth.com/mod/emi",
+    "filename": "emi-1.1.24+1.21.1+neoforge.jar",
+    "sha512": "f4c45ed686fe617311d6debadcb6ace5963e66f8cfe0cfed398231f081f87407070efc7a73c8b695d158f1d87a97180737b9107a46771e77df2bc9a7dc715ebd",
+    "url": "https://cdn.modrinth.com/data/fRiHVvU7/versions/5sIPA1To/emi-1.1.24%2B1.21.1%2Bneoforge.jar"
   },
   {
-    "name": "Ars Nouveau",
+    "slug": "jei",
+    "name": "Just Enough Items (JEI)",
+    "project_id": "u6dRKJwZ",
+    "version_id": "iv3KiVkE",
+    "version": "19.64.0.455",
+    "client_side": "optional",
+    "server_side": "optional",
+    "license": {
+      "id": "MIT",
+      "name": "MIT License",
+      "url": null
+    },
+    "source_url": "https://github.com/mezz/JustEnoughItems",
+    "page": "https://modrinth.com/mod/jei",
+    "filename": "jei-1.21.1-neoforge-19.64.0.455.jar",
+    "sha512": "fdd02e57ce4dcf20b69860a5ace1b97d9a771486241179cf9edfe71e30c69bb4003b046d0cce8d8c4913b9689f1d8b04cf0542b0b04a6cf0b3b0465f3bb11702",
+    "url": "https://cdn.modrinth.com/data/u6dRKJwZ/versions/iv3KiVkE/jei-1.21.1-neoforge-19.64.0.455.jar"
+  },
+  {
+    "slug": "mekanism",
+    "name": "Mekanism",
+    "project_id": "Ce6I4WUE",
+    "version_id": "5KzzycBT",
+    "version": "10.7.19.85",
+    "client_side": "required",
+    "server_side": "required",
+    "license": {
+      "id": "MIT",
+      "name": "MIT License",
+      "url": null
+    },
+    "source_url": "https://github.com/mekanism/Mekanism",
+    "page": "https://modrinth.com/mod/mekanism",
+    "filename": "Mekanism-1.21.1-10.7.19.85.jar",
+    "sha512": "66745825330a98f3e4a5ea3a44aff8b00870f715c144edc38dd2f61b4240589600b58ae89efac3b54dbb5aa430b1059dac1a28fd71cac5cc9002bbeb5ba3f22b",
+    "url": "https://cdn.modrinth.com/data/Ce6I4WUE/versions/5KzzycBT/Mekanism-1.21.1-10.7.19.85.jar"
+  },
+  {
+    "slug": "mekanism-generators",
+    "name": "Mekanism Generators",
+    "project_id": "OFVYKsAk",
+    "version_id": "a6gl7srE",
+    "version": "10.7.19.85",
+    "client_side": "required",
+    "server_side": "required",
+    "license": {
+      "id": "MIT",
+      "name": "MIT License",
+      "url": null
+    },
+    "source_url": "https://github.com/mekanism/Mekanism",
+    "page": "https://modrinth.com/mod/mekanism-generators",
+    "filename": "MekanismGenerators-1.21.1-10.7.19.85.jar",
+    "sha512": "6c3d5b7ea2f67f43c3d169c97de2855a7085f38019cf426e015ccc8ca9bc4f66e96b1cdf4a9afdc92bef7b2e236f16c81415ed5e48736805d5961d29525316d6",
+    "url": "https://cdn.modrinth.com/data/OFVYKsAk/versions/a6gl7srE/MekanismGenerators-1.21.1-10.7.19.85.jar"
+  },
+  {
+    "slug": "create",
+    "name": "Create",
+    "project_id": "LNytGWDc",
+    "version_id": "UjX6dr61",
+    "version": "6.0.10+mc1.21.1",
+    "client_side": "optional",
+    "server_side": "required",
+    "license": {
+      "id": "LicenseRef-Create-Mod-License",
+      "name": "",
+      "url": "https://github.com/Creators-of-Create/Create/blob/HEAD/LICENSE.md"
+    },
+    "source_url": "https://github.com/Creators-of-Create/Create",
+    "page": "https://modrinth.com/mod/create",
+    "filename": "create-1.21.1-6.0.10.jar",
+    "sha512": "11cc8fc049d2f67f6548c7abfada6b82a3adb5c7ca410a742de04bbca76e03862c518721b88d806f6e6d768a4d68531fdb903a85859b25d1484d550cc7bafd4b",
+    "url": "https://cdn.modrinth.com/data/LNytGWDc/versions/UjX6dr61/create-1.21.1-6.0.10.jar"
+  },
+  {
     "slug": "ars-nouveau",
+    "name": "Ars Nouveau",
+    "project_id": "TKB6INcv",
+    "version_id": "QdnXYimH",
     "version": "5.14.0",
-    "filename": "ars_nouveau-1.21.1-5.14.0.jar",
-    "sha512": "b0b378a1178cd339f0278cce2352a950300738510efb3070b9c91cd3df420948fd35f7c6a0dfec5937cb1f39680bf744b1936928054e130cb99ec670c73bf62a",
-    "url": "https://cdn.modrinth.com/data/TKB6INcv/versions/QdnXYimH/ars_nouveau-1.21.1-5.14.0.jar",
-    "page": "https://modrinth.com/mod/ars-nouveau",
+    "client_side": "required",
+    "server_side": "required",
     "license": {
       "id": "LicenseRef-All-Rights-Reserved",
       "name": "",
       "url": null
     },
     "source_url": "https://github.com/baileyholl/Ars-Nouveau",
-    "project_id": "TKB6INcv",
-    "version_id": "QdnXYimH"
+    "page": "https://modrinth.com/mod/ars-nouveau",
+    "filename": "ars_nouveau-1.21.1-5.14.0.jar",
+    "sha512": "b0b378a1178cd339f0278cce2352a950300738510efb3070b9c91cd3df420948fd35f7c6a0dfec5937cb1f39680bf744b1936928054e130cb99ec670c73bf62a",
+    "url": "https://cdn.modrinth.com/data/TKB6INcv/versions/QdnXYimH/ars_nouveau-1.21.1-5.14.0.jar"
   },
   {
-    "name": "Artifacts",
+    "slug": "enchanted-witchcraft",
+    "name": "Enchanted: Witchcraft",
+    "project_id": "HsbpdVo9",
+    "version_id": "HCjdv5KS",
+    "version": "4.2.7",
+    "client_side": "required",
+    "server_side": "required",
+    "license": {
+      "id": "LicenseRef-All-Rights-Reserved",
+      "name": "",
+      "url": null
+    },
+    "source_url": "https://github.com/Favouriteless/Enchanted",
+    "page": "https://modrinth.com/mod/enchanted-witchcraft",
+    "filename": "enchanted-neoforge-1.21.1-4.2.7.jar",
+    "sha512": "6be310018a71f89c5cc2fc550c119278bdf11ab63d13763308e4b1769c8c0ce8c666990fb671abe6c367f464748a473d43d8f1e269fa14a04af125b8448718d2",
+    "url": "https://cdn.modrinth.com/data/HsbpdVo9/versions/HCjdv5KS/enchanted-neoforge-1.21.1-4.2.7.jar"
+  },
+  {
+    "slug": "aether",
+    "name": "The Aether",
+    "project_id": "YhmgMVyu",
+    "version_id": "K5X5qMwG",
+    "version": "1.21.1-1.5.10-neoforge",
+    "client_side": "required",
+    "server_side": "required",
+    "license": {
+      "id": "LicenseRef-Custom",
+      "name": "",
+      "url": "https://github.com/The-Aether-Team/The-Aether#scroll-license-information"
+    },
+    "source_url": "https://github.com/The-Aether-Team/The-Aether",
+    "page": "https://modrinth.com/mod/aether",
+    "filename": "aether-1.21.1-1.5.10-neoforge.jar",
+    "sha512": "4b004daed6d09362646e204f068dee28e80523e705e862778036c492775672071ca9cc95f9574a842f34d2e058b46138c6154c6a2f251dcdad7a8803907dad46",
+    "url": "https://cdn.modrinth.com/data/YhmgMVyu/versions/K5X5qMwG/aether-1.21.1-1.5.10-neoforge.jar"
+  },
+  {
+    "slug": "eternal-starlight",
+    "name": "Eternal Starlight",
+    "project_id": "XvcfUGfB",
+    "version_id": "nKBrKgEI",
+    "version": "0.9.2-hotfix+1.21.1-neoforge",
+    "client_side": "required",
+    "server_side": "required",
+    "license": {
+      "id": "MIT",
+      "name": "MIT License",
+      "url": null
+    },
+    "source_url": "https://github.com/LeoMinecraftModding/eternal-starlight/",
+    "page": "https://modrinth.com/mod/eternal-starlight",
+    "filename": "eternalstarlight-0.9.2-hotfix+1.21.1-neoforge.jar",
+    "sha512": "e83f24bf301f2103958ce2757cba3f7b3f9a4c9cbc3042940a504d287f77af8428acca253a64b92bbc89faab3d7aa924ac5bf7258c2a9aae8a05341b3b3a8e98",
+    "url": "https://cdn.modrinth.com/data/XvcfUGfB/versions/nKBrKgEI/eternalstarlight-0.9.2-hotfix%2B1.21.1-neoforge.jar"
+  },
+  {
+    "slug": "l_enders-cataclysm",
+    "name": "L_Ender's Cataclysm",
+    "project_id": "46KJle7n",
+    "version_id": "PsPYpoCC",
+    "version": "3.33",
+    "client_side": "required",
+    "server_side": "required",
+    "license": {
+      "id": "CC-BY-NC-ND-4.0",
+      "name": "Creative Commons Attribution Non Commercial No Derivatives 4.0 International",
+      "url": null
+    },
+    "source_url": "https://github.com/lender544/new1.20.1/tree/master",
+    "page": "https://modrinth.com/mod/l_enders-cataclysm",
+    "filename": "L_Ender's Cataclysm 1.21.1-3.33.jar",
+    "sha512": "289f6e8364a6e432f34803a47cff8381899a1df0fdc675170323b43fd1c09579b1320d8b4e0de5df65c609b738d450c13c89e240d6d79f607888da26b7724947",
+    "url": "https://cdn.modrinth.com/data/46KJle7n/versions/PsPYpoCC/L_Ender%27s%20Cataclysm%201.21.1-3.33.jar"
+  },
+  {
+    "slug": "exposure",
+    "name": "Exposure",
+    "project_id": "hB899VmG",
+    "version_id": "tjX0GpFW",
+    "version": "1.9.21",
+    "client_side": "required",
+    "server_side": "required",
+    "license": {
+      "id": "MIT",
+      "name": "MIT License",
+      "url": null
+    },
+    "source_url": "https://github.com/mortuusars/Exposure",
+    "page": "https://modrinth.com/mod/exposure",
+    "filename": "exposure-neoforge-1.21.1-1.9.21.jar",
+    "sha512": "920602f69d1b115956553a351538a0d75b48fc7a2df3a0c8c9c83b7f046d32a46c7b77ad530f9e4119d3b6e4ed405f76133aedbf3135e5ece12435e14a84fef4",
+    "url": "https://cdn.modrinth.com/data/hB899VmG/versions/tjX0GpFW/exposure-neoforge-1.21.1-1.9.21.jar"
+  },
+  {
+    "slug": "dmr",
+    "name": "Dragon Mounts Remastered",
+    "project_id": "DUx05jFK",
+    "version_id": "k5zQJ1Hr",
+    "version": "1.9.2",
+    "client_side": "required",
+    "server_side": "required",
+    "license": {
+      "id": "LicenseRef-PolyForm-Noncommercial-1.0.0",
+      "name": "",
+      "url": "https://github.com/Wyrmheart-Team/Dragon_Mounts_Remastered/blob/main/LICENSE"
+    },
+    "source_url": "https://github.com/Wyrmheart-Team/Dragon_Mounts_Remastered",
+    "page": "https://modrinth.com/mod/dmr",
+    "filename": "Dragon Mounts Remastered-1.21.1-1.9.2.jar",
+    "sha512": "90bd999d0378d24312a13bc0f44c45f9d756c5637684ddde688f0ba5ee5724f654eca11c19098c0b61b83374b88f9804283d10a3a38a5e36bfc91540f6b5c079",
+    "url": "https://cdn.modrinth.com/data/DUx05jFK/versions/k5zQJ1Hr/Dragon%20Mounts%20Remastered-1.21.1-1.9.2.jar"
+  },
+  {
+    "slug": "naturalist",
+    "name": "Naturalist",
+    "project_id": "F8BQNPWX",
+    "version_id": "9Yn8ig4c",
+    "version": "2.0.7+1.21.1-neoforge",
+    "client_side": "required",
+    "server_side": "required",
+    "license": {
+      "id": "LicenseRef-Custom",
+      "name": "",
+      "url": "https://github.com/starfish-studios/Naturalist/blob/1.19/LICENSE"
+    },
+    "source_url": null,
+    "page": "https://modrinth.com/mod/naturalist",
+    "filename": "naturalist-2.0.7-neoforge-1.21.1.jar",
+    "sha512": "5d56ec2d1e5f994c9b63cf7578e9ed1be2cd4f58a055503e32bdd90c80d9802af04d3f6e1eec08394180e196ce32b2c2e71df8ba19d918e77df1694c9007e7e1",
+    "url": "https://cdn.modrinth.com/data/F8BQNPWX/versions/9Yn8ig4c/naturalist-2.0.7-neoforge-1.21.1.jar"
+  },
+  {
+    "slug": "farmers-delight",
+    "name": "Farmer's Delight",
+    "project_id": "R2OftAxM",
+    "version_id": "XTVZDOol",
+    "version": "1.21.1-1.3.4",
+    "client_side": "required",
+    "server_side": "required",
+    "license": {
+      "id": "MIT",
+      "name": "MIT License",
+      "url": null
+    },
+    "source_url": "https://github.com/vectorwing/FarmersDelight",
+    "page": "https://modrinth.com/mod/farmers-delight",
+    "filename": "FarmersDelight-1.21.1-1.3.4.jar",
+    "sha512": "1f6f8796469f747cff36f477b4f589a3d69613882399f9ee7f86db36c7bca9aa4828731f43db15dc6c7f5a4c1bbe3d4092a232e8cef010b09cec0581848fda90",
+    "url": "https://cdn.modrinth.com/data/R2OftAxM/versions/XTVZDOol/FarmersDelight-1.21.1-1.3.4.jar"
+  },
+  {
+    "slug": "supplementaries",
+    "name": "Supplementaries",
+    "project_id": "fFEIiSDQ",
+    "version_id": "JuYIXjpy",
+    "version": "1.21.1-4.1.4",
+    "client_side": "required",
+    "server_side": "required",
+    "license": {
+      "id": "LicenseRef-Supplementaries-Team-License",
+      "name": "",
+      "url": "https://github.com/MehVahdJukaar/Supplementaries-Team-License/blob/main/LICENSE.md"
+    },
+    "source_url": "https://github.com/MehVahdJukaar/Supplementaries",
+    "page": "https://modrinth.com/mod/supplementaries",
+    "filename": "supplementaries-1.21.1-4.1.4-neoforge.jar",
+    "sha512": "13bee8c952bdcd3ad646da308b0b919be4bb35e19e33481cb9281d67279e63a638213a7064c0528709e4aceec2dea197ea360f0b4b83702e65b28f597bee7e96",
+    "url": "https://cdn.modrinth.com/data/fFEIiSDQ/versions/JuYIXjpy/supplementaries-1.21.1-4.1.4-neoforge.jar"
+  },
+  {
+    "slug": "storagedrawers",
+    "name": "Storage Drawers",
+    "project_id": "guitPqEi",
+    "version_id": "px0CCB06",
+    "version": "1.21.1-13.11.4",
+    "client_side": "required",
+    "server_side": "required",
+    "license": {
+      "id": "MIT",
+      "name": "MIT License",
+      "url": null
+    },
+    "source_url": "https://github.com/jaquadro/StorageDrawers",
+    "page": "https://modrinth.com/mod/storagedrawers",
+    "filename": "StorageDrawers-neoforge-1.21.1-13.11.4.jar",
+    "sha512": "df97b8b5053a902264a236a71e7585b78d9d48a0bce585033aa8b169896d775f6fda462cfc77431af79cc596ab356eb9642e0c69a205a46b02d4d6f7ab3e74e9",
+    "url": "https://cdn.modrinth.com/data/guitPqEi/versions/px0CCB06/StorageDrawers-neoforge-1.21.1-13.11.4.jar"
+  },
+  {
+    "slug": "sophisticated-backpacks",
+    "name": "Sophisticated Backpacks",
+    "project_id": "TyCTlI4b",
+    "version_id": "8YikAvYD",
+    "version": "1.21.1-3.26.23.2263",
+    "client_side": "required",
+    "server_side": "required",
+    "license": {
+      "id": "LicenseRef-All-Rights-Reserved",
+      "name": "",
+      "url": null
+    },
+    "source_url": "https://github.com/P3pp3rF1y/SophisticatedBackpacks",
+    "page": "https://modrinth.com/mod/sophisticated-backpacks",
+    "filename": "sophisticatedbackpacks-1.21.1-3.26.23.2263.jar",
+    "sha512": "827f9f09a645f21a12357729f43e1dd3629ab62c6413eac39bdea9f503a4fb1de4db9fc35dce64f74b0b6e5cdf2b7c8a5de46e66c30c75e35d3454947763a083",
+    "url": "https://cdn.modrinth.com/data/TyCTlI4b/versions/8YikAvYD/sophisticatedbackpacks-1.21.1-3.26.23.2263.jar"
+  },
+  {
+    "slug": "waystones",
+    "name": "Waystones",
+    "project_id": "LOpKHB2A",
+    "version_id": "sE6fMBGR",
+    "version": "21.1.47+neoforge-1.21.1",
+    "client_side": "required",
+    "server_side": "required",
+    "license": {
+      "id": "LicenseRef-All-Rights-Reserved",
+      "name": "",
+      "url": "https://mods.twelveiterations.com/permissions"
+    },
+    "source_url": "https://github.com/TwelveIterations/Waystones",
+    "page": "https://modrinth.com/mod/waystones",
+    "filename": "waystones-neoforge-1.21.1-21.1.47.jar",
+    "sha512": "24ee96445e68827b66d4e64e9670c6df4a635300afab7909a99764bf00182d1d0ea48808ae2d5041143dbad425662068f9ccdc55ad21bbdf9ed9e64f7c9e4d35",
+    "url": "https://cdn.modrinth.com/data/LOpKHB2A/versions/sE6fMBGR/waystones-neoforge-1.21.1-21.1.47.jar"
+  },
+  {
+    "slug": "lootr",
+    "name": "Lootr",
+    "project_id": "EltpO5cN",
+    "version_id": "SPOrIzX8",
+    "version": "1.21.1-1.11.38.127",
+    "client_side": "required",
+    "server_side": "required",
+    "license": {
+      "id": "LicenseRef-All-Rights-Reserved",
+      "name": "",
+      "url": null
+    },
+    "source_url": "https://github.com/noobanidus/lootr",
+    "page": "https://modrinth.com/mod/lootr",
+    "filename": "lootr-neoforge-1.21.1-1.11.38.127.jar",
+    "sha512": "7496051c1ba98f8801b8eb81773d1baec16166c3d2c5682476bd6f9433f794095099cea609fd5610525edb7c450b1bacd0011a31763e91c77c9a0034c8245ca3",
+    "url": "https://cdn.modrinth.com/data/EltpO5cN/versions/SPOrIzX8/lootr-neoforge-1.21.1-1.11.38.127.jar"
+  },
+  {
+    "slug": "xaeros-minimap",
+    "name": "Xaero's Minimap",
+    "project_id": "1bokaNcj",
+    "version_id": "irjR7dHk",
+    "version": "neoforge-1.21.1-26.6.0",
+    "client_side": "required",
+    "server_side": "optional",
+    "license": {
+      "id": "LicenseRef-All-Rights-Reserved",
+      "name": "",
+      "url": null
+    },
+    "source_url": null,
+    "page": "https://modrinth.com/mod/xaeros-minimap",
+    "filename": "xaerominimap-neoforge-1.21.1-26.6.0.jar",
+    "sha512": "d56b93ddb921285624b491d6a85aba23748bec9974867399c881c257eb25a746df92a735473adf3a6875e0928a56ff78245d5238eb9207b0e45c3fec20c896dc",
+    "url": "https://cdn.modrinth.com/data/1bokaNcj/versions/irjR7dHk/xaerominimap-neoforge-1.21.1-26.6.0.jar"
+  },
+  {
+    "slug": "xaeros-world-map",
+    "name": "Xaero's World Map",
+    "project_id": "NcUtCpym",
+    "version_id": "SnQ4SoDe",
+    "version": "neoforge-1.21.1-1.47.0",
+    "client_side": "required",
+    "server_side": "optional",
+    "license": {
+      "id": "LicenseRef-All-Rights-Reserved",
+      "name": "",
+      "url": null
+    },
+    "source_url": null,
+    "page": "https://modrinth.com/mod/xaeros-world-map",
+    "filename": "xaeroworldmap-neoforge-1.21.1-1.47.0.jar",
+    "sha512": "4d2d78bc85afa002f682ef344b7284cf1baa4903cc5a11cd1d7bd260ac63952580ae717bab47079540ead633cdd5d8e4fdf230dc99a68bcb7a269500e7dada13",
+    "url": "https://cdn.modrinth.com/data/NcUtCpym/versions/SnQ4SoDe/xaeroworldmap-neoforge-1.21.1-1.47.0.jar"
+  },
+  {
+    "slug": "sodium",
+    "name": "Sodium",
+    "project_id": "AANobbMI",
+    "version_id": "uMOpc5uV",
+    "version": "mc1.21.1-0.8.13-neoforge",
+    "client_side": "required",
+    "server_side": "unsupported",
+    "license": {
+      "id": "LicenseRef-Polyform-Shield-1.0.0",
+      "name": "",
+      "url": "https://github.com/CaffeineMC/sodium/blob/dev/LICENSE.md"
+    },
+    "source_url": "https://github.com/CaffeineMC/sodium",
+    "page": "https://modrinth.com/mod/sodium",
+    "filename": "sodium-neoforge-0.8.13+mc1.21.1.jar",
+    "sha512": "4f537696af95411e9daf15795fb5fcbc49913d488a96fa912fa8f1d7db408710995e8a1461190f3cd0f8217bf9e35e9539176592428ed587ca2d7aa84450a390",
+    "url": "https://cdn.modrinth.com/data/AANobbMI/versions/uMOpc5uV/sodium-neoforge-0.8.13%2Bmc1.21.1.jar"
+  },
+  {
+    "slug": "ferrite-core",
+    "name": "FerriteCore",
+    "project_id": "uXXizFIs",
+    "version_id": "x7kQWVju",
+    "version": "7.0.3-neoforge",
+    "client_side": "optional",
+    "server_side": "optional",
+    "license": {
+      "id": "MIT",
+      "name": "MIT License",
+      "url": null
+    },
+    "source_url": "https://github.com/malte0811/FerriteCore",
+    "page": "https://modrinth.com/mod/ferrite-core",
+    "filename": "ferritecore-7.0.3-neoforge.jar",
+    "sha512": "19af89a2075bb10a63884fa853ebf84b02c79dc3242430ecdad056fd764fdcde367a7303276b329df01b0736e2ef264c5d80c7dc92c6aebd244f556a230bb417",
+    "url": "https://cdn.modrinth.com/data/uXXizFIs/versions/x7kQWVju/ferritecore-7.0.3-neoforge.jar"
+  },
+  {
+    "slug": "modernfix",
+    "name": "ModernFix",
+    "project_id": "nmDcB62a",
+    "version_id": "bxqTIGhS",
+    "version": "5.28.0+mc1.21.1",
+    "client_side": "optional",
+    "server_side": "optional",
+    "license": {
+      "id": "LGPL-3.0-only",
+      "name": "GNU Lesser General Public License v3.0 only",
+      "url": null
+    },
+    "source_url": "https://github.com/embeddedt/ModernFix",
+    "page": "https://modrinth.com/mod/modernfix",
+    "filename": "modernfix-neoforge-5.28.0+mc1.21.1.jar",
+    "sha512": "360e6f10ca3c88c65d3a579a17990bb9a385221376948e69b07856f71400b283815b746b7e8c844a1cb53830a2bf34fb7d4f2f060fda46a8355f45b3a2b88d90",
+    "url": "https://cdn.modrinth.com/data/nmDcB62a/versions/bxqTIGhS/modernfix-neoforge-5.28.0%2Bmc1.21.1.jar"
+  },
+  {
+    "slug": "lithium",
+    "name": "Lithium",
+    "project_id": "gvQqBUqZ",
+    "version_id": "DDUrRVCA",
+    "version": "mc1.21.1-0.15.4-neoforge",
+    "client_side": "optional",
+    "server_side": "optional",
+    "license": {
+      "id": "LGPL-3.0-only",
+      "name": "GNU Lesser General Public License v3.0 only",
+      "url": null
+    },
+    "source_url": "https://github.com/caffeinemc/lithium-fabric",
+    "page": "https://modrinth.com/mod/lithium",
+    "filename": "lithium-neoforge-0.15.4+mc1.21.1.jar",
+    "sha512": "2735da2088b88a8bdcd4ad02a2b6fffbfd3925557cefd4fa54b5477dfb9e582ea7f521300c060f57dff1325dd21bff276b7333363ad3371ed6893e3de9eca9cd",
+    "url": "https://cdn.modrinth.com/data/gvQqBUqZ/versions/DDUrRVCA/lithium-neoforge-0.15.4%2Bmc1.21.1.jar"
+  },
+  {
+    "slug": "entityculling",
+    "name": "Entity Culling",
+    "project_id": "NNAgCjsB",
+    "version_id": "8uamSG2K",
+    "version": "1.12.2",
+    "client_side": "required",
+    "server_side": "unsupported",
+    "license": {
+      "id": "LicenseRef-tr7zw-Protective-License",
+      "name": "",
+      "url": "https://github.com/tr7zw/EntityCulling/blob/1.18/LICENSE-EntityCulling"
+    },
+    "source_url": "https://github.com/tr7zw/EntityCulling",
+    "page": "https://modrinth.com/mod/entityculling",
+    "filename": "entityculling-neoforge-1.12.2-mc1.21.1.jar",
+    "sha512": "03d7a4484f4d05ac8ec6dafdadac1de1b7be79580e3ccb5fadc7d04ca3285355826e5f5f9e5635543ad65197e4914d0c5f3702d4b8bdb6e0f43a752c9a8b43fa",
+    "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/8uamSG2K/entityculling-neoforge-1.12.2-mc1.21.1.jar"
+  },
+  {
+    "slug": "jade",
+    "name": "Jade 🔍",
+    "project_id": "nvQzSEkH",
+    "version_id": "eYz2YBGT",
+    "version": "15.10.6+neoforge",
+    "client_side": "optional",
+    "server_side": "optional",
+    "license": {
+      "id": "CC-BY-NC-SA-4.0",
+      "name": "Creative Commons Attribution Non Commercial Share Alike 4.0 International",
+      "url": null
+    },
+    "source_url": "https://github.com/Snownee/Jade",
+    "page": "https://modrinth.com/mod/jade",
+    "filename": "Jade-1.21.1-NeoForge-15.10.6.jar",
+    "sha512": "dad9755dce8d85d914fc4df2baa0211f13e5839a71c1925fdd01f69081a95e30a2934e6273f8b01f0169adebe7a9dae57a8d904de0c4cb36dc17369bb474f0f2",
+    "url": "https://cdn.modrinth.com/data/nvQzSEkH/versions/eYz2YBGT/Jade-1.21.1-NeoForge-15.10.6.jar"
+  },
+  {
+    "slug": "mouse-tweaks",
+    "name": "Mouse Tweaks",
+    "project_id": "aC3cM3Vq",
+    "version_id": "9I21YYxf",
+    "version": "1.21-2.26.1-neoforge",
+    "client_side": "required",
+    "server_side": "unsupported",
+    "license": {
+      "id": "BSD-3-Clause",
+      "name": "BSD 3-Clause \"New\" or \"Revised\" License",
+      "url": null
+    },
+    "source_url": "https://github.com/YaLTeR/MouseTweaks",
+    "page": "https://modrinth.com/mod/mouse-tweaks",
+    "filename": "MouseTweaks-neoforge-mc1.21-2.26.1.jar",
+    "sha512": "f95c0cc881211ee0442434976775e07aae40b4a2ba4e3a85455bc57ca9d3c991e239cd98374a8abd442dc9c378dcd9001e2caa1bf69991d424b5652dd7f3483b",
+    "url": "https://cdn.modrinth.com/data/aC3cM3Vq/versions/9I21YYxf/MouseTweaks-neoforge-mc1.21-2.26.1.jar"
+  },
+  {
+    "slug": "appleskin",
+    "name": "AppleSkin",
+    "project_id": "EsAfCjCV",
+    "version_id": "uAKA6Laj",
+    "version": "3.0.9+mc1.21",
+    "client_side": "optional",
+    "server_side": "optional",
+    "license": {
+      "id": "Unlicense",
+      "name": "The Unlicense",
+      "url": null
+    },
+    "source_url": "https://github.com/squeek502/AppleSkin",
+    "page": "https://modrinth.com/mod/appleskin",
+    "filename": "appleskin-neoforge-mc1.21-3.0.9.jar",
+    "sha512": "f4ea46273e407334b63e262e2555c9a8204f7b5e60f23f272fbaa83ad9e88800e0ee186aca840710df2dbe0a18b37758695fef2ae1a902c10b3706e3de772937",
+    "url": "https://cdn.modrinth.com/data/EsAfCjCV/versions/uAKA6Laj/appleskin-neoforge-mc1.21-3.0.9.jar"
+  },
+  {
+    "slug": "kubejs",
+    "name": "KubeJS",
+    "project_id": "umyGl7zF",
+    "version_id": "GDXCpKlp",
+    "version": "2101.7.2-build.381",
+    "client_side": "optional",
+    "server_side": "optional",
+    "license": {
+      "id": "LGPL-3.0-only",
+      "name": "GNU Lesser General Public License v3.0 only",
+      "url": null
+    },
+    "source_url": "https://github.com/KubeJS-Mods/KubeJS",
+    "page": "https://modrinth.com/mod/kubejs",
+    "filename": "kubejs-neoforge-2101.7.2-build.381.jar",
+    "sha512": "f8286f9f371d0c1fb2b37e56b1dbb359dcfc5a9064a7384cbf6722450f5b5a77f05f55688d7a338b500a6f49590d51e3d3541664dfc0296e50fe573a34e5a529",
+    "url": "https://cdn.modrinth.com/data/umyGl7zF/versions/GDXCpKlp/kubejs-neoforge-2101.7.2-build.381.jar"
+  },
+  {
+    "slug": "immersive-melodies",
+    "name": "Immersive Melodies",
+    "project_id": "TaSmHw8V",
+    "version_id": "otut4rwX",
+    "version": "0.8.5+1.21.1",
+    "client_side": "required",
+    "server_side": "required",
+    "license": {
+      "id": "GPL-3.0-only",
+      "name": "GNU General Public License v3.0 only",
+      "url": null
+    },
+    "source_url": "https://github.com/Luke100000/ImmersiveMelodies",
+    "page": "https://modrinth.com/mod/immersive-melodies",
+    "filename": "immersive_melodies-neoforge-0.8.5+1.21.1.jar",
+    "sha512": "8ebee2679d303ba08226deaad66f4d2a8e4020e3e24b0e449ff2dcc70cdb2cdc399508c44ce14b1ee6b00da043d03d5b9899a582914f18b0ce8b347071dbb3ef",
+    "url": "https://cdn.modrinth.com/data/TaSmHw8V/versions/otut4rwX/immersive_melodies-neoforge-0.8.5%2B1.21.1.jar"
+  },
+  {
     "slug": "artifacts",
+    "name": "Artifacts",
+    "project_id": "P0Mu4wcQ",
+    "version_id": "lMfuK0o7",
     "version": "13.2.5",
-    "filename": "artifacts-neoforge-13.2.5.jar",
-    "sha512": "9079bc8a22c237881b22b38027bbab2a8a2e685a1f49c1e1e0e5796f3e0a5509a130d73753c7b2980f12e4f00845f8e8c967ee969f1eadcd52139c2780afe09d",
-    "url": "https://cdn.modrinth.com/data/P0Mu4wcQ/versions/lMfuK0o7/artifacts-neoforge-13.2.5.jar",
-    "page": "https://modrinth.com/mod/artifacts",
+    "client_side": "required",
+    "server_side": "required",
     "license": {
       "id": "MIT",
       "name": "MIT License",
       "url": null
     },
     "source_url": "https://github.com/ochotonida/artifacts",
-    "project_id": "P0Mu4wcQ",
-    "version_id": "lMfuK0o7"
+    "page": "https://modrinth.com/mod/artifacts",
+    "filename": "artifacts-neoforge-13.2.5.jar",
+    "sha512": "9079bc8a22c237881b22b38027bbab2a8a2e685a1f49c1e1e0e5796f3e0a5509a130d73753c7b2980f12e4f00845f8e8c967ee969f1eadcd52139c2780afe09d",
+    "url": "https://cdn.modrinth.com/data/P0Mu4wcQ/versions/lMfuK0o7/artifacts-neoforge-13.2.5.jar"
   },
   {
-    "name": "AstikorCarts Redux",
-    "slug": "astikorcarts-redux",
-    "version": "1.2.4",
-    "filename": "astikorcartsredux-1.2.4.jar",
-    "sha512": "d6ecf33be5065cffdd449167396f538bd89bfd8a38d86957bab1551869aebd1c0263504eb06e27d3adb9d7f25698fe9f61bd64f1490c0f6fb8d1c62fb9f5aa25",
-    "url": "https://cdn.modrinth.com/data/mnLFouB0/versions/JtPCk233/astikorcartsredux-1.2.4.jar",
-    "page": "https://modrinth.com/mod/astikorcarts-redux",
+    "slug": "patchouli",
+    "name": "Patchouli",
+    "project_id": "nU0bVIaL",
+    "version_id": "BIogJv2D",
+    "version": "1.21.1-93-neoforge",
+    "client_side": "required",
+    "server_side": "required",
+    "license": {
+      "id": "CC-BY-NC-SA-3.0",
+      "name": "Creative Commons Attribution Non Commercial Share Alike 3.0 Unported",
+      "url": null
+    },
+    "source_url": "https://github.com/VazkiiMods/Patchouli/",
+    "page": "https://modrinth.com/mod/patchouli",
+    "filename": "Patchouli-1.21.1-93-NEOFORGE.jar",
+    "sha512": "0b5c172db9a6eeecb5ca44b359a83548c3a60be7ff313959acdfc1e5b8039736c18e57e947d435b52d06da31159d2d02ea36e5742668dbc826308a4c99e4039f",
+    "url": "https://cdn.modrinth.com/data/nU0bVIaL/versions/BIogJv2D/Patchouli-1.21.1-93-NEOFORGE.jar"
+  },
+  {
+    "slug": "carry-on",
+    "name": "Carry On",
+    "project_id": "joEfVgkn",
+    "version_id": "PV8oLZ1q",
+    "version": "2.2.6",
+    "client_side": "required",
+    "server_side": "required",
+    "license": {
+      "id": "LGPL-3.0-only",
+      "name": "GNU Lesser General Public License v3.0 only",
+      "url": null
+    },
+    "source_url": "https://github.com/Tschipp/CarryOn",
+    "page": "https://modrinth.com/mod/carry-on",
+    "filename": "carryon-neoforge-1.21.1-2.2.6.13.jar",
+    "sha512": "e097b11d6f14e0957bab6c0276b81542e786cb86b9c31d9f25975f8c9fb04a734188b8790683298bbc5c695dc3de7d6e947616a20ad26d4a728a3beb0bb78667",
+    "url": "https://cdn.modrinth.com/data/joEfVgkn/versions/PV8oLZ1q/carryon-neoforge-1.21.1-2.2.6.13.jar"
+  },
+  {
+    "slug": "createaddition",
+    "name": "Create Crafts & Additions",
+    "project_id": "kU1G12Nn",
+    "version_id": "hsjVajlP",
+    "version": "neoforge-1.21.1-1.7.2",
+    "client_side": "required",
+    "server_side": "required",
     "license": {
       "id": "MIT",
       "name": "MIT License",
-      "url": null
+      "url": "https://tldrlegal.com/license/mit-license"
     },
-    "source_url": "https://github.com/jusipat/astikor-carts-redux",
-    "project_id": "mnLFouB0",
-    "version_id": "JtPCk233"
+    "source_url": "https://github.com/mrh0/createaddition",
+    "page": "https://modrinth.com/mod/createaddition",
+    "filename": "createaddition-1.7.2.jar",
+    "sha512": "f3a3ddb5600189da818fc71ea659d17f0d1097c5ad664433eed400b3ecc67d0f9305b348e5b7c5fd872d7a6e51330c7158b3181e77192c576c205a74dd0298ff",
+    "url": "https://cdn.modrinth.com/data/kU1G12Nn/versions/hsjVajlP/createaddition-1.7.2.jar"
   },
   {
-    "name": "Balm",
-    "slug": "balm",
-    "version": "21.0.67+neoforge-1.21.1",
-    "filename": "balm-neoforge-1.21.1-21.0.67.jar",
-    "sha512": "ad4f4df829b1195446486df818c2c1f0bf6738cb1b30cfdbf9eae4855ce62a66b00f2dc5e0a87409f25ce4eba9bd5c94e1b10d1940af451d5ef7dd7f4b3d8ebd",
-    "url": "https://cdn.modrinth.com/data/MBAkmtvl/versions/gMedgtzL/balm-neoforge-1.21.1-21.0.67.jar",
-    "page": "https://modrinth.com/mod/balm",
+    "slug": "comforts",
+    "name": "Comforts",
+    "project_id": "SaCpeal4",
+    "version_id": "3kpPjcTc",
+    "version": "9.0.5+1.21.1",
+    "client_side": "required",
+    "server_side": "required",
     "license": {
-      "id": "LicenseRef-All-Rights-Reserved",
+      "id": "LGPL-3.0-or-later",
+      "name": "GNU Lesser General Public License v3.0 or later",
+      "url": null
+    },
+    "source_url": "https://github.com/illusivesoulworks/comforts",
+    "page": "https://modrinth.com/mod/comforts",
+    "filename": "comforts-neoforge-9.0.5+1.21.1.jar",
+    "sha512": "e9de2952545e9e773a6e78fc501e8cd231ea19750c30404355b71df9928eb5bd0921a4429aeca9d0fa10e67717f77fcf7a2aae117ac953b8f7de246b0ad685e4",
+    "url": "https://cdn.modrinth.com/data/SaCpeal4/versions/3kpPjcTc/comforts-neoforge-9.0.5%2B1.21.1.jar"
+  },
+  {
+    "slug": "grappling-hook-mod",
+    "name": "Grappling Hook Mod",
+    "project_id": "hGWjTxOA",
+    "version_id": "a6eWmkUI",
+    "version": "1.21.1-v13",
+    "client_side": "required",
+    "server_side": "required",
+    "license": {
+      "id": "GPL-3.0-only",
+      "name": "GNU General Public License v3.0 only",
+      "url": null
+    },
+    "source_url": "https://github.com/yyon/grapplemod",
+    "page": "https://modrinth.com/mod/grappling-hook-mod",
+    "filename": "grapplemod-neoforge-1.21.1-1.21.1-v13.jar",
+    "sha512": "58873ffdabf55172ec634b3e403b9532a28e1756d2482dd1ab85c4ff27ebc821c5ccad2d61834cae1de77a966ce2fc001b4ad70ea5da74f6a848ebc225063c16",
+    "url": "https://cdn.modrinth.com/data/hGWjTxOA/versions/a6eWmkUI/grapplemod-neoforge-1.21.1-1.21.1-v13.jar"
+  },
+  {
+    "slug": "cc-tweaked",
+    "name": "CC: Tweaked",
+    "project_id": "gu7yAYhd",
+    "version_id": "2jhB1Ii4",
+    "version": "1.122.0",
+    "client_side": "required",
+    "server_side": "required",
+    "license": {
+      "id": "LicenseRef-CCPL",
       "name": "",
-      "url": "https://mods.twelveiterations.com/permissions"
+      "url": "https://github.com/cc-tweaked/CC-Tweaked/blob/mc-1.16.x/LICENSE"
     },
-    "source_url": "https://github.com/TwelveIterations/Balm",
-    "project_id": "MBAkmtvl",
-    "version_id": "gMedgtzL"
+    "source_url": "https://github.com/cc-tweaked/CC-Tweaked/",
+    "page": "https://modrinth.com/mod/cc-tweaked",
+    "filename": "cc-tweaked-1.21.1-forge-1.122.0.jar",
+    "sha512": "a111e0afd652843051017149517e8d3b24c17264a8484b50958a9ce108a83991c281e5080c7ae4ad56451b87eb16df52874bfef784ec8b4270d2c57e2d0b84e1",
+    "url": "https://cdn.modrinth.com/data/gu7yAYhd/versions/2jhB1Ii4/cc-tweaked-1.21.1-forge-1.122.0.jar"
   },
   {
-    "name": "Better Advanced Tooltips",
-    "slug": "better-advanced-tooltips",
-    "version": "2101.1.0-build.5",
-    "filename": "better-advanced-tooltips-2101.1.0-build.5.jar",
-    "sha512": "05b5cdad948d1735eab7a67a16aaf32814678c392014ec2ada61b8341c0ed1c1ac181cab1de9da3f2c4632592f4a1a5db254bd0543e6778897c8ccd260894142",
-    "url": "https://cdn.modrinth.com/data/iHLDc0eo/versions/uPFbnD32/better-advanced-tooltips-2101.1.0-build.5.jar",
-    "page": "https://modrinth.com/mod/better-advanced-tooltips",
-    "license": {
-      "id": "MIT",
-      "name": "MIT License",
-      "url": null
-    },
-    "source_url": "https://github.com/latvian-dev/better-advanced-tooltips",
-    "project_id": "iHLDc0eo",
-    "version_id": "uPFbnD32"
-  },
-  {
-    "name": "Brewin' And Chewin'",
     "slug": "brewin-and-chewin",
+    "name": "Brewin' And Chewin'",
+    "project_id": "hIu9KJTT",
+    "version_id": "MbcR48Ou",
     "version": "4.5.0+1.21.1-neoforge",
-    "filename": "BrewinAndChewin-neoforge-4.5.0+1.21.1.jar",
-    "sha512": "2d4d264564d12784f5425177fb1b88b5ec0d1672c0957d6a78eb1e12ffa5e0e31a7f85f8beb9c02df0489043f5d2ae5889fc3f589e8e5f8ee7971a458ba0f34d",
-    "url": "https://cdn.modrinth.com/data/hIu9KJTT/versions/MbcR48Ou/BrewinAndChewin-neoforge-4.5.0%2B1.21.1.jar",
-    "page": "https://modrinth.com/mod/brewin-and-chewin",
+    "client_side": "required",
+    "server_side": "required",
     "license": {
       "id": "LicenseRef-All-Rights-Reserved",
       "name": "",
       "url": null
     },
     "source_url": "https://github.com/Monad-Modding/BrewinAndChewin",
-    "project_id": "hIu9KJTT",
-    "version_id": "MbcR48Ou"
+    "page": "https://modrinth.com/mod/brewin-and-chewin",
+    "filename": "BrewinAndChewin-neoforge-4.5.0+1.21.1.jar",
+    "sha512": "2d4d264564d12784f5425177fb1b88b5ec0d1672c0957d6a78eb1e12ffa5e0e31a7f85f8beb9c02df0489043f5d2ae5889fc3f589e8e5f8ee7971a458ba0f34d",
+    "url": "https://cdn.modrinth.com/data/hIu9KJTT/versions/MbcR48Ou/BrewinAndChewin-neoforge-4.5.0%2B1.21.1.jar"
+  },
+  {
+    "slug": "joy-of-painting",
+    "name": "Joy of Painting",
+    "project_id": "YOs4tZea",
+    "version_id": "73U02HbA",
+    "version": "1.21.1-2.0.1",
+    "client_side": "required",
+    "server_side": "required",
+    "license": {
+      "id": "GPL-3.0-or-later",
+      "name": "GNU General Public License v3.0 or later",
+      "url": null
+    },
+    "source_url": "https://github.com/ercanserteli/xercamods",
+    "page": "https://modrinth.com/mod/joy-of-painting",
+    "filename": "xercapaint-neoforge-1.21.1-2.0.1.jar",
+    "sha512": "a79e8f5af0a744492a09e1be417a76f4d4a03786b80d9b9fad298480c09a443a2a1ac54826d42fa8d6b5d1c4b4edc8dc227ba2aa642e7ffb3993bbfbf99c971a",
+    "url": "https://cdn.modrinth.com/data/YOs4tZea/versions/73U02HbA/xercapaint-neoforge-1.21.1-2.0.1.jar"
+  },
+  {
+    "slug": "ad-astra",
+    "name": "Ad Astra",
+    "project_id": "3ufwT9JF",
+    "version_id": "9pnKHdCG",
+    "version": "1.16.26",
+    "client_side": "required",
+    "server_side": "required",
+    "license": {
+      "id": "LicenseRef-Terrarium-Licence",
+      "name": "",
+      "url": "https://github.com/terrarium-earth/Ad-Astra/blob/1.19/LICENSE"
+    },
+    "source_url": "https://github.com/terrarium-earth/Ad-Astra",
+    "page": "https://modrinth.com/mod/ad-astra",
+    "filename": "adastra-1.21.1-1.16.26-neoforge.jar",
+    "sha512": "be346a4fa3dc9e26528b6eef597cff90d52e86c9fa46ab2069c41967e2a57338e6d5f780ff8e80a8823e3199049f1e4e8ca13ddfa5292b65df75e4ee16f71ddf",
+    "url": "https://cdn.modrinth.com/data/3ufwT9JF/versions/9pnKHdCG/adastra-1.21.1-1.16.26-neoforge.jar"
+  },
+  {
+    "slug": "doggy-talents-next",
+    "name": "Doggy Talents Next",
+    "project_id": "oXgmplvv",
+    "version_id": "q5rkuGXe",
+    "version": "1.19.3",
+    "client_side": "required",
+    "server_side": "required",
+    "license": {
+      "id": "LGPL-3.0-only",
+      "name": "GNU Lesser General Public License v3.0 only",
+      "url": "https://www.gnu.org/licenses/lgpl-3.0"
+    },
+    "source_url": "https://github.com/DashieDev/DoggyTalentsNext",
+    "page": "https://modrinth.com/mod/doggy-talents-next",
+    "filename": "DoggyTalentsNext-1.21.1-1.19.3.jar",
+    "sha512": "f0a8b5bdf59fc03af7341d77af39987a024c45df1ed40692c051fdc571b26ec2093d5ecea34089670bb62fd4af84b6edd4592d76e85cc38e709ba4c699e60256",
+    "url": "https://cdn.modrinth.com/data/oXgmplvv/versions/q5rkuGXe/DoggyTalentsNext-1.21.1-1.19.3.jar"
+  },
+  {
+    "slug": "remorphed",
+    "name": "ReMorphed | Identity-style Morphing, Rebuilt",
+    "project_id": "8aeV5uJW",
+    "version_id": "JcEPAMP3",
+    "version": "1.21-neoforge-4.2",
+    "client_side": "required",
+    "server_side": "required",
+    "license": {
+      "id": "LGPL-3.0-or-later",
+      "name": "GNU Lesser General Public License v3.0 or later",
+      "url": "https://github.com/ToCraft/Remorphed/blob/1.20.2/LICENSE.md"
+    },
+    "source_url": "https://github.com/ToCraft/Remorphed",
+    "page": "https://modrinth.com/mod/remorphed",
+    "filename": "remorphed-4.2.jar",
+    "sha512": "0283d0144fbaf33986053255fdf41aab7f1c3f239b0a5d29ef57838e9dd781e5d378b47d88e0aec69e446997f6df8a0065881f7cab62d98cb1a7a6ba6d2cc4fe",
+    "url": "https://cdn.modrinth.com/data/8aeV5uJW/versions/JcEPAMP3/remorphed-4.2.jar"
+  },
+  {
+    "slug": "ribbits",
+    "name": "Ribbits",
+    "project_id": "8YcE8y4T",
+    "version_id": "XrUKaWrw",
+    "version": "4.1.6",
+    "client_side": "required",
+    "server_side": "required",
+    "license": {
+      "id": "LGPL-3.0-only",
+      "name": "GNU Lesser General Public License v3.0 only",
+      "url": null
+    },
+    "source_url": "https://github.com/yungnickyoung/Ribbits",
+    "page": "https://modrinth.com/mod/ribbits",
+    "filename": "Ribbits-1.21.1-NeoForge-4.1.6.jar",
+    "sha512": "5e78b0d63757d5904b96e0c4565d56832ca42b1cbba939b98101f848f618cfcda94d5aeadeacb0faff85bdd05fb071f2df551a42c3e7d0e3a2564adbec227931",
+    "url": "https://cdn.modrinth.com/data/8YcE8y4T/versions/XrUKaWrw/Ribbits-1.21.1-NeoForge-4.1.6.jar"
+  },
+  {
+    "slug": "astikorcarts-redux",
+    "name": "AstikorCarts Redux",
+    "project_id": "mnLFouB0",
+    "version_id": "JtPCk233",
+    "version": "1.2.4",
+    "client_side": "required",
+    "server_side": "required",
+    "license": {
+      "id": "MIT",
+      "name": "MIT License",
+      "url": null
+    },
+    "source_url": "https://github.com/jusipat/astikor-carts-redux",
+    "page": "https://modrinth.com/mod/astikorcarts-redux",
+    "filename": "astikorcartsredux-1.2.4.jar",
+    "sha512": "d6ecf33be5065cffdd449167396f538bd89bfd8a38d86957bab1551869aebd1c0263504eb06e27d3adb9d7f25698fe9f61bd64f1490c0f6fb8d1c62fb9f5aa25",
+    "url": "https://cdn.modrinth.com/data/mnLFouB0/versions/JtPCk233/astikorcartsredux-1.2.4.jar"
+  },
+  {
+    "slug": "critters-and-companions",
+    "name": "Critters and Companions",
+    "project_id": "Yd4wb5wZ",
+    "version_id": "aeDUpTJS",
+    "version": "2.7.0",
+    "client_side": "required",
+    "server_side": "required",
+    "license": {
+      "id": "LicenseRef-All-Rights-Reserved",
+      "name": "",
+      "url": null
+    },
+    "source_url": "https://github.com/bonsaistudi0s/CrittersAndCompanions",
+    "page": "https://modrinth.com/mod/critters-and-companions",
+    "filename": "crittersandcompanions-neoforge-1.21.1-2.7.0.jar",
+    "sha512": "f93bb48b07122d1c93cd931169752814c46f2ed964da987ab5ce654e8f70242c57265c3853bbb357f5fd95c412e775bf7b9a2abeb2a2a0858eae95c8d8ba451d",
+    "url": "https://cdn.modrinth.com/data/Yd4wb5wZ/versions/aeDUpTJS/crittersandcompanions-neoforge-1.21.1-2.7.0.jar"
+  },
+  {
+    "slug": "paragliders",
+    "name": "Paragliders",
+    "project_id": "esqWA0aQ",
+    "version_id": "tkTruHIA",
+    "version": "21.1.5",
+    "client_side": "required",
+    "server_side": "required",
+    "license": {
+      "id": "GPL-3.0-or-later",
+      "name": "GNU General Public License v3.0 or later",
+      "url": null
+    },
+    "source_url": "https://github.com/Tictim/Paraglider",
+    "page": "https://modrinth.com/mod/paragliders",
+    "filename": "Paraglider-neoforge-21.1.5.jar",
+    "sha512": "b2d986b5eb21b12ad59b0b4ac3f4ac00457562031064eada7870c023f22ba06b57712d67a0a11e4914ad4ebba51860ee37060b8b20baee1efa16738f97802434",
+    "url": "https://cdn.modrinth.com/data/esqWA0aQ/versions/tkTruHIA/Paraglider-neoforge-21.1.5.jar"
+  },
+  {
+    "slug": "simple-voice-chat",
+    "name": "Simple Voice Chat",
+    "project_id": "9eGKb6K1",
+    "version_id": "2s7zUspF",
+    "version": "neoforge-1.21.1-2.6.22",
+    "client_side": "optional",
+    "server_side": "optional",
+    "license": {
+      "id": "LicenseRef-All-Rights-Reserved",
+      "name": "",
+      "url": null
+    },
+    "source_url": "https://github.com/henkelmax/simple-voice-chat",
+    "page": "https://modrinth.com/mod/simple-voice-chat",
+    "filename": "voicechat-neoforge-1.21.1-2.6.22.jar",
+    "sha512": "309e3b18e299b2bccf9128dbb05c2603a9860f7cd68858d23f8fdb8265ea85ec7fb1655c95b87c0a9522ae1fd6380b26e4a4c31207f9c7af80870fcc6207abad",
+    "url": "https://cdn.modrinth.com/data/9eGKb6K1/versions/2s7zUspF/voicechat-neoforge-1.21.1-2.6.22.jar"
+  },
+  {
+    "slug": "open-parties-and-claims",
+    "name": "Open Parties and Claims",
+    "project_id": "gF3BGWvG",
+    "version_id": "ZekDWLzZ",
+    "version": "neoforge-1.21.1-0.34.1",
+    "client_side": "optional",
+    "server_side": "required",
+    "license": {
+      "id": "LGPL-3.0-only",
+      "name": "GNU Lesser General Public License v3.0 only",
+      "url": null
+    },
+    "source_url": "https://github.com/thexaero/open-parties-and-claims",
+    "page": "https://modrinth.com/mod/open-parties-and-claims",
+    "filename": "open-parties-and-claims-neoforge-1.21.1-0.34.1.jar",
+    "sha512": "cb43838600b6dd2532ae6ca989aa78e698ba838103e39f38dd9a26b805b52a30c15b13c60206861c3b335bdc35edd37ea7d2d7fe98dc829e277534883abe126f",
+    "url": "https://cdn.modrinth.com/data/gF3BGWvG/versions/ZekDWLzZ/open-parties-and-claims-neoforge-1.21.1-0.34.1.jar"
+  },
+  {
+    "slug": "guideme",
+    "name": "GuideME",
+    "project_id": "Ck4E7v7R",
+    "version_id": "QeYKsstN",
+    "version": "21.1.22",
+    "client_side": "required",
+    "server_side": "required",
+    "license": {
+      "id": "LicenseRef-Multiple-OSS-Licenses",
+      "name": "",
+      "url": "https://github.com/AppliedEnergistics/GuideME/blob/main/LICENSE.MD"
+    },
+    "source_url": "https://github.com/AppliedEnergistics/GuideME/",
+    "page": "https://modrinth.com/mod/guideme",
+    "filename": "guideme-21.1.22.jar",
+    "sha512": "2a7b29143c1bef18375f221c337c6e744d04b79bc3cc10cadac46b7d6bb217ad78c51a3c33cd802b221cc7b38ff04a3f7064bd63d292e53bf9f3e09047eeda24",
+    "url": "https://cdn.modrinth.com/data/Ck4E7v7R/versions/QeYKsstN/guideme-21.1.22.jar"
+  },
+  {
+    "slug": "mezzconfig",
+    "name": "MezzConfig",
+    "project_id": "7tEfOcA7",
+    "version_id": "V6oWFnxW",
+    "version": "0.7.1",
+    "client_side": "optional",
+    "server_side": "optional",
+    "license": {
+      "id": "MIT",
+      "name": "MIT License",
+      "url": null
+    },
+    "source_url": "https://github.com/mezz/MezzConfig",
+    "page": "https://modrinth.com/mod/mezzconfig",
+    "filename": "mezz_config-1.21.1-neoforge-0.7.1-standalone.jar",
+    "sha512": "e3576344d96b4734d35c7ceb969020ef728a666b771fb6da0465d08d940daff3c48352f6f3ca989edbe7fff57737d2fea4621f6422e858f95efe9fa70b46dfb2",
+    "url": "https://cdn.modrinth.com/data/7tEfOcA7/versions/V6oWFnxW/mezz_config-1.21.1-neoforge-0.7.1-standalone.jar"
+  },
+  {
+    "slug": "stateobserver",
+    "name": "StateObserver",
+    "project_id": "D1lhcTKz",
+    "version_id": "UBLIkKTR",
+    "version": "1.6.4",
+    "client_side": "required",
+    "server_side": "required",
+    "license": {
+      "id": "LGPL-3.0-or-later",
+      "name": "GNU Lesser General Public License v3.0 or later",
+      "url": null
+    },
+    "source_url": "https://github.com/Favouriteless/StateObserver",
+    "page": "https://modrinth.com/mod/stateobserver",
+    "filename": "stateobserver-neoforge-1.21.1-1.6.4.jar",
+    "sha512": "3a10dc4be8639e8fa484f0f974bed7d01d9aef0d60d588390f32313940caff7f57fccf1a32ec5822953da26e40c0b82aeeaa79c9aa71463b8f826c4e26f9f983",
+    "url": "https://cdn.modrinth.com/data/D1lhcTKz/versions/UBLIkKTR/stateobserver-neoforge-1.21.1-1.6.4.jar"
+  },
+  {
+    "slug": "modopedia",
+    "name": "Modopedia",
+    "project_id": "SYrakyVL",
+    "version_id": "VlvXeRGz",
+    "version": "1.1.11",
+    "client_side": "required",
+    "server_side": "required",
+    "license": {
+      "id": "MIT",
+      "name": "MIT License",
+      "url": null
+    },
+    "source_url": "https://github.com/Favouriteless/Modopedia",
+    "page": "https://modrinth.com/mod/modopedia",
+    "filename": "modopedia-neoforge-1.21.1-1.1.11.jar",
+    "sha512": "9bec55e25a6efeae2aea3b6eed754815a3e2f4f84b62e1f15e453fca849451996fb70e4e75dac09ca55b97b9898ad73ab980237e9cd051f67ee045a305db57e7",
+    "url": "https://cdn.modrinth.com/data/SYrakyVL/versions/VlvXeRGz/modopedia-neoforge-1.21.1-1.1.11.jar"
+  },
+  {
+    "slug": "geckolib",
+    "name": "Geckolib",
+    "project_id": "8BmcQJ2H",
+    "version_id": "k7D9pAsm",
+    "version": "4.9.6",
+    "client_side": "required",
+    "server_side": "optional",
+    "license": {
+      "id": "MIT",
+      "name": "MIT License",
+      "url": null
+    },
+    "source_url": "https://github.com/bernie-g/geckolib",
+    "page": "https://modrinth.com/mod/geckolib",
+    "filename": "geckolib-neoforge-1.21.1-4.9.6.jar",
+    "sha512": "71c0a40068fcaeae30d22aae098de107a50d3584aac38f38e0479bd299e7bc1529c8bbdcf1176a7b92ed95fb841e636f07afeb41ab205a5e9ee857231409cf33",
+    "url": "https://cdn.modrinth.com/data/8BmcQJ2H/versions/k7D9pAsm/geckolib-neoforge-1.21.1-4.9.6.jar"
+  },
+  {
+    "slug": "owo-lib",
+    "name": "oωo (owo-lib)",
+    "project_id": "ccKDOlHs",
+    "version_id": "wbdHEItB",
+    "version": "0.12.15.6-beta.1+1.21",
+    "client_side": "required",
+    "server_side": "required",
+    "license": {
+      "id": "MIT",
+      "name": "MIT License",
+      "url": null
+    },
+    "source_url": "https://github.com/glisco03/owo-lib",
+    "page": "https://modrinth.com/mod/owo-lib",
+    "filename": "owo-lib-neoforge-0.12.15.6-beta.1+1.21.jar",
+    "sha512": "fc843ef350c4af6748d9fd6ecd3c28f96262cf46d46a8329029f49ea4f9eb87238113a8a415e8bba2c4f346c718bf450194f6f5823dfbf1ae7312529a81c3e5c",
+    "url": "https://cdn.modrinth.com/data/ccKDOlHs/versions/wbdHEItB/owo-lib-neoforge-0.12.15.6-beta.1%2B1.21.jar"
+  },
+  {
+    "slug": "lionfish-api",
+    "name": "Lionfish-API",
+    "project_id": "FoVacERa",
+    "version_id": "fTRMVgyZ",
+    "version": "3.1",
+    "client_side": "required",
+    "server_side": "required",
+    "license": {
+      "id": "LGPL-3.0-only",
+      "name": "GNU Lesser General Public License v3.0 only",
+      "url": null
+    },
+    "source_url": "https://github.com/lender544/Lionfish-API",
+    "page": "https://modrinth.com/mod/lionfish-api",
+    "filename": "lionfishapi-3.1.jar",
+    "sha512": "fdd90f19d0424c3a837111291d6ac1547d62cbcedd43b74d3a8946912f9c5212a5ea239a6969eccf678289bcb77cbb9a937db01fdaf60e57826f9a99893d19cb",
+    "url": "https://cdn.modrinth.com/data/FoVacERa/versions/fTRMVgyZ/lionfishapi-3.1.jar"
+  },
+  {
+    "slug": "curios",
+    "name": "Curios API",
+    "project_id": "vvuO3ImH",
+    "version_id": "8lywiRts",
+    "version": "9.6.1+1.21.1",
+    "client_side": "required",
+    "server_side": "required",
+    "license": {
+      "id": "LGPL-3.0-or-later",
+      "name": "GNU Lesser General Public License v3.0 or later",
+      "url": null
+    },
+    "source_url": "https://github.com/TheIllusiveC4/Curios",
+    "page": "https://modrinth.com/mod/curios",
+    "filename": "curios-neoforge-9.6.1+1.21.1.jar",
+    "sha512": "da2b98fac6c9c01cddbc37e35392f9ba4ef430b580549297bfbff2f04632d31b63da66f5db281e28bc7828f7a0f31672c0a71008ac8f2f530fe43e78ae0c4bc0",
+    "url": "https://cdn.modrinth.com/data/vvuO3ImH/versions/8lywiRts/curios-neoforge-9.6.1%2B1.21.1.jar"
+  },
+  {
+    "slug": "moonlight",
+    "name": "Moonlight Lib",
+    "project_id": "twkfQtEc",
+    "version_id": "GqMmkb57",
+    "version": "1.21.1-3.9.2",
+    "client_side": "required",
+    "server_side": "required",
+    "license": {
+      "id": "LicenseRef-LGPL-with-additional-dependency-clause",
+      "name": "",
+      "url": "https://github.com/MehVahdJukaar/Moonlight/blob/1.20/license.md"
+    },
+    "source_url": "https://github.com/MehVahdJukaar/Moonlight/tree/multi-loader",
+    "page": "https://modrinth.com/mod/moonlight",
+    "filename": "moonlight-1.21.1-3.9.2-neoforge.jar",
+    "sha512": "056a9b5d176907baf43b03087129d1ad08b85817e174074b4b9695f5612501ba139d933de059531589324a5eb9294d4fe287240866cae5d8b2926f7f3e05e172",
+    "url": "https://cdn.modrinth.com/data/twkfQtEc/versions/GqMmkb57/moonlight-1.21.1-3.9.2-neoforge.jar"
+  },
+  {
+    "slug": "sophisticated-core",
+    "name": "Sophisticated Core",
+    "project_id": "nmoqTijg",
+    "version_id": "rgBL8ySN",
+    "version": "1.21.1-1.5.44.2506",
+    "client_side": "required",
+    "server_side": "required",
+    "license": {
+      "id": "LicenseRef-All-Rights-Reserved",
+      "name": "",
+      "url": null
+    },
+    "source_url": "https://github.com/P3pp3rF1y/SophisticatedCore",
+    "page": "https://modrinth.com/mod/sophisticated-core",
+    "filename": "sophisticatedcore-1.21.1-1.5.44.2506.jar",
+    "sha512": "b2415242a697a1473bec056088d7c1f7a0f789961003bbea14d11c7775dcad0b7bedc54482b17da9943a8209514e65a16f64d15e0ac6dfc0820f13d0cbeec15d",
+    "url": "https://cdn.modrinth.com/data/nmoqTijg/versions/rgBL8ySN/sophisticatedcore-1.21.1-1.5.44.2506.jar"
+  },
+  {
+    "slug": "balm",
+    "name": "Balm",
+    "project_id": "MBAkmtvl",
+    "version_id": "gMedgtzL",
+    "version": "21.0.67+neoforge-1.21.1",
+    "client_side": "optional",
+    "server_side": "optional",
+    "license": {
+      "id": "LicenseRef-All-Rights-Reserved",
+      "name": "",
+      "url": "https://mods.twelveiterations.com/permissions"
+    },
+    "source_url": "https://github.com/TwelveIterations/Balm",
+    "page": "https://modrinth.com/mod/balm",
+    "filename": "balm-neoforge-1.21.1-21.0.67.jar",
+    "sha512": "ad4f4df829b1195446486df818c2c1f0bf6738cb1b30cfdbf9eae4855ce62a66b00f2dc5e0a87409f25ce4eba9bd5c94e1b10d1940af451d5ef7dd7f4b3d8ebd",
+    "url": "https://cdn.modrinth.com/data/MBAkmtvl/versions/gMedgtzL/balm-neoforge-1.21.1-21.0.67.jar"
+  },
+  {
+    "slug": "rhino",
+    "name": "Rhino",
+    "project_id": "sk9knFPE",
+    "version_id": "cQ4POTah",
+    "version": "2101.2.7-build.85+Rhino-1.21",
+    "client_side": "optional",
+    "server_side": "optional",
+    "license": {
+      "id": "MPL-2.0",
+      "name": "Mozilla Public License 2.0",
+      "url": null
+    },
+    "source_url": "https://github.com/KubeJS-Mods/Rhino",
+    "page": "https://modrinth.com/mod/rhino",
+    "filename": "rhino-2101.2.7-build.85.jar",
+    "sha512": "0a6c7f4410281aeb03b815ec03487a8e80a4d3dae013d81282e447bf9c08144ef57318af614ea6d40b7d9a8c25031c557890ec792a5895a82467c1643116f693",
+    "url": "https://cdn.modrinth.com/data/sk9knFPE/versions/cQ4POTah/rhino-2101.2.7-build.85.jar"
+  },
+  {
+    "slug": "better-advanced-tooltips",
+    "name": "Better Advanced Tooltips",
+    "project_id": "iHLDc0eo",
+    "version_id": "uPFbnD32",
+    "version": "2101.1.0-build.5",
+    "client_side": "required",
+    "server_side": "required",
+    "license": {
+      "id": "MIT",
+      "name": "MIT License",
+      "url": null
+    },
+    "source_url": "https://github.com/latvian-dev/better-advanced-tooltips",
+    "page": "https://modrinth.com/mod/better-advanced-tooltips",
+    "filename": "better-advanced-tooltips-2101.1.0-build.5.jar",
+    "sha512": "05b5cdad948d1735eab7a67a16aaf32814678c392014ec2ada61b8341c0ed1c1ac181cab1de9da3f2c4632592f4a1a5db254bd0543e6778897c8ccd260894142",
+    "url": "https://cdn.modrinth.com/data/iHLDc0eo/versions/uPFbnD32/better-advanced-tooltips-2101.1.0-build.5.jar"
+  },
+  {
+    "slug": "resourceful-lib",
+    "name": "Resourceful Lib",
+    "project_id": "G1hIVOrD",
+    "version_id": "x99nCLTm",
+    "version": "3.0.12",
+    "client_side": "required",
+    "server_side": "required",
+    "license": {
+      "id": "MIT",
+      "name": "MIT License",
+      "url": null
+    },
+    "source_url": "https://github.com/Team-Resourceful/ResourcefulLib",
+    "page": "https://modrinth.com/mod/resourceful-lib",
+    "filename": "resourcefullib-neoforge-1.21-3.0.12.jar",
+    "sha512": "a9d20e345faa9bcb297bd95ac9524205834804d1bb13518397dd4f7f62b352b08c3339ee7f7870d3669078ceeb33d5c31ea527aecce4b31d62ec1ff7d8b562c8",
+    "url": "https://cdn.modrinth.com/data/G1hIVOrD/versions/x99nCLTm/resourcefullib-neoforge-1.21-3.0.12.jar"
+  },
+  {
+    "slug": "common-storage-lib",
+    "name": "Common Storage Lib",
+    "project_id": "RgLrNK7l",
+    "version_id": "SCkdlli6",
+    "version": "0.0.10",
+    "client_side": "required",
+    "server_side": "required",
+    "license": {
+      "id": "MIT",
+      "name": "MIT License",
+      "url": null
+    },
+    "source_url": "https://github.com/terrarium-earth/Common-Storage-Lib",
+    "page": "https://modrinth.com/mod/common-storage-lib",
+    "filename": "common-storage-lib-neoforge-1.21.1-0.0.10.jar",
+    "sha512": "e4e2a7bc066c9032c0172428b1012fdd3b0dfcb75ee11bf044db61318906b61d3dbd0ff84a4f4b50403da5fdad4b349d65e02d4be48c55551f0da7ed993e27ff",
+    "url": "https://cdn.modrinth.com/data/RgLrNK7l/versions/SCkdlli6/common-storage-lib-neoforge-1.21.1-0.0.10.jar"
+  },
+  {
+    "slug": "resourceful-config",
+    "name": "Resourceful Config",
+    "project_id": "M1953qlQ",
+    "version_id": "lSbyRD6v",
+    "version": "3.0.11",
+    "client_side": "optional",
+    "server_side": "optional",
+    "license": {
+      "id": "MIT",
+      "name": "MIT License",
+      "url": null
+    },
+    "source_url": "https://github.com/Team-Resourceful/Resourceful-Config",
+    "page": "https://modrinth.com/mod/resourceful-config",
+    "filename": "resourcefulconfig-neoforge-1.21-3.0.11.jar",
+    "sha512": "8e4ccc37732b3f5190e7e98df34dbc1339fe614494fcabf1aeaeab9ad8e5993522964b51be31882000c08c48a6d0096b5458364415bb81f2b2b775a7daf2eb87",
+    "url": "https://cdn.modrinth.com/data/M1953qlQ/versions/lSbyRD6v/resourcefulconfig-neoforge-1.21-3.0.11.jar"
+  },
+  {
+    "slug": "crafted-core",
+    "name": "CraftedCore",
+    "project_id": "Dg7PHdkJ",
+    "version_id": "T4KaObAV",
+    "version": "1.21-neoforge-5.8.3",
+    "client_side": "required",
+    "server_side": "required",
+    "license": {
+      "id": "LGPL-3.0-only",
+      "name": "GNU Lesser General Public License v3.0 only",
+      "url": "https://github.com/ToCraft/craftedcore/blob/1.20.1/LICENSE.md"
+    },
+    "source_url": "https://github.com/ToCraft/craftedcore",
+    "page": "https://modrinth.com/mod/crafted-core",
+    "filename": "craftedcore-5.8.3.jar",
+    "sha512": "33f76a90d6c819b50062c1787943ae38602eaaf5146aeb1b723baa1bbcfa0c3ef979f5c8dd0a041db1b39bc9675e7b19b36dce3f31f759869b584879cda5bb00",
+    "url": "https://cdn.modrinth.com/data/Dg7PHdkJ/versions/T4KaObAV/craftedcore-5.8.3.jar"
+  },
+  {
+    "slug": "woodwalkers",
+    "name": "woodwalkers",
+    "project_id": "Sr1HeD8z",
+    "version_id": "k5PBmBwF",
+    "version": "1.21-neoforge-5.8.13",
+    "client_side": "required",
+    "server_side": "required",
+    "license": {
+      "id": "MIT",
+      "name": "MIT License",
+      "url": "https://github.com/ToCraft/woodwalkers-mod/blob/main/LICENSE"
+    },
+    "source_url": "https://github.com/ToCraft/woodwalkers-mod",
+    "page": "https://modrinth.com/mod/woodwalkers",
+    "filename": "walkers-5.8.13.jar",
+    "sha512": "218a69fc90cc9f9faff44f6715f09e0678b12e8730d4a05d40fb168f2124de4a9633718a149de2bad57c88d091c1709fab9d607222d0f52ffce3f1bc1b28270b",
+    "url": "https://cdn.modrinth.com/data/Sr1HeD8z/versions/k5PBmBwF/walkers-5.8.13.jar"
+  },
+  {
+    "slug": "yungs-api",
+    "name": "YUNG's API",
+    "project_id": "Ua7DFN59",
+    "version_id": "2prKITKh",
+    "version": "1.21.1-NeoForge-5.1.9",
+    "client_side": "required",
+    "server_side": "required",
+    "license": {
+      "id": "LGPL-3.0-only",
+      "name": "GNU Lesser General Public License v3.0 only",
+      "url": null
+    },
+    "source_url": "https://github.com/YUNG-GANG/YUNGs-API",
+    "page": "https://modrinth.com/mod/yungs-api",
+    "filename": "YungsApi-1.21.1-NeoForge-5.1.9.jar",
+    "sha512": "7e3cf0b429e8a1c51dca094c2d8eabf12245bb42cbcd8b6e3e54959f931bef93201b81a08d200b417059aaa438e8eb445c3978a09568597bfb588199b7775967",
+    "url": "https://cdn.modrinth.com/data/Ua7DFN59/versions/2prKITKh/YungsApi-1.21.1-NeoForge-5.1.9.jar"
+  },
+  {
+    "slug": "architectury-api",
+    "name": "Architectury API",
+    "project_id": "lhGA9TYQ",
+    "version_id": "xGfBrBzj",
+    "version": "13.0.12+neoforge",
+    "client_side": "required",
+    "server_side": "required",
+    "license": {
+      "id": "LGPL-3.0-only",
+      "name": "GNU Lesser General Public License v3.0 only",
+      "url": null
+    },
+    "source_url": "https://github.com/architectury/architectury",
+    "page": "https://modrinth.com/mod/architectury-api",
+    "filename": "architectury-13.0.12-neoforge.jar",
+    "sha512": "286127f99708d1e2723e1dcc9104ebcab258f04db92040fc2394e5b7faf36d731ef3b84e592d94ec0d0f7f899eca84f806b1e012223da4894d4d8af5030ffe0f",
+    "url": "https://cdn.modrinth.com/data/lhGA9TYQ/versions/xGfBrBzj/architectury-13.0.12-neoforge.jar"
+  },
+  {
+    "slug": "yacl",
+    "name": "YetAnotherConfigLib (YACL)",
+    "project_id": "1eAoo2KR",
+    "version_id": "7TVdVtxF",
+    "version": "3.8.2+1.21.1-neoforge",
+    "client_side": "optional",
+    "server_side": "optional",
+    "license": {
+      "id": "LGPL-3.0-or-later",
+      "name": "GNU Lesser General Public License v3.0 or later",
+      "url": null
+    },
+    "source_url": "https://github.com/isXander/YetAnotherConfigLib",
+    "page": "https://modrinth.com/mod/yacl",
+    "filename": "yet_another_config_lib_v3-3.8.2+1.21.1-neoforge.jar",
+    "sha512": "583de19b927ce8050c2b7d5e60b75accc69e325e5aac85c27994c82a9dec2e4e078343fa1d4c3a10d4bd7e0e524e0b3b246a18cf03db01e363a1e6f865adcf48",
+    "url": "https://cdn.modrinth.com/data/1eAoo2KR/versions/7TVdVtxF/yet_another_config_lib_v3-3.8.2%2B1.21.1-neoforge.jar"
+  },
+  {
+    "slug": "endrem",
+    "name": "End Remastered",
+    "project_id": "ZJTGwAND",
+    "version_id": "Xzg42PX9",
+    "version": "6.3.0",
+    "client_side": "required",
+    "server_side": "required",
+    "license": {
+      "id": "LGPL-3.0-only",
+      "name": "GNU Lesser General Public License v3.0 only",
+      "url": null
+    },
+    "source_url": "https://github.com/Jack-Bagel/End-Remastered",
+    "page": "https://modrinth.com/mod/endrem",
+    "filename": "endrem-neoforge-1.21.1-6.3.0.jar",
+    "sha512": "c378f7ae17e1b4a95cc597d365ad3aafac01836042bb70738486f94c82eec347ae44d54182cdd69fb495dd65891fa4b1a7a555e2fb637bdf6fc830e3f9b9d7ee",
+    "url": "https://cdn.modrinth.com/data/ZJTGwAND/versions/Xzg42PX9/endrem-neoforge-1.21.1-6.3.0.jar"
+  },
+  {
+    "slug": "mmmmmmmmmmmm",
+    "name": "MmmMmmMmmMmm",
+    "project_id": "Adega8YN",
+    "version_id": "DldwQTMc",
+    "version": "1.21-2.1.2",
+    "client_side": "required",
+    "server_side": "required",
+    "license": {
+      "id": "CC0-1.0",
+      "name": "Creative Commons Zero v1.0 Universal",
+      "url": null
+    },
+    "source_url": null,
+    "page": "https://modrinth.com/mod/mmmmmmmmmmmm",
+    "filename": "dummmmmmy-1.21-2.1.2-neoforge.jar",
+    "sha512": "822fb8cfb22fb64893f3ac9000e6c68f49ffdc2816161bca7b06db6b51d0e6839f2a20ce36cb36518519ec01a04f4f852fe8c253da3020836f99f8bf4fa55609",
+    "url": "https://cdn.modrinth.com/data/Adega8YN/versions/DldwQTMc/dummmmmmy-1.21-2.1.2-neoforge.jar"
+  },
+  {
+    "slug": "when-dungeons-arise",
+    "name": "When Dungeons Arise",
+    "project_id": "8DfbfASn",
+    "version_id": "XIRJSFQ0",
+    "version": "2.1.68",
+    "client_side": "unsupported",
+    "server_side": "required",
+    "license": {
+      "id": "LicenseRef-All-Rights-Reserved",
+      "name": "",
+      "url": null
+    },
+    "source_url": null,
+    "page": "https://modrinth.com/mod/when-dungeons-arise",
+    "filename": "DungeonsArise-1.21.1-2.1.68-release.jar",
+    "sha512": "cf87e06c8a49c9147fac2cf4d218d0e0eb56bb75819ab85f84ed7ae775bb3e259e2ebd5c423696d4d9026f6a69698babf5e7c82c74e480fbbf107359ef30a97e",
+    "url": "https://cdn.modrinth.com/data/8DfbfASn/versions/XIRJSFQ0/DungeonsArise-1.21.1-2.1.68-release.jar"
+  },
+  {
+    "slug": "industrial-foregoing",
+    "name": "Industrial Foregoing",
+    "project_id": "lWxpUd04",
+    "version_id": "erRsRPki",
+    "version": "1.21-3.6.27",
+    "client_side": "required",
+    "server_side": "required",
+    "license": {
+      "id": "MIT",
+      "name": "MIT License",
+      "url": null
+    },
+    "source_url": "https://github.com/Buuz135/Industrial-Foregoing",
+    "page": "https://modrinth.com/mod/industrial-foregoing",
+    "filename": "industrialforegoing-1.21-3.6.27.jar",
+    "sha512": "2bbf101c323a71623ec48e745a2b798d83baf1b5d0c146a1816e6d1ecf4dd4299791d2a54a60a70ee8c0293c14029b7c5f1c40bf36e2838f38ff8bffa3326f04",
+    "url": "https://cdn.modrinth.com/data/lWxpUd04/versions/erRsRPki/industrialforegoing-1.21-3.6.27.jar"
+  },
+  {
+    "slug": "titanium",
+    "name": "Titanium",
+    "project_id": "1Ro7m06l",
+    "version_id": "fsFYHbBa",
+    "version": "1.21-4.0.57",
+    "client_side": "required",
+    "server_side": "required",
+    "license": {
+      "id": "MIT",
+      "name": "MIT License",
+      "url": null
+    },
+    "source_url": "https://github.com/InnovativeOnlineIndustries/Titanium",
+    "page": "https://modrinth.com/mod/titanium",
+    "filename": "titanium-1.21-4.0.57.jar",
+    "sha512": "45f70415737aa9da9c7d5c5975c020c041a549f3112fb7c454772ceaf9de738981ca242438734164fde92ed45104b77f71c2a93cb9c838932d1f2f3e486943c2",
+    "url": "https://cdn.modrinth.com/data/1Ro7m06l/versions/fsFYHbBa/titanium-1.21-4.0.57.jar"
+  },
+  {
+    "slug": "security-craft",
+    "name": "SecurityCraft",
+    "project_id": "v8jzRtAt",
+    "version_id": "X9nq0PvS",
+    "version": "v1.10.2.1",
+    "client_side": "required",
+    "server_side": "required",
+    "license": {
+      "id": "MIT",
+      "name": "MIT License",
+      "url": null
+    },
+    "source_url": "https://github.com/Geforce132/SecurityCraft",
+    "page": "https://modrinth.com/mod/security-craft",
+    "filename": "[1.21.1] SecurityCraft v1.10.2.1.jar",
+    "sha512": "5dcd5a43fd3086d15e1d00cdcdd6e305aece216d769466a809ca77044ec22a799a519504845ffd6fdfd95e632b050e9dbc5e32c918fd88ce3e0e240b587a6b4f",
+    "url": "https://cdn.modrinth.com/data/v8jzRtAt/versions/X9nq0PvS/%5B1.21.1%5D%20SecurityCraft%20v1.10.2.1.jar"
+  },
+  {
+    "slug": "rftools-builder",
+    "name": "RFTools Builder",
+    "project_id": "e0IclJLr",
+    "version_id": "dkKHG43K",
+    "version": "1.21-7.0.11",
+    "client_side": "required",
+    "server_side": "required",
+    "license": {
+      "id": "MIT",
+      "name": "MIT License",
+      "url": null
+    },
+    "source_url": "https://github.com/McJtyMods/RFToolsBuilder",
+    "page": "https://modrinth.com/mod/rftools-builder",
+    "filename": "rftoolsbuilder-1.21-7.0.11.jar",
+    "sha512": "ee75d22e84b91ab2b6d21c865253ffba736ef55463881f8d75fd00fce29e2a4854356491e11a5ebdac559e112bcfce7a9eb7b6c61a0512e22bab4727cf0c28a1",
+    "url": "https://cdn.modrinth.com/data/e0IclJLr/versions/dkKHG43K/rftoolsbuilder-1.21-7.0.11.jar"
+  },
+  {
+    "slug": "mcjtylib",
+    "name": "McJtyLib",
+    "project_id": "1Zu0uTEE",
+    "version_id": "6g7v21eb",
+    "version": "1.21-9.0.23",
+    "client_side": "required",
+    "server_side": "required",
+    "license": {
+      "id": "MIT",
+      "name": "MIT License",
+      "url": null
+    },
+    "source_url": "https://github.com/McJty/McJtyLib",
+    "page": "https://modrinth.com/mod/mcjtylib",
+    "filename": "mcjtylib-1.21-9.0.23.jar",
+    "sha512": "d13a181c91406ea966efd2c2a1a67053f71da50de96452baebb39fadb05eb70784980d90945f3863e19445eb1699e5c34c07e217f7399f07d7e274bfbe99f69f",
+    "url": "https://cdn.modrinth.com/data/1Zu0uTEE/versions/6g7v21eb/mcjtylib-1.21-9.0.23.jar"
+  },
+  {
+    "slug": "rftools-base",
+    "name": "RFTools Base",
+    "project_id": "hIO8IsD8",
+    "version_id": "QpLb7gIs",
+    "version": "1.21-6.0.13",
+    "client_side": "required",
+    "server_side": "required",
+    "license": {
+      "id": "MIT",
+      "name": "MIT License",
+      "url": null
+    },
+    "source_url": "https://github.com/McJtyMods/RFToolsBase",
+    "page": "https://modrinth.com/mod/rftools-base",
+    "filename": "rftoolsbase-1.21-6.0.13.jar",
+    "sha512": "8f377a3301f4fb0a9c49329a3e4eb724835715396914afb325dd6a9c0188fd816f4b7408541ec17bb2b1a4e21cc802fe6f1142a2d7907b2fecebad5462d7dd37",
+    "url": "https://cdn.modrinth.com/data/hIO8IsD8/versions/QpLb7gIs/rftoolsbase-1.21-6.0.13.jar"
+  },
+  {
+    "slug": "playerrevive",
+    "name": "PlayerRevive",
+    "project_id": "ABIMzABM",
+    "version_id": "WkALsK2l",
+    "version": "2.1.3",
+    "client_side": "required",
+    "server_side": "required",
+    "license": {
+      "id": "LGPL-2.1-only",
+      "name": "GNU Lesser General Public License v2.1 only",
+      "url": null
+    },
+    "source_url": "https://github.com/CreativeMD/PlayerRevive",
+    "page": "https://modrinth.com/mod/playerrevive",
+    "filename": "PlayerRevive_NEOFORGE_v2.1.3_mc1.21.1.jar",
+    "sha512": "ef3e117f1c1cddb4d42d506d1d58dca6e058aecad77f53e5626019691abfb224858aa2fe668af5cc0f9f879d311162517c10883379e5fcc7d4578dde0a9e4d97",
+    "url": "https://cdn.modrinth.com/data/ABIMzABM/versions/WkALsK2l/PlayerRevive_NEOFORGE_v2.1.3_mc1.21.1.jar"
+  },
+  {
+    "slug": "creativecore",
+    "name": "CreativeCore",
+    "project_id": "OsZiaDHq",
+    "version_id": "LjSfJJpW",
+    "version": "2.13.57",
+    "client_side": "required",
+    "server_side": "optional",
+    "license": {
+      "id": "LGPL-3.0-only",
+      "name": "GNU Lesser General Public License v3.0 only",
+      "url": null
+    },
+    "source_url": "https://github.com/CreativeMD/CreativeCore",
+    "page": "https://modrinth.com/mod/creativecore",
+    "filename": "CreativeCore_NEOFORGE_v2.13.57_mc1.21.1.jar",
+    "sha512": "e1c766c221132a5ccadd4a6b6edbef1d2181eed799029cd73a7bf36a42bf55d94f228008fb15d6a28c16b955627002ddf20fa08bee2354f54a0012a5c756e5f1",
+    "url": "https://cdn.modrinth.com/data/OsZiaDHq/versions/LjSfJJpW/CreativeCore_NEOFORGE_v2.13.57_mc1.21.1.jar"
+  },
+  {
+    "slug": "trapped",
+    "name": "Trapped!",
+    "project_id": "ZSilYuPu",
+    "version_id": "enrWZ4It",
+    "version": "1.0.2",
+    "client_side": "required",
+    "server_side": "required",
+    "license": {
+      "id": "LicenseRef-All-Rights-Reserved",
+      "name": "",
+      "url": null
+    },
+    "source_url": null,
+    "page": "https://modrinth.com/mod/trapped",
+    "filename": "trapped-1.0.2-neoforge-1.21.1.jar",
+    "sha512": "029e811a7e72b68f6064210f4bbdfd6a983e4b9530f62b1b8e970b47810e614bffd33ab792fbe1ac15da751a6cc21f95401a0d7c3a83d741f913915eba56067c",
+    "url": "https://cdn.modrinth.com/data/ZSilYuPu/versions/enrWZ4It/trapped-1.0.2-neoforge-1.21.1.jar"
+  },
+  {
+    "slug": "secret-rooms-unofficial",
+    "name": "SecretRooms-Unofficial",
+    "project_id": "aCK6U7Zr",
+    "version_id": "mrqNRPJ5",
+    "version": "1.21.1.20260702",
+    "client_side": "required",
+    "server_side": "required",
+    "license": {
+      "id": "GPL-2.0-only",
+      "name": "GNU General Public License v2.0 only",
+      "url": null
+    },
+    "source_url": "https://bay4lly.github.io/secretroomsmod/",
+    "page": "https://modrinth.com/mod/secret-rooms-unofficial",
+    "filename": "SecretRooms-1.21.1-Unofficial-20260702-beta-fixedrecipes.jar",
+    "sha512": "b89d390434e8cc4771664351d475530ee121005c5a46320458013d21bab4dc3ccdb8eef2907b6d2263a7d44403090b3ee73071fec0c38e00a58f6b4c7118058d",
+    "url": "https://cdn.modrinth.com/data/aCK6U7Zr/versions/mrqNRPJ5/SecretRooms-1.21.1-Unofficial-20260702-beta-fixedrecipes.jar"
+  },
+  {
+    "slug": "golem-overhaul",
+    "name": "Golem Overhaul",
+    "project_id": "qEYs2G9A",
+    "version_id": "V1OtffxB",
+    "version": "1.1.1",
+    "client_side": "required",
+    "server_side": "required",
+    "license": {
+      "id": "LicenseRef-All-Rights-Reserved",
+      "name": "",
+      "url": null
+    },
+    "source_url": "https://github.com/bonsaistudi0s/Golem-Overhaul",
+    "page": "https://modrinth.com/mod/golem-overhaul",
+    "filename": "golemoverhaul-neoforge-1.21.1-1.1.1.jar",
+    "sha512": "a2e3171f708a033a89e2f6417311e42e0773dc95ac27ef1819816cefa7f0e15ff73f8a3ffd168beb9a4a3eeae2d09859badd278bc6bf3bec224d49d3b8dcccaa",
+    "url": "https://cdn.modrinth.com/data/qEYs2G9A/versions/V1OtffxB/golemoverhaul-neoforge-1.21.1-1.1.1.jar"
+  },
+  {
+    "slug": "emotecraft",
+    "name": "Emotecraft",
+    "project_id": "pZ2wrerK",
+    "version_id": "fu6N0NgM",
+    "version": "2.4.12+1.21.1-forge",
+    "client_side": "required",
+    "server_side": "optional",
+    "license": {
+      "id": "GPL-3.0-or-later",
+      "name": "GNU General Public License v3.0 or later",
+      "url": null
+    },
+    "source_url": "https://github.com/KosmX/emotes",
+    "page": "https://modrinth.com/mod/emotecraft",
+    "filename": "emotecraft-for-MC1.21.1-2.4.12-neoforge.jar",
+    "sha512": "b9e59249f1fd2ad33c042561bdcebad74b3c1c82de86e4e11d0066e500c0c231ddf79487685367b47386370c8f7c763138ab5ba3f84d03e3b87667ecd2576dd1",
+    "url": "https://cdn.modrinth.com/data/pZ2wrerK/versions/fu6N0NgM/emotecraft-for-MC1.21.1-2.4.12-neoforge.jar"
+  },
+  {
+    "slug": "hypertube",
+    "name": "Create: Hypertubes",
+    "project_id": "ATDdrG1y",
+    "version_id": "j9cqY9tG",
+    "version": "0.6.1",
+    "client_side": "required",
+    "server_side": "required",
+    "license": {
+      "id": "Apache-2.0",
+      "name": "Apache License 2.0",
+      "url": "https://github.com/PedroRok/CreateHypertubes/blob/ver/1.21.1/LICENSE"
+    },
+    "source_url": "https://github.com/PedroRok/CreateHypertubes",
+    "page": "https://modrinth.com/mod/hypertube",
+    "filename": "create_hypertube-0.6.1-NEOFORGE.jar",
+    "sha512": "9f7798a20a520707704eb09d1463041ebdbb418dd14fff540c062b7abe1611861e322455ee6f612e4e76b416774f22c610be6bfc66caa856f66ae26a9c864e88",
+    "url": "https://cdn.modrinth.com/data/ATDdrG1y/versions/j9cqY9tG/create_hypertube-0.6.1-NEOFORGE.jar"
+  },
+  {
+    "slug": "playeranimator",
+    "name": "playerAnimator",
+    "project_id": "gedNE4y2",
+    "version_id": "HJZB6bmA",
+    "version": "2.0.4+1.21.1-forge",
+    "client_side": "required",
+    "server_side": "required",
+    "license": {
+      "id": "MIT",
+      "name": "MIT License",
+      "url": null
+    },
+    "source_url": "https://github.com/KosmX/fabricPlayerAnimation",
+    "page": "https://modrinth.com/mod/playeranimator",
+    "filename": "player-animation-lib-forge-2.0.4+1.21.1.jar",
+    "sha512": "fc00450fb6c95ec1779021bdc726122dacb5915c6baddaacc981cd221b01b8db35f2a0dfde5d6fa6766d877266dc82f58854f571ea53cc5c4d468b80e1548a5f",
+    "url": "https://cdn.modrinth.com/data/gedNE4y2/versions/HJZB6bmA/player-animation-lib-forge-2.0.4%2B1.21.1.jar"
+  },
+  {
+    "slug": "walkie-talkie-neoforge",
+    "name": "Walkie-Talkie NeoForge",
+    "project_id": "curseforge:1503266",
+    "version_id": "curseforge:7867847",
+    "version": "1.0.5",
+    "client_side": "required",
+    "server_side": "required",
+    "license": {
+      "id": "MIT"
+    },
+    "source_url": "https://github.com/Tezu98/walkie-talkie-neoforge",
+    "page": "https://www.curseforge.com/minecraft/mc-mods/walkie-talkie-neoforge",
+    "filename": "walkietalkie-neoforge-1.21.1-1.0.5.jar",
+    "sha512": "b508fdfffea44994d5a4df1cafe69256d0e72532665000a1186448174e969fdf71d888b07b1c92d5fd22de215a1c352ea3e55a28d77e5fc79192768e68a59837",
+    "url": "https://mediafilez.forgecdn.net/files/7867/847/walkietalkie-neoforge-1.21.1-1.0.5.jar"
   },
   {
     "name": "Building Gadgets 2",
@@ -183,40 +1702,6 @@
     "source_url": "https://github.com/Direwolf20-MC/BuildingGadgets2"
   },
   {
-    "name": "Carry On",
-    "slug": "carry-on",
-    "version": "2.2.6",
-    "filename": "carryon-neoforge-1.21.1-2.2.6.13.jar",
-    "sha512": "e097b11d6f14e0957bab6c0276b81542e786cb86b9c31d9f25975f8c9fb04a734188b8790683298bbc5c695dc3de7d6e947616a20ad26d4a728a3beb0bb78667",
-    "url": "https://cdn.modrinth.com/data/joEfVgkn/versions/PV8oLZ1q/carryon-neoforge-1.21.1-2.2.6.13.jar",
-    "page": "https://modrinth.com/mod/carry-on",
-    "license": {
-      "id": "LGPL-3.0-only",
-      "name": "GNU Lesser General Public License v3.0 only",
-      "url": null
-    },
-    "source_url": "https://github.com/Tschipp/CarryOn",
-    "project_id": "joEfVgkn",
-    "version_id": "PV8oLZ1q"
-  },
-  {
-    "name": "CC: Tweaked",
-    "slug": "cc-tweaked",
-    "version": "1.122.0",
-    "filename": "cc-tweaked-1.21.1-forge-1.122.0.jar",
-    "sha512": "a111e0afd652843051017149517e8d3b24c17264a8484b50958a9ce108a83991c281e5080c7ae4ad56451b87eb16df52874bfef784ec8b4270d2c57e2d0b84e1",
-    "url": "https://cdn.modrinth.com/data/gu7yAYhd/versions/2jhB1Ii4/cc-tweaked-1.21.1-forge-1.122.0.jar",
-    "page": "https://modrinth.com/mod/cc-tweaked",
-    "license": {
-      "id": "LicenseRef-CCPL",
-      "name": "",
-      "url": "https://github.com/cc-tweaked/CC-Tweaked/blob/mc-1.16.x/LICENSE"
-    },
-    "source_url": "https://github.com/cc-tweaked/CC-Tweaked/",
-    "project_id": "gu7yAYhd",
-    "version_id": "2jhB1Ii4"
-  },
-  {
     "name": "Chalk",
     "slug": "chalk",
     "version": "Chalk - NeoForge 1.21.1 - 2.0.4",
@@ -230,907 +1715,6 @@
     "source_url": "https://github.com/mortuusars/Chalk"
   },
   {
-    "name": "Comforts",
-    "slug": "comforts",
-    "version": "9.0.5+1.21.1",
-    "filename": "comforts-neoforge-9.0.5+1.21.1.jar",
-    "sha512": "e9de2952545e9e773a6e78fc501e8cd231ea19750c30404355b71df9928eb5bd0921a4429aeca9d0fa10e67717f77fcf7a2aae117ac953b8f7de246b0ad685e4",
-    "url": "https://cdn.modrinth.com/data/SaCpeal4/versions/3kpPjcTc/comforts-neoforge-9.0.5%2B1.21.1.jar",
-    "page": "https://modrinth.com/mod/comforts",
-    "license": {
-      "id": "LGPL-3.0-or-later",
-      "name": "GNU Lesser General Public License v3.0 or later",
-      "url": null
-    },
-    "source_url": "https://github.com/illusivesoulworks/comforts",
-    "project_id": "SaCpeal4",
-    "version_id": "3kpPjcTc"
-  },
-  {
-    "name": "Common Storage Lib",
-    "slug": "common-storage-lib",
-    "version": "0.0.10",
-    "filename": "common-storage-lib-neoforge-1.21.1-0.0.10.jar",
-    "sha512": "e4e2a7bc066c9032c0172428b1012fdd3b0dfcb75ee11bf044db61318906b61d3dbd0ff84a4f4b50403da5fdad4b349d65e02d4be48c55551f0da7ed993e27ff",
-    "url": "https://cdn.modrinth.com/data/RgLrNK7l/versions/SCkdlli6/common-storage-lib-neoforge-1.21.1-0.0.10.jar",
-    "page": "https://modrinth.com/mod/common-storage-lib",
-    "license": {
-      "id": "MIT",
-      "name": "MIT License",
-      "url": null
-    },
-    "source_url": "https://github.com/terrarium-earth/Common-Storage-Lib",
-    "project_id": "RgLrNK7l",
-    "version_id": "SCkdlli6"
-  },
-  {
-    "name": "CraftedCore",
-    "slug": "crafted-core",
-    "version": "1.21-neoforge-5.8.3",
-    "filename": "craftedcore-5.8.3.jar",
-    "sha512": "33f76a90d6c819b50062c1787943ae38602eaaf5146aeb1b723baa1bbcfa0c3ef979f5c8dd0a041db1b39bc9675e7b19b36dce3f31f759869b584879cda5bb00",
-    "url": "https://cdn.modrinth.com/data/Dg7PHdkJ/versions/T4KaObAV/craftedcore-5.8.3.jar",
-    "page": "https://modrinth.com/mod/crafted-core",
-    "license": {
-      "id": "LGPL-3.0-only",
-      "name": "GNU Lesser General Public License v3.0 only",
-      "url": "https://github.com/ToCraft/craftedcore/blob/1.20.1/LICENSE.md"
-    },
-    "source_url": "https://github.com/ToCraft/craftedcore",
-    "project_id": "Dg7PHdkJ",
-    "version_id": "T4KaObAV"
-  },
-  {
-    "name": "Create",
-    "slug": "create",
-    "version": "6.0.10+mc1.21.1",
-    "filename": "create-1.21.1-6.0.10.jar",
-    "sha512": "11cc8fc049d2f67f6548c7abfada6b82a3adb5c7ca410a742de04bbca76e03862c518721b88d806f6e6d768a4d68531fdb903a85859b25d1484d550cc7bafd4b",
-    "url": "https://cdn.modrinth.com/data/LNytGWDc/versions/UjX6dr61/create-1.21.1-6.0.10.jar",
-    "page": "https://modrinth.com/mod/create",
-    "license": {
-      "id": "LicenseRef-Create-Mod-License",
-      "name": "",
-      "url": "https://github.com/Creators-of-Create/Create/blob/HEAD/LICENSE.md"
-    },
-    "source_url": "https://github.com/Creators-of-Create/Create",
-    "project_id": "LNytGWDc",
-    "version_id": "UjX6dr61"
-  },
-  {
-    "name": "Create Crafts & Additions",
-    "slug": "createaddition",
-    "version": "neoforge-1.21.1-1.7.2",
-    "filename": "createaddition-1.7.2.jar",
-    "sha512": "f3a3ddb5600189da818fc71ea659d17f0d1097c5ad664433eed400b3ecc67d0f9305b348e5b7c5fd872d7a6e51330c7158b3181e77192c576c205a74dd0298ff",
-    "url": "https://cdn.modrinth.com/data/kU1G12Nn/versions/hsjVajlP/createaddition-1.7.2.jar",
-    "page": "https://modrinth.com/mod/createaddition",
-    "license": {
-      "id": "MIT",
-      "name": "MIT License",
-      "url": "https://tldrlegal.com/license/mit-license"
-    },
-    "source_url": "https://github.com/mrh0/createaddition",
-    "project_id": "kU1G12Nn",
-    "version_id": "hsjVajlP"
-  },
-  {
-    "name": "Critters and Companions",
-    "slug": "critters-and-companions",
-    "version": "2.7.0",
-    "filename": "crittersandcompanions-neoforge-1.21.1-2.7.0.jar",
-    "sha512": "f93bb48b07122d1c93cd931169752814c46f2ed964da987ab5ce654e8f70242c57265c3853bbb357f5fd95c412e775bf7b9a2abeb2a2a0858eae95c8d8ba451d",
-    "url": "https://cdn.modrinth.com/data/Yd4wb5wZ/versions/aeDUpTJS/crittersandcompanions-neoforge-1.21.1-2.7.0.jar",
-    "page": "https://modrinth.com/mod/critters-and-companions",
-    "license": {
-      "id": "LicenseRef-All-Rights-Reserved",
-      "name": "",
-      "url": null
-    },
-    "source_url": "https://github.com/bonsaistudi0s/CrittersAndCompanions",
-    "project_id": "Yd4wb5wZ",
-    "version_id": "aeDUpTJS"
-  },
-  {
-    "name": "Curios API",
-    "slug": "curios",
-    "version": "9.6.1+1.21.1",
-    "filename": "curios-neoforge-9.6.1+1.21.1.jar",
-    "sha512": "da2b98fac6c9c01cddbc37e35392f9ba4ef430b580549297bfbff2f04632d31b63da66f5db281e28bc7828f7a0f31672c0a71008ac8f2f530fe43e78ae0c4bc0",
-    "url": "https://cdn.modrinth.com/data/vvuO3ImH/versions/8lywiRts/curios-neoforge-9.6.1%2B1.21.1.jar",
-    "page": "https://modrinth.com/mod/curios",
-    "license": {
-      "id": "LGPL-3.0-or-later",
-      "name": "GNU Lesser General Public License v3.0 or later",
-      "url": null
-    },
-    "source_url": "https://github.com/TheIllusiveC4/Curios",
-    "project_id": "vvuO3ImH",
-    "version_id": "8lywiRts"
-  },
-  {
-    "name": "Doggy Talents Next",
-    "slug": "doggy-talents-next",
-    "version": "1.19.3",
-    "filename": "DoggyTalentsNext-1.21.1-1.19.3.jar",
-    "sha512": "f0a8b5bdf59fc03af7341d77af39987a024c45df1ed40692c051fdc571b26ec2093d5ecea34089670bb62fd4af84b6edd4592d76e85cc38e709ba4c699e60256",
-    "url": "https://cdn.modrinth.com/data/oXgmplvv/versions/q5rkuGXe/DoggyTalentsNext-1.21.1-1.19.3.jar",
-    "page": "https://modrinth.com/mod/doggy-talents-next",
-    "license": {
-      "id": "LGPL-3.0-only",
-      "name": "GNU Lesser General Public License v3.0 only",
-      "url": "https://www.gnu.org/licenses/lgpl-3.0"
-    },
-    "source_url": "https://github.com/DashieDev/DoggyTalentsNext",
-    "project_id": "oXgmplvv",
-    "version_id": "q5rkuGXe"
-  },
-  {
-    "name": "Dragon Mounts Remastered",
-    "slug": "dmr",
-    "version": "1.9.2",
-    "filename": "Dragon Mounts Remastered-1.21.1-1.9.2.jar",
-    "sha512": "90bd999d0378d24312a13bc0f44c45f9d756c5637684ddde688f0ba5ee5724f654eca11c19098c0b61b83374b88f9804283d10a3a38a5e36bfc91540f6b5c079",
-    "url": "https://cdn.modrinth.com/data/DUx05jFK/versions/k5zQJ1Hr/Dragon%20Mounts%20Remastered-1.21.1-1.9.2.jar",
-    "page": "https://modrinth.com/mod/dmr",
-    "license": {
-      "id": "LicenseRef-PolyForm-Noncommercial-1.0.0",
-      "name": "",
-      "url": "https://github.com/Wyrmheart-Team/Dragon_Mounts_Remastered/blob/main/LICENSE"
-    },
-    "source_url": "https://github.com/Wyrmheart-Team/Dragon_Mounts_Remastered",
-    "project_id": "DUx05jFK",
-    "version_id": "k5zQJ1Hr"
-  },
-  {
-    "name": "EMI",
-    "slug": "emi",
-    "version": "1.1.24+1.21.1+neoforge",
-    "filename": "emi-1.1.24+1.21.1+neoforge.jar",
-    "sha512": "f4c45ed686fe617311d6debadcb6ace5963e66f8cfe0cfed398231f081f87407070efc7a73c8b695d158f1d87a97180737b9107a46771e77df2bc9a7dc715ebd",
-    "url": "https://cdn.modrinth.com/data/fRiHVvU7/versions/5sIPA1To/emi-1.1.24%2B1.21.1%2Bneoforge.jar",
-    "page": "https://modrinth.com/mod/emi",
-    "license": {
-      "id": "MIT",
-      "name": "MIT License",
-      "url": null
-    },
-    "source_url": "https://github.com/emilyploszaj/emi/",
-    "project_id": "fRiHVvU7",
-    "version_id": "5sIPA1To"
-  },
-  {
-    "name": "Enchanted: Witchcraft",
-    "slug": "enchanted-witchcraft",
-    "version": "4.2.7",
-    "filename": "enchanted-neoforge-1.21.1-4.2.7.jar",
-    "sha512": "6be310018a71f89c5cc2fc550c119278bdf11ab63d13763308e4b1769c8c0ce8c666990fb671abe6c367f464748a473d43d8f1e269fa14a04af125b8448718d2",
-    "url": "https://cdn.modrinth.com/data/HsbpdVo9/versions/HCjdv5KS/enchanted-neoforge-1.21.1-4.2.7.jar",
-    "page": "https://modrinth.com/mod/enchanted-witchcraft",
-    "license": {
-      "id": "LicenseRef-All-Rights-Reserved",
-      "name": "",
-      "url": null
-    },
-    "source_url": "https://github.com/Favouriteless/Enchanted",
-    "project_id": "HsbpdVo9",
-    "version_id": "HCjdv5KS"
-  },
-  {
-    "name": "Entity Culling",
-    "slug": "entityculling",
-    "version": "1.12.2",
-    "filename": "entityculling-neoforge-1.12.2-mc1.21.1.jar",
-    "sha512": "03d7a4484f4d05ac8ec6dafdadac1de1b7be79580e3ccb5fadc7d04ca3285355826e5f5f9e5635543ad65197e4914d0c5f3702d4b8bdb6e0f43a752c9a8b43fa",
-    "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/8uamSG2K/entityculling-neoforge-1.12.2-mc1.21.1.jar",
-    "page": "https://modrinth.com/mod/entityculling",
-    "license": {
-      "id": "LicenseRef-tr7zw-Protective-License",
-      "name": "",
-      "url": "https://github.com/tr7zw/EntityCulling/blob/1.18/LICENSE-EntityCulling"
-    },
-    "source_url": "https://github.com/tr7zw/EntityCulling",
-    "project_id": "NNAgCjsB",
-    "version_id": "8uamSG2K"
-  },
-  {
-    "name": "Eternal Starlight",
-    "slug": "eternal-starlight",
-    "version": "0.9.2-hotfix+1.21.1-neoforge",
-    "filename": "eternalstarlight-0.9.2-hotfix+1.21.1-neoforge.jar",
-    "sha512": "e83f24bf301f2103958ce2757cba3f7b3f9a4c9cbc3042940a504d287f77af8428acca253a64b92bbc89faab3d7aa924ac5bf7258c2a9aae8a05341b3b3a8e98",
-    "url": "https://cdn.modrinth.com/data/XvcfUGfB/versions/nKBrKgEI/eternalstarlight-0.9.2-hotfix%2B1.21.1-neoforge.jar",
-    "page": "https://modrinth.com/mod/eternal-starlight",
-    "license": {
-      "id": "MIT",
-      "name": "MIT License",
-      "url": null
-    },
-    "source_url": "https://github.com/LeoMinecraftModding/eternal-starlight/",
-    "project_id": "XvcfUGfB",
-    "version_id": "nKBrKgEI"
-  },
-  {
-    "name": "Exposure",
-    "slug": "exposure",
-    "version": "1.9.21",
-    "filename": "exposure-neoforge-1.21.1-1.9.21.jar",
-    "sha512": "920602f69d1b115956553a351538a0d75b48fc7a2df3a0c8c9c83b7f046d32a46c7b77ad530f9e4119d3b6e4ed405f76133aedbf3135e5ece12435e14a84fef4",
-    "url": "https://cdn.modrinth.com/data/hB899VmG/versions/tjX0GpFW/exposure-neoforge-1.21.1-1.9.21.jar",
-    "page": "https://modrinth.com/mod/exposure",
-    "license": {
-      "id": "MIT",
-      "name": "MIT License",
-      "url": null
-    },
-    "source_url": "https://github.com/mortuusars/Exposure",
-    "project_id": "hB899VmG",
-    "version_id": "tjX0GpFW"
-  },
-  {
-    "name": "Farmer's Delight",
-    "slug": "farmers-delight",
-    "version": "1.21.1-1.3.4",
-    "filename": "FarmersDelight-1.21.1-1.3.4.jar",
-    "sha512": "1f6f8796469f747cff36f477b4f589a3d69613882399f9ee7f86db36c7bca9aa4828731f43db15dc6c7f5a4c1bbe3d4092a232e8cef010b09cec0581848fda90",
-    "url": "https://cdn.modrinth.com/data/R2OftAxM/versions/XTVZDOol/FarmersDelight-1.21.1-1.3.4.jar",
-    "page": "https://modrinth.com/mod/farmers-delight",
-    "license": {
-      "id": "MIT",
-      "name": "MIT License",
-      "url": null
-    },
-    "source_url": "https://github.com/vectorwing/FarmersDelight",
-    "project_id": "R2OftAxM",
-    "version_id": "XTVZDOol"
-  },
-  {
-    "name": "FerriteCore",
-    "slug": "ferrite-core",
-    "version": "7.0.3-neoforge",
-    "filename": "ferritecore-7.0.3-neoforge.jar",
-    "sha512": "19af89a2075bb10a63884fa853ebf84b02c79dc3242430ecdad056fd764fdcde367a7303276b329df01b0736e2ef264c5d80c7dc92c6aebd244f556a230bb417",
-    "url": "https://cdn.modrinth.com/data/uXXizFIs/versions/x7kQWVju/ferritecore-7.0.3-neoforge.jar",
-    "page": "https://modrinth.com/mod/ferrite-core",
-    "license": {
-      "id": "MIT",
-      "name": "MIT License",
-      "url": null
-    },
-    "source_url": "https://github.com/malte0811/FerriteCore",
-    "project_id": "uXXizFIs",
-    "version_id": "x7kQWVju"
-  },
-  {
-    "name": "Geckolib",
-    "slug": "geckolib",
-    "version": "4.9.6",
-    "filename": "geckolib-neoforge-1.21.1-4.9.6.jar",
-    "sha512": "71c0a40068fcaeae30d22aae098de107a50d3584aac38f38e0479bd299e7bc1529c8bbdcf1176a7b92ed95fb841e636f07afeb41ab205a5e9ee857231409cf33",
-    "url": "https://cdn.modrinth.com/data/8BmcQJ2H/versions/k7D9pAsm/geckolib-neoforge-1.21.1-4.9.6.jar",
-    "page": "https://modrinth.com/mod/geckolib",
-    "license": {
-      "id": "MIT",
-      "name": "MIT License",
-      "url": null
-    },
-    "source_url": "https://github.com/bernie-g/geckolib",
-    "project_id": "8BmcQJ2H",
-    "version_id": "k7D9pAsm"
-  },
-  {
-    "name": "Grappling Hook Mod",
-    "slug": "grappling-hook-mod",
-    "version": "1.21.1-v13",
-    "filename": "grapplemod-neoforge-1.21.1-1.21.1-v13.jar",
-    "sha512": "58873ffdabf55172ec634b3e403b9532a28e1756d2482dd1ab85c4ff27ebc821c5ccad2d61834cae1de77a966ce2fc001b4ad70ea5da74f6a848ebc225063c16",
-    "url": "https://cdn.modrinth.com/data/hGWjTxOA/versions/a6eWmkUI/grapplemod-neoforge-1.21.1-1.21.1-v13.jar",
-    "page": "https://modrinth.com/mod/grappling-hook-mod",
-    "license": {
-      "id": "GPL-3.0-only",
-      "name": "GNU General Public License v3.0 only",
-      "url": null
-    },
-    "source_url": "https://github.com/yyon/grapplemod",
-    "project_id": "hGWjTxOA",
-    "version_id": "a6eWmkUI"
-  },
-  {
-    "name": "GuideME",
-    "slug": "guideme",
-    "version": "21.1.22",
-    "filename": "guideme-21.1.22.jar",
-    "sha512": "2a7b29143c1bef18375f221c337c6e744d04b79bc3cc10cadac46b7d6bb217ad78c51a3c33cd802b221cc7b38ff04a3f7064bd63d292e53bf9f3e09047eeda24",
-    "url": "https://cdn.modrinth.com/data/Ck4E7v7R/versions/QeYKsstN/guideme-21.1.22.jar",
-    "page": "https://modrinth.com/mod/guideme",
-    "license": {
-      "id": "LicenseRef-Multiple-OSS-Licenses",
-      "name": "",
-      "url": "https://github.com/AppliedEnergistics/GuideME/blob/main/LICENSE.MD"
-    },
-    "source_url": "https://github.com/AppliedEnergistics/GuideME/",
-    "project_id": "Ck4E7v7R",
-    "version_id": "QeYKsstN"
-  },
-  {
-    "name": "Immersive Melodies",
-    "slug": "immersive-melodies",
-    "version": "0.8.5+1.21.1",
-    "filename": "immersive_melodies-neoforge-0.8.5+1.21.1.jar",
-    "sha512": "8ebee2679d303ba08226deaad66f4d2a8e4020e3e24b0e449ff2dcc70cdb2cdc399508c44ce14b1ee6b00da043d03d5b9899a582914f18b0ce8b347071dbb3ef",
-    "url": "https://cdn.modrinth.com/data/TaSmHw8V/versions/otut4rwX/immersive_melodies-neoforge-0.8.5%2B1.21.1.jar",
-    "page": "https://modrinth.com/mod/immersive-melodies",
-    "license": {
-      "id": "GPL-3.0-only",
-      "name": "GNU General Public License v3.0 only",
-      "url": null
-    },
-    "source_url": "https://github.com/Luke100000/ImmersiveMelodies",
-    "project_id": "TaSmHw8V",
-    "version_id": "otut4rwX"
-  },
-  {
-    "name": "Jade 🔍",
-    "slug": "jade",
-    "version": "15.10.6+neoforge",
-    "filename": "Jade-1.21.1-NeoForge-15.10.6.jar",
-    "sha512": "dad9755dce8d85d914fc4df2baa0211f13e5839a71c1925fdd01f69081a95e30a2934e6273f8b01f0169adebe7a9dae57a8d904de0c4cb36dc17369bb474f0f2",
-    "url": "https://cdn.modrinth.com/data/nvQzSEkH/versions/eYz2YBGT/Jade-1.21.1-NeoForge-15.10.6.jar",
-    "page": "https://modrinth.com/mod/jade",
-    "license": {
-      "id": "CC-BY-NC-SA-4.0",
-      "name": "Creative Commons Attribution Non Commercial Share Alike 4.0 International",
-      "url": null
-    },
-    "source_url": "https://github.com/Snownee/Jade",
-    "project_id": "nvQzSEkH",
-    "version_id": "eYz2YBGT"
-  },
-  {
-    "name": "Joy of Painting",
-    "slug": "joy-of-painting",
-    "version": "1.21.1-2.0.1",
-    "filename": "xercapaint-neoforge-1.21.1-2.0.1.jar",
-    "sha512": "a79e8f5af0a744492a09e1be417a76f4d4a03786b80d9b9fad298480c09a443a2a1ac54826d42fa8d6b5d1c4b4edc8dc227ba2aa642e7ffb3993bbfbf99c971a",
-    "url": "https://cdn.modrinth.com/data/YOs4tZea/versions/73U02HbA/xercapaint-neoforge-1.21.1-2.0.1.jar",
-    "page": "https://modrinth.com/mod/joy-of-painting",
-    "license": {
-      "id": "GPL-3.0-or-later",
-      "name": "GNU General Public License v3.0 or later",
-      "url": null
-    },
-    "source_url": "https://github.com/ercanserteli/xercamods",
-    "project_id": "YOs4tZea",
-    "version_id": "73U02HbA"
-  },
-  {
-    "name": "Just Enough Items (JEI)",
-    "slug": "jei",
-    "version": "19.64.0.455",
-    "filename": "jei-1.21.1-neoforge-19.64.0.455.jar",
-    "sha512": "fdd02e57ce4dcf20b69860a5ace1b97d9a771486241179cf9edfe71e30c69bb4003b046d0cce8d8c4913b9689f1d8b04cf0542b0b04a6cf0b3b0465f3bb11702",
-    "url": "https://cdn.modrinth.com/data/u6dRKJwZ/versions/iv3KiVkE/jei-1.21.1-neoforge-19.64.0.455.jar",
-    "page": "https://modrinth.com/mod/jei",
-    "license": {
-      "id": "MIT",
-      "name": "MIT License",
-      "url": null
-    },
-    "source_url": "https://github.com/mezz/JustEnoughItems",
-    "project_id": "u6dRKJwZ",
-    "version_id": "iv3KiVkE"
-  },
-  {
-    "name": "KubeJS",
-    "slug": "kubejs",
-    "version": "2101.7.2-build.381",
-    "filename": "kubejs-neoforge-2101.7.2-build.381.jar",
-    "sha512": "f8286f9f371d0c1fb2b37e56b1dbb359dcfc5a9064a7384cbf6722450f5b5a77f05f55688d7a338b500a6f49590d51e3d3541664dfc0296e50fe573a34e5a529",
-    "url": "https://cdn.modrinth.com/data/umyGl7zF/versions/GDXCpKlp/kubejs-neoforge-2101.7.2-build.381.jar",
-    "page": "https://modrinth.com/mod/kubejs",
-    "license": {
-      "id": "LGPL-3.0-only",
-      "name": "GNU Lesser General Public License v3.0 only",
-      "url": null
-    },
-    "source_url": "https://github.com/KubeJS-Mods/KubeJS",
-    "project_id": "umyGl7zF",
-    "version_id": "GDXCpKlp"
-  },
-  {
-    "name": "L_Ender's Cataclysm",
-    "slug": "l_enders-cataclysm",
-    "version": "3.33",
-    "filename": "L_Ender's Cataclysm 1.21.1-3.33.jar",
-    "sha512": "289f6e8364a6e432f34803a47cff8381899a1df0fdc675170323b43fd1c09579b1320d8b4e0de5df65c609b738d450c13c89e240d6d79f607888da26b7724947",
-    "url": "https://cdn.modrinth.com/data/46KJle7n/versions/PsPYpoCC/L_Ender%27s%20Cataclysm%201.21.1-3.33.jar",
-    "page": "https://modrinth.com/mod/l_enders-cataclysm",
-    "license": {
-      "id": "CC-BY-NC-ND-4.0",
-      "name": "Creative Commons Attribution Non Commercial No Derivatives 4.0 International",
-      "url": null
-    },
-    "source_url": "https://github.com/lender544/new1.20.1/tree/master",
-    "project_id": "46KJle7n",
-    "version_id": "PsPYpoCC"
-  },
-  {
-    "name": "Lionfish-API",
-    "slug": "lionfish-api",
-    "version": "3.1",
-    "filename": "lionfishapi-3.1.jar",
-    "sha512": "fdd90f19d0424c3a837111291d6ac1547d62cbcedd43b74d3a8946912f9c5212a5ea239a6969eccf678289bcb77cbb9a937db01fdaf60e57826f9a99893d19cb",
-    "url": "https://cdn.modrinth.com/data/FoVacERa/versions/fTRMVgyZ/lionfishapi-3.1.jar",
-    "page": "https://modrinth.com/mod/lionfish-api",
-    "license": {
-      "id": "LGPL-3.0-only",
-      "name": "GNU Lesser General Public License v3.0 only",
-      "url": null
-    },
-    "source_url": "https://github.com/lender544/Lionfish-API",
-    "project_id": "FoVacERa",
-    "version_id": "fTRMVgyZ"
-  },
-  {
-    "name": "Lithium",
-    "slug": "lithium",
-    "version": "mc1.21.1-0.15.4-neoforge",
-    "filename": "lithium-neoforge-0.15.4+mc1.21.1.jar",
-    "sha512": "2735da2088b88a8bdcd4ad02a2b6fffbfd3925557cefd4fa54b5477dfb9e582ea7f521300c060f57dff1325dd21bff276b7333363ad3371ed6893e3de9eca9cd",
-    "url": "https://cdn.modrinth.com/data/gvQqBUqZ/versions/DDUrRVCA/lithium-neoforge-0.15.4%2Bmc1.21.1.jar",
-    "page": "https://modrinth.com/mod/lithium",
-    "license": {
-      "id": "LGPL-3.0-only",
-      "name": "GNU Lesser General Public License v3.0 only",
-      "url": null
-    },
-    "source_url": "https://github.com/caffeinemc/lithium-fabric",
-    "project_id": "gvQqBUqZ",
-    "version_id": "DDUrRVCA"
-  },
-  {
-    "name": "Lootr",
-    "slug": "lootr",
-    "version": "1.21.1-1.11.38.127",
-    "filename": "lootr-neoforge-1.21.1-1.11.38.127.jar",
-    "sha512": "7496051c1ba98f8801b8eb81773d1baec16166c3d2c5682476bd6f9433f794095099cea609fd5610525edb7c450b1bacd0011a31763e91c77c9a0034c8245ca3",
-    "url": "https://cdn.modrinth.com/data/EltpO5cN/versions/SPOrIzX8/lootr-neoforge-1.21.1-1.11.38.127.jar",
-    "page": "https://modrinth.com/mod/lootr",
-    "license": {
-      "id": "LicenseRef-All-Rights-Reserved",
-      "name": "",
-      "url": null
-    },
-    "source_url": "https://github.com/noobanidus/lootr",
-    "project_id": "EltpO5cN",
-    "version_id": "SPOrIzX8"
-  },
-  {
-    "name": "Mekanism",
-    "slug": "mekanism",
-    "version": "10.7.19.85",
-    "filename": "Mekanism-1.21.1-10.7.19.85.jar",
-    "sha512": "66745825330a98f3e4a5ea3a44aff8b00870f715c144edc38dd2f61b4240589600b58ae89efac3b54dbb5aa430b1059dac1a28fd71cac5cc9002bbeb5ba3f22b",
-    "url": "https://cdn.modrinth.com/data/Ce6I4WUE/versions/5KzzycBT/Mekanism-1.21.1-10.7.19.85.jar",
-    "page": "https://modrinth.com/mod/mekanism",
-    "license": {
-      "id": "MIT",
-      "name": "MIT License",
-      "url": null
-    },
-    "source_url": "https://github.com/mekanism/Mekanism",
-    "project_id": "Ce6I4WUE",
-    "version_id": "5KzzycBT"
-  },
-  {
-    "name": "Mekanism Generators",
-    "slug": "mekanism-generators",
-    "version": "10.7.19.85",
-    "filename": "MekanismGenerators-1.21.1-10.7.19.85.jar",
-    "sha512": "6c3d5b7ea2f67f43c3d169c97de2855a7085f38019cf426e015ccc8ca9bc4f66e96b1cdf4a9afdc92bef7b2e236f16c81415ed5e48736805d5961d29525316d6",
-    "url": "https://cdn.modrinth.com/data/OFVYKsAk/versions/a6gl7srE/MekanismGenerators-1.21.1-10.7.19.85.jar",
-    "page": "https://modrinth.com/mod/mekanism-generators",
-    "license": {
-      "id": "MIT",
-      "name": "MIT License",
-      "url": null
-    },
-    "source_url": "https://github.com/mekanism/Mekanism",
-    "project_id": "OFVYKsAk",
-    "version_id": "a6gl7srE"
-  },
-  {
-    "name": "MezzConfig",
-    "slug": "mezzconfig",
-    "version": "0.7.1",
-    "filename": "mezz_config-1.21.1-neoforge-0.7.1-standalone.jar",
-    "sha512": "e3576344d96b4734d35c7ceb969020ef728a666b771fb6da0465d08d940daff3c48352f6f3ca989edbe7fff57737d2fea4621f6422e858f95efe9fa70b46dfb2",
-    "url": "https://cdn.modrinth.com/data/7tEfOcA7/versions/V6oWFnxW/mezz_config-1.21.1-neoforge-0.7.1-standalone.jar",
-    "page": "https://modrinth.com/mod/mezzconfig",
-    "license": {
-      "id": "MIT",
-      "name": "MIT License",
-      "url": null
-    },
-    "source_url": "https://github.com/mezz/MezzConfig",
-    "project_id": "7tEfOcA7",
-    "version_id": "V6oWFnxW"
-  },
-  {
-    "name": "ModernFix",
-    "slug": "modernfix",
-    "version": "5.28.0+mc1.21.1",
-    "filename": "modernfix-neoforge-5.28.0+mc1.21.1.jar",
-    "sha512": "360e6f10ca3c88c65d3a579a17990bb9a385221376948e69b07856f71400b283815b746b7e8c844a1cb53830a2bf34fb7d4f2f060fda46a8355f45b3a2b88d90",
-    "url": "https://cdn.modrinth.com/data/nmDcB62a/versions/bxqTIGhS/modernfix-neoforge-5.28.0%2Bmc1.21.1.jar",
-    "page": "https://modrinth.com/mod/modernfix",
-    "license": {
-      "id": "LGPL-3.0-only",
-      "name": "GNU Lesser General Public License v3.0 only",
-      "url": null
-    },
-    "source_url": "https://github.com/embeddedt/ModernFix",
-    "project_id": "nmDcB62a",
-    "version_id": "bxqTIGhS"
-  },
-  {
-    "name": "Modopedia",
-    "slug": "modopedia",
-    "version": "1.1.11",
-    "filename": "modopedia-neoforge-1.21.1-1.1.11.jar",
-    "sha512": "9bec55e25a6efeae2aea3b6eed754815a3e2f4f84b62e1f15e453fca849451996fb70e4e75dac09ca55b97b9898ad73ab980237e9cd051f67ee045a305db57e7",
-    "url": "https://cdn.modrinth.com/data/SYrakyVL/versions/VlvXeRGz/modopedia-neoforge-1.21.1-1.1.11.jar",
-    "page": "https://modrinth.com/mod/modopedia",
-    "license": {
-      "id": "MIT",
-      "name": "MIT License",
-      "url": null
-    },
-    "source_url": "https://github.com/Favouriteless/Modopedia",
-    "project_id": "SYrakyVL",
-    "version_id": "VlvXeRGz"
-  },
-  {
-    "name": "Moonlight Lib",
-    "slug": "moonlight",
-    "version": "1.21.1-3.9.2",
-    "filename": "moonlight-1.21.1-3.9.2-neoforge.jar",
-    "sha512": "056a9b5d176907baf43b03087129d1ad08b85817e174074b4b9695f5612501ba139d933de059531589324a5eb9294d4fe287240866cae5d8b2926f7f3e05e172",
-    "url": "https://cdn.modrinth.com/data/twkfQtEc/versions/GqMmkb57/moonlight-1.21.1-3.9.2-neoforge.jar",
-    "page": "https://modrinth.com/mod/moonlight",
-    "license": {
-      "id": "LicenseRef-LGPL-with-additional-dependency-clause",
-      "name": "",
-      "url": "https://github.com/MehVahdJukaar/Moonlight/blob/1.20/license.md"
-    },
-    "source_url": "https://github.com/MehVahdJukaar/Moonlight/tree/multi-loader",
-    "project_id": "twkfQtEc",
-    "version_id": "GqMmkb57"
-  },
-  {
-    "name": "Mouse Tweaks",
-    "slug": "mouse-tweaks",
-    "version": "1.21-2.26.1-neoforge",
-    "filename": "MouseTweaks-neoforge-mc1.21-2.26.1.jar",
-    "sha512": "f95c0cc881211ee0442434976775e07aae40b4a2ba4e3a85455bc57ca9d3c991e239cd98374a8abd442dc9c378dcd9001e2caa1bf69991d424b5652dd7f3483b",
-    "url": "https://cdn.modrinth.com/data/aC3cM3Vq/versions/9I21YYxf/MouseTweaks-neoforge-mc1.21-2.26.1.jar",
-    "page": "https://modrinth.com/mod/mouse-tweaks",
-    "license": {
-      "id": "BSD-3-Clause",
-      "name": "BSD 3-Clause \"New\" or \"Revised\" License",
-      "url": null
-    },
-    "source_url": "https://github.com/YaLTeR/MouseTweaks",
-    "project_id": "aC3cM3Vq",
-    "version_id": "9I21YYxf"
-  },
-  {
-    "name": "Naturalist",
-    "slug": "naturalist",
-    "version": "2.0.7+1.21.1-neoforge",
-    "filename": "naturalist-2.0.7-neoforge-1.21.1.jar",
-    "sha512": "5d56ec2d1e5f994c9b63cf7578e9ed1be2cd4f58a055503e32bdd90c80d9802af04d3f6e1eec08394180e196ce32b2c2e71df8ba19d918e77df1694c9007e7e1",
-    "url": "https://cdn.modrinth.com/data/F8BQNPWX/versions/9Yn8ig4c/naturalist-2.0.7-neoforge-1.21.1.jar",
-    "page": "https://modrinth.com/mod/naturalist",
-    "license": {
-      "id": "LicenseRef-Custom",
-      "name": "",
-      "url": "https://github.com/starfish-studios/Naturalist/blob/1.19/LICENSE"
-    },
-    "source_url": null,
-    "project_id": "F8BQNPWX",
-    "version_id": "9Yn8ig4c"
-  },
-  {
-    "name": "Open Parties and Claims",
-    "slug": "open-parties-and-claims",
-    "version": "neoforge-1.21.1-0.34.1",
-    "filename": "open-parties-and-claims-neoforge-1.21.1-0.34.1.jar",
-    "sha512": "cb43838600b6dd2532ae6ca989aa78e698ba838103e39f38dd9a26b805b52a30c15b13c60206861c3b335bdc35edd37ea7d2d7fe98dc829e277534883abe126f",
-    "url": "https://cdn.modrinth.com/data/gF3BGWvG/versions/ZekDWLzZ/open-parties-and-claims-neoforge-1.21.1-0.34.1.jar",
-    "page": "https://modrinth.com/mod/open-parties-and-claims",
-    "license": {
-      "id": "LGPL-3.0-only",
-      "name": "GNU Lesser General Public License v3.0 only",
-      "url": null
-    },
-    "source_url": "https://github.com/thexaero/open-parties-and-claims",
-    "project_id": "gF3BGWvG",
-    "version_id": "ZekDWLzZ"
-  },
-  {
-    "name": "oωo (owo-lib)",
-    "slug": "owo-lib",
-    "version": "0.12.15.6-beta.1+1.21",
-    "filename": "owo-lib-neoforge-0.12.15.6-beta.1+1.21.jar",
-    "sha512": "fc843ef350c4af6748d9fd6ecd3c28f96262cf46d46a8329029f49ea4f9eb87238113a8a415e8bba2c4f346c718bf450194f6f5823dfbf1ae7312529a81c3e5c",
-    "url": "https://cdn.modrinth.com/data/ccKDOlHs/versions/wbdHEItB/owo-lib-neoforge-0.12.15.6-beta.1%2B1.21.jar",
-    "page": "https://modrinth.com/mod/owo-lib",
-    "license": {
-      "id": "MIT",
-      "name": "MIT License",
-      "url": null
-    },
-    "source_url": "https://github.com/glisco03/owo-lib",
-    "project_id": "ccKDOlHs",
-    "version_id": "wbdHEItB"
-  },
-  {
-    "name": "Paragliders",
-    "slug": "paragliders",
-    "version": "21.1.5",
-    "filename": "Paraglider-neoforge-21.1.5.jar",
-    "sha512": "b2d986b5eb21b12ad59b0b4ac3f4ac00457562031064eada7870c023f22ba06b57712d67a0a11e4914ad4ebba51860ee37060b8b20baee1efa16738f97802434",
-    "url": "https://cdn.modrinth.com/data/esqWA0aQ/versions/tkTruHIA/Paraglider-neoforge-21.1.5.jar",
-    "page": "https://modrinth.com/mod/paragliders",
-    "license": {
-      "id": "GPL-3.0-or-later",
-      "name": "GNU General Public License v3.0 or later",
-      "url": null
-    },
-    "source_url": "https://github.com/Tictim/Paraglider",
-    "project_id": "esqWA0aQ",
-    "version_id": "tkTruHIA"
-  },
-  {
-    "name": "Patchouli",
-    "slug": "patchouli",
-    "version": "1.21.1-93-neoforge",
-    "filename": "Patchouli-1.21.1-93-NEOFORGE.jar",
-    "sha512": "0b5c172db9a6eeecb5ca44b359a83548c3a60be7ff313959acdfc1e5b8039736c18e57e947d435b52d06da31159d2d02ea36e5742668dbc826308a4c99e4039f",
-    "url": "https://cdn.modrinth.com/data/nU0bVIaL/versions/BIogJv2D/Patchouli-1.21.1-93-NEOFORGE.jar",
-    "page": "https://modrinth.com/mod/patchouli",
-    "license": {
-      "id": "CC-BY-NC-SA-3.0",
-      "name": "Creative Commons Attribution Non Commercial Share Alike 3.0 Unported",
-      "url": null
-    },
-    "source_url": "https://github.com/VazkiiMods/Patchouli/",
-    "project_id": "nU0bVIaL",
-    "version_id": "BIogJv2D"
-  },
-  {
-    "name": "ReMorphed | Identity-style Morphing, Rebuilt",
-    "slug": "remorphed",
-    "version": "1.21-neoforge-4.2",
-    "filename": "remorphed-4.2.jar",
-    "sha512": "0283d0144fbaf33986053255fdf41aab7f1c3f239b0a5d29ef57838e9dd781e5d378b47d88e0aec69e446997f6df8a0065881f7cab62d98cb1a7a6ba6d2cc4fe",
-    "url": "https://cdn.modrinth.com/data/8aeV5uJW/versions/JcEPAMP3/remorphed-4.2.jar",
-    "page": "https://modrinth.com/mod/remorphed",
-    "license": {
-      "id": "LGPL-3.0-or-later",
-      "name": "GNU Lesser General Public License v3.0 or later",
-      "url": "https://github.com/ToCraft/Remorphed/blob/1.20.2/LICENSE.md"
-    },
-    "source_url": "https://github.com/ToCraft/Remorphed",
-    "project_id": "8aeV5uJW",
-    "version_id": "JcEPAMP3"
-  },
-  {
-    "name": "Resourceful Config",
-    "slug": "resourceful-config",
-    "version": "3.0.11",
-    "filename": "resourcefulconfig-neoforge-1.21-3.0.11.jar",
-    "sha512": "8e4ccc37732b3f5190e7e98df34dbc1339fe614494fcabf1aeaeab9ad8e5993522964b51be31882000c08c48a6d0096b5458364415bb81f2b2b775a7daf2eb87",
-    "url": "https://cdn.modrinth.com/data/M1953qlQ/versions/lSbyRD6v/resourcefulconfig-neoforge-1.21-3.0.11.jar",
-    "page": "https://modrinth.com/mod/resourceful-config",
-    "license": {
-      "id": "MIT",
-      "name": "MIT License",
-      "url": null
-    },
-    "source_url": "https://github.com/Team-Resourceful/Resourceful-Config",
-    "project_id": "M1953qlQ",
-    "version_id": "lSbyRD6v"
-  },
-  {
-    "name": "Resourceful Lib",
-    "slug": "resourceful-lib",
-    "version": "3.0.12",
-    "filename": "resourcefullib-neoforge-1.21-3.0.12.jar",
-    "sha512": "a9d20e345faa9bcb297bd95ac9524205834804d1bb13518397dd4f7f62b352b08c3339ee7f7870d3669078ceeb33d5c31ea527aecce4b31d62ec1ff7d8b562c8",
-    "url": "https://cdn.modrinth.com/data/G1hIVOrD/versions/x99nCLTm/resourcefullib-neoforge-1.21-3.0.12.jar",
-    "page": "https://modrinth.com/mod/resourceful-lib",
-    "license": {
-      "id": "MIT",
-      "name": "MIT License",
-      "url": null
-    },
-    "source_url": "https://github.com/Team-Resourceful/ResourcefulLib",
-    "project_id": "G1hIVOrD",
-    "version_id": "x99nCLTm"
-  },
-  {
-    "name": "Rhino",
-    "slug": "rhino",
-    "version": "2101.2.7-build.85+Rhino-1.21",
-    "filename": "rhino-2101.2.7-build.85.jar",
-    "sha512": "0a6c7f4410281aeb03b815ec03487a8e80a4d3dae013d81282e447bf9c08144ef57318af614ea6d40b7d9a8c25031c557890ec792a5895a82467c1643116f693",
-    "url": "https://cdn.modrinth.com/data/sk9knFPE/versions/cQ4POTah/rhino-2101.2.7-build.85.jar",
-    "page": "https://modrinth.com/mod/rhino",
-    "license": {
-      "id": "MPL-2.0",
-      "name": "Mozilla Public License 2.0",
-      "url": null
-    },
-    "source_url": "https://github.com/KubeJS-Mods/Rhino",
-    "project_id": "sk9knFPE",
-    "version_id": "cQ4POTah"
-  },
-  {
-    "name": "Ribbits",
-    "slug": "ribbits",
-    "version": "4.1.6",
-    "filename": "Ribbits-1.21.1-NeoForge-4.1.6.jar",
-    "sha512": "5e78b0d63757d5904b96e0c4565d56832ca42b1cbba939b98101f848f618cfcda94d5aeadeacb0faff85bdd05fb071f2df551a42c3e7d0e3a2564adbec227931",
-    "url": "https://cdn.modrinth.com/data/8YcE8y4T/versions/XrUKaWrw/Ribbits-1.21.1-NeoForge-4.1.6.jar",
-    "page": "https://modrinth.com/mod/ribbits",
-    "license": {
-      "id": "LGPL-3.0-only",
-      "name": "GNU Lesser General Public License v3.0 only",
-      "url": null
-    },
-    "source_url": "https://github.com/yungnickyoung/Ribbits",
-    "project_id": "8YcE8y4T",
-    "version_id": "XrUKaWrw"
-  },
-  {
-    "name": "Simple Voice Chat",
-    "slug": "simple-voice-chat",
-    "version": "neoforge-1.21.1-2.6.22",
-    "filename": "voicechat-neoforge-1.21.1-2.6.22.jar",
-    "sha512": "309e3b18e299b2bccf9128dbb05c2603a9860f7cd68858d23f8fdb8265ea85ec7fb1655c95b87c0a9522ae1fd6380b26e4a4c31207f9c7af80870fcc6207abad",
-    "url": "https://cdn.modrinth.com/data/9eGKb6K1/versions/2s7zUspF/voicechat-neoforge-1.21.1-2.6.22.jar",
-    "page": "https://modrinth.com/mod/simple-voice-chat",
-    "license": {
-      "id": "LicenseRef-All-Rights-Reserved",
-      "name": "",
-      "url": null
-    },
-    "source_url": "https://github.com/henkelmax/simple-voice-chat",
-    "project_id": "9eGKb6K1",
-    "version_id": "2s7zUspF"
-  },
-  {
-    "name": "Sodium",
-    "slug": "sodium",
-    "version": "mc1.21.1-0.8.13-neoforge",
-    "filename": "sodium-neoforge-0.8.13+mc1.21.1.jar",
-    "sha512": "4f537696af95411e9daf15795fb5fcbc49913d488a96fa912fa8f1d7db408710995e8a1461190f3cd0f8217bf9e35e9539176592428ed587ca2d7aa84450a390",
-    "url": "https://cdn.modrinth.com/data/AANobbMI/versions/uMOpc5uV/sodium-neoforge-0.8.13%2Bmc1.21.1.jar",
-    "page": "https://modrinth.com/mod/sodium",
-    "license": {
-      "id": "LicenseRef-Polyform-Shield-1.0.0",
-      "name": "",
-      "url": "https://github.com/CaffeineMC/sodium/blob/dev/LICENSE.md"
-    },
-    "source_url": "https://github.com/CaffeineMC/sodium",
-    "project_id": "AANobbMI",
-    "version_id": "uMOpc5uV"
-  },
-  {
-    "name": "Sophisticated Backpacks",
-    "slug": "sophisticated-backpacks",
-    "version": "1.21.1-3.26.23.2263",
-    "filename": "sophisticatedbackpacks-1.21.1-3.26.23.2263.jar",
-    "sha512": "827f9f09a645f21a12357729f43e1dd3629ab62c6413eac39bdea9f503a4fb1de4db9fc35dce64f74b0b6e5cdf2b7c8a5de46e66c30c75e35d3454947763a083",
-    "url": "https://cdn.modrinth.com/data/TyCTlI4b/versions/8YikAvYD/sophisticatedbackpacks-1.21.1-3.26.23.2263.jar",
-    "page": "https://modrinth.com/mod/sophisticated-backpacks",
-    "license": {
-      "id": "LicenseRef-All-Rights-Reserved",
-      "name": "",
-      "url": null
-    },
-    "source_url": "https://github.com/P3pp3rF1y/SophisticatedBackpacks",
-    "project_id": "TyCTlI4b",
-    "version_id": "8YikAvYD"
-  },
-  {
-    "name": "Sophisticated Core",
-    "slug": "sophisticated-core",
-    "version": "1.21.1-1.5.44.2506",
-    "filename": "sophisticatedcore-1.21.1-1.5.44.2506.jar",
-    "sha512": "b2415242a697a1473bec056088d7c1f7a0f789961003bbea14d11c7775dcad0b7bedc54482b17da9943a8209514e65a16f64d15e0ac6dfc0820f13d0cbeec15d",
-    "url": "https://cdn.modrinth.com/data/nmoqTijg/versions/rgBL8ySN/sophisticatedcore-1.21.1-1.5.44.2506.jar",
-    "page": "https://modrinth.com/mod/sophisticated-core",
-    "license": {
-      "id": "LicenseRef-All-Rights-Reserved",
-      "name": "",
-      "url": null
-    },
-    "source_url": "https://github.com/P3pp3rF1y/SophisticatedCore",
-    "project_id": "nmoqTijg",
-    "version_id": "rgBL8ySN"
-  },
-  {
-    "name": "StateObserver",
-    "slug": "stateobserver",
-    "version": "1.6.4",
-    "filename": "stateobserver-neoforge-1.21.1-1.6.4.jar",
-    "sha512": "3a10dc4be8639e8fa484f0f974bed7d01d9aef0d60d588390f32313940caff7f57fccf1a32ec5822953da26e40c0b82aeeaa79c9aa71463b8f826c4e26f9f983",
-    "url": "https://cdn.modrinth.com/data/D1lhcTKz/versions/UBLIkKTR/stateobserver-neoforge-1.21.1-1.6.4.jar",
-    "page": "https://modrinth.com/mod/stateobserver",
-    "license": {
-      "id": "LGPL-3.0-or-later",
-      "name": "GNU Lesser General Public License v3.0 or later",
-      "url": null
-    },
-    "source_url": "https://github.com/Favouriteless/StateObserver",
-    "project_id": "D1lhcTKz",
-    "version_id": "UBLIkKTR"
-  },
-  {
-    "name": "Storage Drawers",
-    "slug": "storagedrawers",
-    "version": "1.21.1-13.11.4",
-    "filename": "StorageDrawers-neoforge-1.21.1-13.11.4.jar",
-    "sha512": "df97b8b5053a902264a236a71e7585b78d9d48a0bce585033aa8b169896d775f6fda462cfc77431af79cc596ab356eb9642e0c69a205a46b02d4d6f7ab3e74e9",
-    "url": "https://cdn.modrinth.com/data/guitPqEi/versions/px0CCB06/StorageDrawers-neoforge-1.21.1-13.11.4.jar",
-    "page": "https://modrinth.com/mod/storagedrawers",
-    "license": {
-      "id": "MIT",
-      "name": "MIT License",
-      "url": null
-    },
-    "source_url": "https://github.com/jaquadro/StorageDrawers",
-    "project_id": "guitPqEi",
-    "version_id": "px0CCB06"
-  },
-  {
-    "name": "Supplementaries",
-    "slug": "supplementaries",
-    "version": "1.21.1-4.1.4",
-    "filename": "supplementaries-1.21.1-4.1.4-neoforge.jar",
-    "sha512": "13bee8c952bdcd3ad646da308b0b919be4bb35e19e33481cb9281d67279e63a638213a7064c0528709e4aceec2dea197ea360f0b4b83702e65b28f597bee7e96",
-    "url": "https://cdn.modrinth.com/data/fFEIiSDQ/versions/JuYIXjpy/supplementaries-1.21.1-4.1.4-neoforge.jar",
-    "page": "https://modrinth.com/mod/supplementaries",
-    "license": {
-      "id": "LicenseRef-Supplementaries-Team-License",
-      "name": "",
-      "url": "https://github.com/MehVahdJukaar/Supplementaries-Team-License/blob/main/LICENSE.md"
-    },
-    "source_url": "https://github.com/MehVahdJukaar/Supplementaries",
-    "project_id": "fFEIiSDQ",
-    "version_id": "JuYIXjpy"
-  },
-  {
-    "name": "The Aether",
-    "slug": "aether",
-    "version": "1.21.1-1.5.10-neoforge",
-    "filename": "aether-1.21.1-1.5.10-neoforge.jar",
-    "sha512": "4b004daed6d09362646e204f068dee28e80523e705e862778036c492775672071ca9cc95f9574a842f34d2e058b46138c6154c6a2f251dcdad7a8803907dad46",
-    "url": "https://cdn.modrinth.com/data/YhmgMVyu/versions/K5X5qMwG/aether-1.21.1-1.5.10-neoforge.jar",
-    "page": "https://modrinth.com/mod/aether",
-    "license": {
-      "id": "LicenseRef-Custom",
-      "name": "",
-      "url": "https://github.com/The-Aether-Team/The-Aether#scroll-license-information"
-    },
-    "source_url": "https://github.com/The-Aether-Team/The-Aether",
-    "project_id": "YhmgMVyu",
-    "version_id": "K5X5qMwG"
-  },
-  {
     "name": "The Twilight Forest",
     "slug": "twilightforest",
     "version": "4.8.3345",
@@ -1142,107 +1726,5 @@
       "id": "LGPL-2.1-only"
     },
     "source_url": "https://github.com/TeamTwilight/twilightforest"
-  },
-  {
-    "name": "Waystones",
-    "slug": "waystones",
-    "version": "21.1.47+neoforge-1.21.1",
-    "filename": "waystones-neoforge-1.21.1-21.1.47.jar",
-    "sha512": "24ee96445e68827b66d4e64e9670c6df4a635300afab7909a99764bf00182d1d0ea48808ae2d5041143dbad425662068f9ccdc55ad21bbdf9ed9e64f7c9e4d35",
-    "url": "https://cdn.modrinth.com/data/LOpKHB2A/versions/sE6fMBGR/waystones-neoforge-1.21.1-21.1.47.jar",
-    "page": "https://modrinth.com/mod/waystones",
-    "license": {
-      "id": "LicenseRef-All-Rights-Reserved",
-      "name": "",
-      "url": "https://mods.twelveiterations.com/permissions"
-    },
-    "source_url": "https://github.com/TwelveIterations/Waystones",
-    "project_id": "LOpKHB2A",
-    "version_id": "sE6fMBGR"
-  },
-  {
-    "name": "woodwalkers",
-    "slug": "woodwalkers",
-    "version": "1.21-neoforge-5.8.13",
-    "filename": "walkers-5.8.13.jar",
-    "sha512": "218a69fc90cc9f9faff44f6715f09e0678b12e8730d4a05d40fb168f2124de4a9633718a149de2bad57c88d091c1709fab9d607222d0f52ffce3f1bc1b28270b",
-    "url": "https://cdn.modrinth.com/data/Sr1HeD8z/versions/k5PBmBwF/walkers-5.8.13.jar",
-    "page": "https://modrinth.com/mod/woodwalkers",
-    "license": {
-      "id": "MIT",
-      "name": "MIT License",
-      "url": "https://github.com/ToCraft/woodwalkers-mod/blob/main/LICENSE"
-    },
-    "source_url": "https://github.com/ToCraft/woodwalkers-mod",
-    "project_id": "Sr1HeD8z",
-    "version_id": "k5PBmBwF"
-  },
-  {
-    "name": "Xaero's Minimap",
-    "slug": "xaeros-minimap",
-    "version": "neoforge-1.21.1-26.6.0",
-    "filename": "xaerominimap-neoforge-1.21.1-26.6.0.jar",
-    "sha512": "d56b93ddb921285624b491d6a85aba23748bec9974867399c881c257eb25a746df92a735473adf3a6875e0928a56ff78245d5238eb9207b0e45c3fec20c896dc",
-    "url": "https://cdn.modrinth.com/data/1bokaNcj/versions/irjR7dHk/xaerominimap-neoforge-1.21.1-26.6.0.jar",
-    "page": "https://modrinth.com/mod/xaeros-minimap",
-    "license": {
-      "id": "LicenseRef-All-Rights-Reserved",
-      "name": "",
-      "url": null
-    },
-    "source_url": null,
-    "project_id": "1bokaNcj",
-    "version_id": "irjR7dHk"
-  },
-  {
-    "name": "Xaero's World Map",
-    "slug": "xaeros-world-map",
-    "version": "neoforge-1.21.1-1.47.0",
-    "filename": "xaeroworldmap-neoforge-1.21.1-1.47.0.jar",
-    "sha512": "4d2d78bc85afa002f682ef344b7284cf1baa4903cc5a11cd1d7bd260ac63952580ae717bab47079540ead633cdd5d8e4fdf230dc99a68bcb7a269500e7dada13",
-    "url": "https://cdn.modrinth.com/data/NcUtCpym/versions/SnQ4SoDe/xaeroworldmap-neoforge-1.21.1-1.47.0.jar",
-    "page": "https://modrinth.com/mod/xaeros-world-map",
-    "license": {
-      "id": "LicenseRef-All-Rights-Reserved",
-      "name": "",
-      "url": null
-    },
-    "source_url": null,
-    "project_id": "NcUtCpym",
-    "version_id": "SnQ4SoDe"
-  },
-  {
-    "name": "YetAnotherConfigLib (YACL)",
-    "slug": "yacl",
-    "version": "3.8.2+1.21.1-neoforge",
-    "filename": "yet_another_config_lib_v3-3.8.2+1.21.1-neoforge.jar",
-    "sha512": "583de19b927ce8050c2b7d5e60b75accc69e325e5aac85c27994c82a9dec2e4e078343fa1d4c3a10d4bd7e0e524e0b3b246a18cf03db01e363a1e6f865adcf48",
-    "url": "https://cdn.modrinth.com/data/1eAoo2KR/versions/7TVdVtxF/yet_another_config_lib_v3-3.8.2%2B1.21.1-neoforge.jar",
-    "page": "https://modrinth.com/mod/yacl",
-    "license": {
-      "id": "LGPL-3.0-or-later",
-      "name": "GNU Lesser General Public License v3.0 or later",
-      "url": null
-    },
-    "source_url": "https://github.com/isXander/YetAnotherConfigLib",
-    "project_id": "1eAoo2KR",
-    "version_id": "7TVdVtxF"
-  },
-  {
-    "name": "YUNG's API",
-    "slug": "yungs-api",
-    "version": "1.21.1-NeoForge-5.1.9",
-    "filename": "YungsApi-1.21.1-NeoForge-5.1.9.jar",
-    "sha512": "7e3cf0b429e8a1c51dca094c2d8eabf12245bb42cbcd8b6e3e54959f931bef93201b81a08d200b417059aaa438e8eb445c3978a09568597bfb588199b7775967",
-    "url": "https://cdn.modrinth.com/data/Ua7DFN59/versions/2prKITKh/YungsApi-1.21.1-NeoForge-5.1.9.jar",
-    "page": "https://modrinth.com/mod/yungs-api",
-    "license": {
-      "id": "LGPL-3.0-only",
-      "name": "GNU Lesser General Public License v3.0 only",
-      "url": null
-    },
-    "source_url": "https://github.com/YUNG-GANG/YUNGs-API",
-    "project_id": "Ua7DFN59",
-    "version_id": "2prKITKh"
   }
 ]
