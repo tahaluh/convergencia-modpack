@@ -4,9 +4,9 @@
 
 1. Extraia o ZIP inteiro numa pasta.
 2. Abra **JOGAR.bat** e aguarde.
-3. No launcher, entre na sua conta Microsoft, selecione **Convergencia 2.0** e clique **Jogar**.
+3. No launcher, entre na sua conta Microsoft, selecione **Convergencia 2.1** e clique **Jogar**.
 
-O instalador prepara Java 21, SKlauncher oficial, NeoForge 21.1.268 e os 74 mods. Cria um atalho Convergencia na área de trabalho quando permitido. Para jogar de novo, use esse atalho ou o mesmo JOGAR.bat.
+O instalador prepara Java 21, SKlauncher oficial, NeoForge 21.1.268 e os 92 arquivos de mods e bibliotecas. Cria um atalho Convergencia na área de trabalho quando permitido. Para jogar de novo, use esse atalho ou o mesmo JOGAR.bat.
 
 ```text
 Convergencia/
