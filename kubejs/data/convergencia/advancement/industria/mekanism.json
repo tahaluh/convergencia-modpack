@@ -1,0 +1,28 @@
+{
+  "display": {
+    "icon": {
+      "id": "mekanism:enrichment_chamber"
+    },
+    "title": "Indústria elétrica",
+    "description": "Construa uma Enrichment Chamber para processar recursos.",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "obter": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "mekanism:enrichment_chamber"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "parent": "convergencia:industria/mecanismo"
+}

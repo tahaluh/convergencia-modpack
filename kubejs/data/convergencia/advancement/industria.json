@@ -1,0 +1,19 @@
+{
+  "display": {
+    "icon": {
+      "id": "create:cogwheel"
+    },
+    "title": "Indústria",
+    "description": "Da primeira engrenagem ao reator e a fabrica automatizada.",
+    "frame": "task",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "inicio": {
+      "trigger": "minecraft:tick"
+    }
+  },
+  "parent": "convergencia:inicio"
+}

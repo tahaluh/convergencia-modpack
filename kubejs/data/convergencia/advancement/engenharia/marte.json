@@ -1,0 +1,28 @@
+{
+  "display": {
+    "icon": {
+      "id": "ad_astra:ostrum_ingot"
+    },
+    "title": "O planeta vermelho",
+    "description": "Obtenha Ostrum. Uma unidade faz parte do Emblema do Explorador.",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "obter": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ad_astra:ostrum_ingot"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "parent": "convergencia:engenharia/foguete_2"
+}

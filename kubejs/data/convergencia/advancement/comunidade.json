@@ -1,0 +1,19 @@
+{
+  "display": {
+    "icon": {
+      "id": "exposure:camera"
+    },
+    "title": "A vida entre aventuras",
+    "description": "Um lugar para cozinhar, criar dragoes, tocar musica e guardar lembrancas.",
+    "frame": "task",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "inicio": {
+      "trigger": "minecraft:tick"
+    }
+  },
+  "parent": "convergencia:inicio"
+}

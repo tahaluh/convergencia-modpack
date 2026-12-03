@@ -1,0 +1,19 @@
+{
+  "display": {
+    "icon": {
+      "id": "computercraft:computer_normal"
+    },
+    "title": "Computadores e foguetes",
+    "description": "Automatizem a base e preparem uma expedicao espacial.",
+    "frame": "task",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "inicio": {
+      "trigger": "minecraft:tick"
+    }
+  },
+  "parent": "convergencia:inicio"
+}

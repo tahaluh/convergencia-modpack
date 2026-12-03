@@ -1,0 +1,517 @@
+Ad Astra | 1.16.26
+Arquivo: adastra-1.21.1-1.16.26-neoforge.jar
+Projeto: https://modrinth.com/mod/ad-astra
+Download: https://cdn.modrinth.com/data/3ufwT9JF/versions/9pnKHdCG/adastra-1.21.1-1.16.26-neoforge.jar
+Licenca: LicenseRef-Terrarium-Licence
+Codigo-fonte: https://github.com/terrarium-earth/Ad-Astra
+
+AppleSkin | 3.0.9+mc1.21
+Arquivo: appleskin-neoforge-mc1.21-3.0.9.jar
+Projeto: https://modrinth.com/mod/appleskin
+Download: https://cdn.modrinth.com/data/EsAfCjCV/versions/uAKA6Laj/appleskin-neoforge-mc1.21-3.0.9.jar
+Licenca: Unlicense
+Codigo-fonte: https://github.com/squeek502/AppleSkin
+
+Applied Energistics 2 | 19.2.20
+Arquivo: appliedenergistics2-19.2.20.jar
+Projeto: https://modrinth.com/mod/ae2
+Download: https://cdn.modrinth.com/data/XxWD5pD3/versions/7Ac6mXbf/appliedenergistics2-19.2.20.jar
+Licenca: LicenseRef-Multiple
+Codigo-fonte: https://github.com/AppliedEnergistics/Applied-Energistics-2
+
+Architectury API | 13.0.12+neoforge
+Arquivo: architectury-13.0.12-neoforge.jar
+Projeto: https://modrinth.com/mod/architectury-api
+Download: https://cdn.modrinth.com/data/lhGA9TYQ/versions/xGfBrBzj/architectury-13.0.12-neoforge.jar
+Licenca: LGPL-3.0-only
+Codigo-fonte: https://github.com/architectury/architectury
+
+Ars Nouveau | 5.14.0
+Arquivo: ars_nouveau-1.21.1-5.14.0.jar
+Projeto: https://modrinth.com/mod/ars-nouveau
+Download: https://cdn.modrinth.com/data/TKB6INcv/versions/QdnXYimH/ars_nouveau-1.21.1-5.14.0.jar
+Licenca: LicenseRef-All-Rights-Reserved
+Codigo-fonte: https://github.com/baileyholl/Ars-Nouveau
+
+Artifacts | 13.2.5
+Arquivo: artifacts-neoforge-13.2.5.jar
+Projeto: https://modrinth.com/mod/artifacts
+Download: https://cdn.modrinth.com/data/P0Mu4wcQ/versions/lMfuK0o7/artifacts-neoforge-13.2.5.jar
+Licenca: MIT
+Codigo-fonte: https://github.com/ochotonida/artifacts
+
+AstikorCarts Redux | 1.2.4
+Arquivo: astikorcartsredux-1.2.4.jar
+Projeto: https://modrinth.com/mod/astikorcarts-redux
+Download: https://cdn.modrinth.com/data/mnLFouB0/versions/JtPCk233/astikorcartsredux-1.2.4.jar
+Licenca: MIT
+Codigo-fonte: https://github.com/jusipat/astikor-carts-redux
+
+Balm | 21.0.67+neoforge-1.21.1
+Arquivo: balm-neoforge-1.21.1-21.0.67.jar
+Projeto: https://modrinth.com/mod/balm
+Download: https://cdn.modrinth.com/data/MBAkmtvl/versions/gMedgtzL/balm-neoforge-1.21.1-21.0.67.jar
+Licenca: LicenseRef-All-Rights-Reserved
+Codigo-fonte: https://github.com/TwelveIterations/Balm
+
+Better Advanced Tooltips | 2101.1.0-build.5
+Arquivo: better-advanced-tooltips-2101.1.0-build.5.jar
+Projeto: https://modrinth.com/mod/better-advanced-tooltips
+Download: https://cdn.modrinth.com/data/iHLDc0eo/versions/uPFbnD32/better-advanced-tooltips-2101.1.0-build.5.jar
+Licenca: MIT
+Codigo-fonte: https://github.com/latvian-dev/better-advanced-tooltips
+
+Brewin' And Chewin' | 4.5.0+1.21.1-neoforge
+Arquivo: BrewinAndChewin-neoforge-4.5.0+1.21.1.jar
+Projeto: https://modrinth.com/mod/brewin-and-chewin
+Download: https://cdn.modrinth.com/data/hIu9KJTT/versions/MbcR48Ou/BrewinAndChewin-neoforge-4.5.0%2B1.21.1.jar
+Licenca: LicenseRef-All-Rights-Reserved
+Codigo-fonte: https://github.com/Monad-Modding/BrewinAndChewin
+
+Building Gadgets 2 | Building Gadgets 2 21.1.1
+Arquivo: buildinggadgets2-21.1.1.jar
+Projeto: https://www.curseforge.com/minecraft/mc-mods/building-gadgets
+Download: https://edge.forgecdn.net/files/9310/471/buildinggadgets2-21.1.1.jar
+Licenca: MIT
+Codigo-fonte: https://github.com/Direwolf20-MC/BuildingGadgets2
+
+Carry On | 2.2.6
+Arquivo: carryon-neoforge-1.21.1-2.2.6.13.jar
+Projeto: https://modrinth.com/mod/carry-on
+Download: https://cdn.modrinth.com/data/joEfVgkn/versions/PV8oLZ1q/carryon-neoforge-1.21.1-2.2.6.13.jar
+Licenca: LGPL-3.0-only
+Codigo-fonte: https://github.com/Tschipp/CarryOn
+
+CC: Tweaked | 1.122.0
+Arquivo: cc-tweaked-1.21.1-forge-1.122.0.jar
+Projeto: https://modrinth.com/mod/cc-tweaked
+Download: https://cdn.modrinth.com/data/gu7yAYhd/versions/2jhB1Ii4/cc-tweaked-1.21.1-forge-1.122.0.jar
+Licenca: LicenseRef-CCPL
+Codigo-fonte: https://github.com/cc-tweaked/CC-Tweaked/
+
+Chalk | Chalk - NeoForge 1.21.1 - 2.0.4
+Arquivo: chalk-neoforge-1.21.1-2.0.4.jar
+Projeto: https://www.curseforge.com/minecraft/mc-mods/chalk
+Download: https://edge.forgecdn.net/files/9848/239/chalk-neoforge-1.21.1-2.0.4.jar
+Licenca: MIT
+Codigo-fonte: https://github.com/mortuusars/Chalk
+
+Comforts | 9.0.5+1.21.1
+Arquivo: comforts-neoforge-9.0.5+1.21.1.jar
+Projeto: https://modrinth.com/mod/comforts
+Download: https://cdn.modrinth.com/data/SaCpeal4/versions/3kpPjcTc/comforts-neoforge-9.0.5%2B1.21.1.jar
+Licenca: LGPL-3.0-or-later
+Codigo-fonte: https://github.com/illusivesoulworks/comforts
+
+Common Storage Lib | 0.0.10
+Arquivo: common-storage-lib-neoforge-1.21.1-0.0.10.jar
+Projeto: https://modrinth.com/mod/common-storage-lib
+Download: https://cdn.modrinth.com/data/RgLrNK7l/versions/SCkdlli6/common-storage-lib-neoforge-1.21.1-0.0.10.jar
+Licenca: MIT
+Codigo-fonte: https://github.com/terrarium-earth/Common-Storage-Lib
+
+CraftedCore | 1.21-neoforge-5.8.3
+Arquivo: craftedcore-5.8.3.jar
+Projeto: https://modrinth.com/mod/crafted-core
+Download: https://cdn.modrinth.com/data/Dg7PHdkJ/versions/T4KaObAV/craftedcore-5.8.3.jar
+Licenca: LGPL-3.0-only
+Codigo-fonte: https://github.com/ToCraft/craftedcore
+
+Create | 6.0.10+mc1.21.1
+Arquivo: create-1.21.1-6.0.10.jar
+Projeto: https://modrinth.com/mod/create
+Download: https://cdn.modrinth.com/data/LNytGWDc/versions/UjX6dr61/create-1.21.1-6.0.10.jar
+Licenca: LicenseRef-Create-Mod-License
+Codigo-fonte: https://github.com/Creators-of-Create/Create
+
+Create Crafts & Additions | neoforge-1.21.1-1.7.2
+Arquivo: createaddition-1.7.2.jar
+Projeto: https://modrinth.com/mod/createaddition
+Download: https://cdn.modrinth.com/data/kU1G12Nn/versions/hsjVajlP/createaddition-1.7.2.jar
+Licenca: MIT
+Codigo-fonte: https://github.com/mrh0/createaddition
+
+Critters and Companions | 2.7.0
+Arquivo: crittersandcompanions-neoforge-1.21.1-2.7.0.jar
+Projeto: https://modrinth.com/mod/critters-and-companions
+Download: https://cdn.modrinth.com/data/Yd4wb5wZ/versions/aeDUpTJS/crittersandcompanions-neoforge-1.21.1-2.7.0.jar
+Licenca: LicenseRef-All-Rights-Reserved
+Codigo-fonte: https://github.com/bonsaistudi0s/CrittersAndCompanions
+
+Curios API | 9.6.1+1.21.1
+Arquivo: curios-neoforge-9.6.1+1.21.1.jar
+Projeto: https://modrinth.com/mod/curios
+Download: https://cdn.modrinth.com/data/vvuO3ImH/versions/8lywiRts/curios-neoforge-9.6.1%2B1.21.1.jar
+Licenca: LGPL-3.0-or-later
+Codigo-fonte: https://github.com/TheIllusiveC4/Curios
+
+Doggy Talents Next | 1.19.3
+Arquivo: DoggyTalentsNext-1.21.1-1.19.3.jar
+Projeto: https://modrinth.com/mod/doggy-talents-next
+Download: https://cdn.modrinth.com/data/oXgmplvv/versions/q5rkuGXe/DoggyTalentsNext-1.21.1-1.19.3.jar
+Licenca: LGPL-3.0-only
+Codigo-fonte: https://github.com/DashieDev/DoggyTalentsNext
+
+Dragon Mounts Remastered | 1.9.2
+Arquivo: Dragon Mounts Remastered-1.21.1-1.9.2.jar
+Projeto: https://modrinth.com/mod/dmr
+Download: https://cdn.modrinth.com/data/DUx05jFK/versions/k5zQJ1Hr/Dragon%20Mounts%20Remastered-1.21.1-1.9.2.jar
+Licenca: LicenseRef-PolyForm-Noncommercial-1.0.0
+Codigo-fonte: https://github.com/Wyrmheart-Team/Dragon_Mounts_Remastered
+
+EMI | 1.1.24+1.21.1+neoforge
+Arquivo: emi-1.1.24+1.21.1+neoforge.jar
+Projeto: https://modrinth.com/mod/emi
+Download: https://cdn.modrinth.com/data/fRiHVvU7/versions/5sIPA1To/emi-1.1.24%2B1.21.1%2Bneoforge.jar
+Licenca: MIT
+Codigo-fonte: https://github.com/emilyploszaj/emi/
+
+Enchanted: Witchcraft | 4.2.7
+Arquivo: enchanted-neoforge-1.21.1-4.2.7.jar
+Projeto: https://modrinth.com/mod/enchanted-witchcraft
+Download: https://cdn.modrinth.com/data/HsbpdVo9/versions/HCjdv5KS/enchanted-neoforge-1.21.1-4.2.7.jar
+Licenca: LicenseRef-All-Rights-Reserved
+Codigo-fonte: https://github.com/Favouriteless/Enchanted
+
+Entity Culling | 1.12.2
+Arquivo: entityculling-neoforge-1.12.2-mc1.21.1.jar
+Projeto: https://modrinth.com/mod/entityculling
+Download: https://cdn.modrinth.com/data/NNAgCjsB/versions/8uamSG2K/entityculling-neoforge-1.12.2-mc1.21.1.jar
+Licenca: LicenseRef-tr7zw-Protective-License
+Codigo-fonte: https://github.com/tr7zw/EntityCulling
+
+Eternal Starlight | 0.9.2-hotfix+1.21.1-neoforge
+Arquivo: eternalstarlight-0.9.2-hotfix+1.21.1-neoforge.jar
+Projeto: https://modrinth.com/mod/eternal-starlight
+Download: https://cdn.modrinth.com/data/XvcfUGfB/versions/nKBrKgEI/eternalstarlight-0.9.2-hotfix%2B1.21.1-neoforge.jar
+Licenca: MIT
+Codigo-fonte: https://github.com/LeoMinecraftModding/eternal-starlight/
+
+Exposure | 1.9.21
+Arquivo: exposure-neoforge-1.21.1-1.9.21.jar
+Projeto: https://modrinth.com/mod/exposure
+Download: https://cdn.modrinth.com/data/hB899VmG/versions/tjX0GpFW/exposure-neoforge-1.21.1-1.9.21.jar
+Licenca: MIT
+Codigo-fonte: https://github.com/mortuusars/Exposure
+
+Farmer's Delight | 1.21.1-1.3.4
+Arquivo: FarmersDelight-1.21.1-1.3.4.jar
+Projeto: https://modrinth.com/mod/farmers-delight
+Download: https://cdn.modrinth.com/data/R2OftAxM/versions/XTVZDOol/FarmersDelight-1.21.1-1.3.4.jar
+Licenca: MIT
+Codigo-fonte: https://github.com/vectorwing/FarmersDelight
+
+FerriteCore | 7.0.3-neoforge
+Arquivo: ferritecore-7.0.3-neoforge.jar
+Projeto: https://modrinth.com/mod/ferrite-core
+Download: https://cdn.modrinth.com/data/uXXizFIs/versions/x7kQWVju/ferritecore-7.0.3-neoforge.jar
+Licenca: MIT
+Codigo-fonte: https://github.com/malte0811/FerriteCore
+
+Geckolib | 4.9.6
+Arquivo: geckolib-neoforge-1.21.1-4.9.6.jar
+Projeto: https://modrinth.com/mod/geckolib
+Download: https://cdn.modrinth.com/data/8BmcQJ2H/versions/k7D9pAsm/geckolib-neoforge-1.21.1-4.9.6.jar
+Licenca: MIT
+Codigo-fonte: https://github.com/bernie-g/geckolib
+
+Grappling Hook Mod | 1.21.1-v13
+Arquivo: grapplemod-neoforge-1.21.1-1.21.1-v13.jar
+Projeto: https://modrinth.com/mod/grappling-hook-mod
+Download: https://cdn.modrinth.com/data/hGWjTxOA/versions/a6eWmkUI/grapplemod-neoforge-1.21.1-1.21.1-v13.jar
+Licenca: GPL-3.0-only
+Codigo-fonte: https://github.com/yyon/grapplemod
+
+GuideME | 21.1.22
+Arquivo: guideme-21.1.22.jar
+Projeto: https://modrinth.com/mod/guideme
+Download: https://cdn.modrinth.com/data/Ck4E7v7R/versions/QeYKsstN/guideme-21.1.22.jar
+Licenca: LicenseRef-Multiple-OSS-Licenses
+Codigo-fonte: https://github.com/AppliedEnergistics/GuideME/
+
+Immersive Melodies | 0.8.5+1.21.1
+Arquivo: immersive_melodies-neoforge-0.8.5+1.21.1.jar
+Projeto: https://modrinth.com/mod/immersive-melodies
+Download: https://cdn.modrinth.com/data/TaSmHw8V/versions/otut4rwX/immersive_melodies-neoforge-0.8.5%2B1.21.1.jar
+Licenca: GPL-3.0-only
+Codigo-fonte: https://github.com/Luke100000/ImmersiveMelodies
+
+Jade 🔍 | 15.10.6+neoforge
+Arquivo: Jade-1.21.1-NeoForge-15.10.6.jar
+Projeto: https://modrinth.com/mod/jade
+Download: https://cdn.modrinth.com/data/nvQzSEkH/versions/eYz2YBGT/Jade-1.21.1-NeoForge-15.10.6.jar
+Licenca: CC-BY-NC-SA-4.0
+Codigo-fonte: https://github.com/Snownee/Jade
+
+Joy of Painting | 1.21.1-2.0.1
+Arquivo: xercapaint-neoforge-1.21.1-2.0.1.jar
+Projeto: https://modrinth.com/mod/joy-of-painting
+Download: https://cdn.modrinth.com/data/YOs4tZea/versions/73U02HbA/xercapaint-neoforge-1.21.1-2.0.1.jar
+Licenca: GPL-3.0-or-later
+Codigo-fonte: https://github.com/ercanserteli/xercamods
+
+Just Enough Items (JEI) | 19.64.0.455
+Arquivo: jei-1.21.1-neoforge-19.64.0.455.jar
+Projeto: https://modrinth.com/mod/jei
+Download: https://cdn.modrinth.com/data/u6dRKJwZ/versions/iv3KiVkE/jei-1.21.1-neoforge-19.64.0.455.jar
+Licenca: MIT
+Codigo-fonte: https://github.com/mezz/JustEnoughItems
+
+KubeJS | 2101.7.2-build.381
+Arquivo: kubejs-neoforge-2101.7.2-build.381.jar
+Projeto: https://modrinth.com/mod/kubejs
+Download: https://cdn.modrinth.com/data/umyGl7zF/versions/GDXCpKlp/kubejs-neoforge-2101.7.2-build.381.jar
+Licenca: LGPL-3.0-only
+Codigo-fonte: https://github.com/KubeJS-Mods/KubeJS
+
+L_Ender's Cataclysm | 3.33
+Arquivo: L_Ender's Cataclysm 1.21.1-3.33.jar
+Projeto: https://modrinth.com/mod/l_enders-cataclysm
+Download: https://cdn.modrinth.com/data/46KJle7n/versions/PsPYpoCC/L_Ender%27s%20Cataclysm%201.21.1-3.33.jar
+Licenca: CC-BY-NC-ND-4.0
+Codigo-fonte: https://github.com/lender544/new1.20.1/tree/master
+
+Lionfish-API | 3.1
+Arquivo: lionfishapi-3.1.jar
+Projeto: https://modrinth.com/mod/lionfish-api
+Download: https://cdn.modrinth.com/data/FoVacERa/versions/fTRMVgyZ/lionfishapi-3.1.jar
+Licenca: LGPL-3.0-only
+Codigo-fonte: https://github.com/lender544/Lionfish-API
+
+Lithium | mc1.21.1-0.15.4-neoforge
+Arquivo: lithium-neoforge-0.15.4+mc1.21.1.jar
+Projeto: https://modrinth.com/mod/lithium
+Download: https://cdn.modrinth.com/data/gvQqBUqZ/versions/DDUrRVCA/lithium-neoforge-0.15.4%2Bmc1.21.1.jar
+Licenca: LGPL-3.0-only
+Codigo-fonte: https://github.com/caffeinemc/lithium-fabric
+
+Lootr | 1.21.1-1.11.38.127
+Arquivo: lootr-neoforge-1.21.1-1.11.38.127.jar
+Projeto: https://modrinth.com/mod/lootr
+Download: https://cdn.modrinth.com/data/EltpO5cN/versions/SPOrIzX8/lootr-neoforge-1.21.1-1.11.38.127.jar
+Licenca: LicenseRef-All-Rights-Reserved
+Codigo-fonte: https://github.com/noobanidus/lootr
+
+Mekanism | 10.7.19.85
+Arquivo: Mekanism-1.21.1-10.7.19.85.jar
+Projeto: https://modrinth.com/mod/mekanism
+Download: https://cdn.modrinth.com/data/Ce6I4WUE/versions/5KzzycBT/Mekanism-1.21.1-10.7.19.85.jar
+Licenca: MIT
+Codigo-fonte: https://github.com/mekanism/Mekanism
+
+Mekanism Generators | 10.7.19.85
+Arquivo: MekanismGenerators-1.21.1-10.7.19.85.jar
+Projeto: https://modrinth.com/mod/mekanism-generators
+Download: https://cdn.modrinth.com/data/OFVYKsAk/versions/a6gl7srE/MekanismGenerators-1.21.1-10.7.19.85.jar
+Licenca: MIT
+Codigo-fonte: https://github.com/mekanism/Mekanism
+
+MezzConfig | 0.7.1
+Arquivo: mezz_config-1.21.1-neoforge-0.7.1-standalone.jar
+Projeto: https://modrinth.com/mod/mezzconfig
+Download: https://cdn.modrinth.com/data/7tEfOcA7/versions/V6oWFnxW/mezz_config-1.21.1-neoforge-0.7.1-standalone.jar
+Licenca: MIT
+Codigo-fonte: https://github.com/mezz/MezzConfig
+
+ModernFix | 5.28.0+mc1.21.1
+Arquivo: modernfix-neoforge-5.28.0+mc1.21.1.jar
+Projeto: https://modrinth.com/mod/modernfix
+Download: https://cdn.modrinth.com/data/nmDcB62a/versions/bxqTIGhS/modernfix-neoforge-5.28.0%2Bmc1.21.1.jar
+Licenca: LGPL-3.0-only
+Codigo-fonte: https://github.com/embeddedt/ModernFix
+
+Modopedia | 1.1.11
+Arquivo: modopedia-neoforge-1.21.1-1.1.11.jar
+Projeto: https://modrinth.com/mod/modopedia
+Download: https://cdn.modrinth.com/data/SYrakyVL/versions/VlvXeRGz/modopedia-neoforge-1.21.1-1.1.11.jar
+Licenca: MIT
+Codigo-fonte: https://github.com/Favouriteless/Modopedia
+
+Moonlight Lib | 1.21.1-3.9.2
+Arquivo: moonlight-1.21.1-3.9.2-neoforge.jar
+Projeto: https://modrinth.com/mod/moonlight
+Download: https://cdn.modrinth.com/data/twkfQtEc/versions/GqMmkb57/moonlight-1.21.1-3.9.2-neoforge.jar
+Licenca: LicenseRef-LGPL-with-additional-dependency-clause
+Codigo-fonte: https://github.com/MehVahdJukaar/Moonlight/tree/multi-loader
+
+Mouse Tweaks | 1.21-2.26.1-neoforge
+Arquivo: MouseTweaks-neoforge-mc1.21-2.26.1.jar
+Projeto: https://modrinth.com/mod/mouse-tweaks
+Download: https://cdn.modrinth.com/data/aC3cM3Vq/versions/9I21YYxf/MouseTweaks-neoforge-mc1.21-2.26.1.jar
+Licenca: BSD-3-Clause
+Codigo-fonte: https://github.com/YaLTeR/MouseTweaks
+
+Naturalist | 2.0.7+1.21.1-neoforge
+Arquivo: naturalist-2.0.7-neoforge-1.21.1.jar
+Projeto: https://modrinth.com/mod/naturalist
+Download: https://cdn.modrinth.com/data/F8BQNPWX/versions/9Yn8ig4c/naturalist-2.0.7-neoforge-1.21.1.jar
+Licenca: LicenseRef-Custom
+Codigo-fonte: Consulte a pagina do projeto
+
+Open Parties and Claims | neoforge-1.21.1-0.34.1
+Arquivo: open-parties-and-claims-neoforge-1.21.1-0.34.1.jar
+Projeto: https://modrinth.com/mod/open-parties-and-claims
+Download: https://cdn.modrinth.com/data/gF3BGWvG/versions/ZekDWLzZ/open-parties-and-claims-neoforge-1.21.1-0.34.1.jar
+Licenca: LGPL-3.0-only
+Codigo-fonte: https://github.com/thexaero/open-parties-and-claims
+
+oωo (owo-lib) | 0.12.15.6-beta.1+1.21
+Arquivo: owo-lib-neoforge-0.12.15.6-beta.1+1.21.jar
+Projeto: https://modrinth.com/mod/owo-lib
+Download: https://cdn.modrinth.com/data/ccKDOlHs/versions/wbdHEItB/owo-lib-neoforge-0.12.15.6-beta.1%2B1.21.jar
+Licenca: MIT
+Codigo-fonte: https://github.com/glisco03/owo-lib
+
+Paragliders | 21.1.5
+Arquivo: Paraglider-neoforge-21.1.5.jar
+Projeto: https://modrinth.com/mod/paragliders
+Download: https://cdn.modrinth.com/data/esqWA0aQ/versions/tkTruHIA/Paraglider-neoforge-21.1.5.jar
+Licenca: GPL-3.0-or-later
+Codigo-fonte: https://github.com/Tictim/Paraglider
+
+Patchouli | 1.21.1-93-neoforge
+Arquivo: Patchouli-1.21.1-93-NEOFORGE.jar
+Projeto: https://modrinth.com/mod/patchouli
+Download: https://cdn.modrinth.com/data/nU0bVIaL/versions/BIogJv2D/Patchouli-1.21.1-93-NEOFORGE.jar
+Licenca: CC-BY-NC-SA-3.0
+Codigo-fonte: https://github.com/VazkiiMods/Patchouli/
+
+ReMorphed | Identity-style Morphing, Rebuilt | 1.21-neoforge-4.2
+Arquivo: remorphed-4.2.jar
+Projeto: https://modrinth.com/mod/remorphed
+Download: https://cdn.modrinth.com/data/8aeV5uJW/versions/JcEPAMP3/remorphed-4.2.jar
+Licenca: LGPL-3.0-or-later
+Codigo-fonte: https://github.com/ToCraft/Remorphed
+
+Resourceful Config | 3.0.11
+Arquivo: resourcefulconfig-neoforge-1.21-3.0.11.jar
+Projeto: https://modrinth.com/mod/resourceful-config
+Download: https://cdn.modrinth.com/data/M1953qlQ/versions/lSbyRD6v/resourcefulconfig-neoforge-1.21-3.0.11.jar
+Licenca: MIT
+Codigo-fonte: https://github.com/Team-Resourceful/Resourceful-Config
+
+Resourceful Lib | 3.0.12
+Arquivo: resourcefullib-neoforge-1.21-3.0.12.jar
+Projeto: https://modrinth.com/mod/resourceful-lib
+Download: https://cdn.modrinth.com/data/G1hIVOrD/versions/x99nCLTm/resourcefullib-neoforge-1.21-3.0.12.jar
+Licenca: MIT
+Codigo-fonte: https://github.com/Team-Resourceful/ResourcefulLib
+
+Rhino | 2101.2.7-build.85+Rhino-1.21
+Arquivo: rhino-2101.2.7-build.85.jar
+Projeto: https://modrinth.com/mod/rhino
+Download: https://cdn.modrinth.com/data/sk9knFPE/versions/cQ4POTah/rhino-2101.2.7-build.85.jar
+Licenca: MPL-2.0
+Codigo-fonte: https://github.com/KubeJS-Mods/Rhino
+
+Ribbits | 4.1.6
+Arquivo: Ribbits-1.21.1-NeoForge-4.1.6.jar
+Projeto: https://modrinth.com/mod/ribbits
+Download: https://cdn.modrinth.com/data/8YcE8y4T/versions/XrUKaWrw/Ribbits-1.21.1-NeoForge-4.1.6.jar
+Licenca: LGPL-3.0-only
+Codigo-fonte: https://github.com/yungnickyoung/Ribbits
+
+Simple Voice Chat | neoforge-1.21.1-2.6.22
+Arquivo: voicechat-neoforge-1.21.1-2.6.22.jar
+Projeto: https://modrinth.com/mod/simple-voice-chat
+Download: https://cdn.modrinth.com/data/9eGKb6K1/versions/2s7zUspF/voicechat-neoforge-1.21.1-2.6.22.jar
+Licenca: LicenseRef-All-Rights-Reserved
+Codigo-fonte: https://github.com/henkelmax/simple-voice-chat
+
+Sodium | mc1.21.1-0.8.13-neoforge
+Arquivo: sodium-neoforge-0.8.13+mc1.21.1.jar
+Projeto: https://modrinth.com/mod/sodium
+Download: https://cdn.modrinth.com/data/AANobbMI/versions/uMOpc5uV/sodium-neoforge-0.8.13%2Bmc1.21.1.jar
+Licenca: LicenseRef-Polyform-Shield-1.0.0
+Codigo-fonte: https://github.com/CaffeineMC/sodium
+
+Sophisticated Backpacks | 1.21.1-3.26.23.2263
+Arquivo: sophisticatedbackpacks-1.21.1-3.26.23.2263.jar
+Projeto: https://modrinth.com/mod/sophisticated-backpacks
+Download: https://cdn.modrinth.com/data/TyCTlI4b/versions/8YikAvYD/sophisticatedbackpacks-1.21.1-3.26.23.2263.jar
+Licenca: LicenseRef-All-Rights-Reserved
+Codigo-fonte: https://github.com/P3pp3rF1y/SophisticatedBackpacks
+
+Sophisticated Core | 1.21.1-1.5.44.2506
+Arquivo: sophisticatedcore-1.21.1-1.5.44.2506.jar
+Projeto: https://modrinth.com/mod/sophisticated-core
+Download: https://cdn.modrinth.com/data/nmoqTijg/versions/rgBL8ySN/sophisticatedcore-1.21.1-1.5.44.2506.jar
+Licenca: LicenseRef-All-Rights-Reserved
+Codigo-fonte: https://github.com/P3pp3rF1y/SophisticatedCore
+
+StateObserver | 1.6.4
+Arquivo: stateobserver-neoforge-1.21.1-1.6.4.jar
+Projeto: https://modrinth.com/mod/stateobserver
+Download: https://cdn.modrinth.com/data/D1lhcTKz/versions/UBLIkKTR/stateobserver-neoforge-1.21.1-1.6.4.jar
+Licenca: LGPL-3.0-or-later
+Codigo-fonte: https://github.com/Favouriteless/StateObserver
+
+Storage Drawers | 1.21.1-13.11.4
+Arquivo: StorageDrawers-neoforge-1.21.1-13.11.4.jar
+Projeto: https://modrinth.com/mod/storagedrawers
+Download: https://cdn.modrinth.com/data/guitPqEi/versions/px0CCB06/StorageDrawers-neoforge-1.21.1-13.11.4.jar
+Licenca: MIT
+Codigo-fonte: https://github.com/jaquadro/StorageDrawers
+
+Supplementaries | 1.21.1-4.1.4
+Arquivo: supplementaries-1.21.1-4.1.4-neoforge.jar
+Projeto: https://modrinth.com/mod/supplementaries
+Download: https://cdn.modrinth.com/data/fFEIiSDQ/versions/JuYIXjpy/supplementaries-1.21.1-4.1.4-neoforge.jar
+Licenca: LicenseRef-Supplementaries-Team-License
+Codigo-fonte: https://github.com/MehVahdJukaar/Supplementaries
+
+The Aether | 1.21.1-1.5.10-neoforge
+Arquivo: aether-1.21.1-1.5.10-neoforge.jar
+Projeto: https://modrinth.com/mod/aether
+Download: https://cdn.modrinth.com/data/YhmgMVyu/versions/K5X5qMwG/aether-1.21.1-1.5.10-neoforge.jar
+Licenca: LicenseRef-Custom
+Codigo-fonte: https://github.com/The-Aether-Team/The-Aether
+
+The Twilight Forest | 4.8.3345
+Arquivo: twilightforest-1.21.1-4.8.3345-universal.jar
+Projeto: https://www.curseforge.com/minecraft/mc-mods/the-twilight-forest
+Download: https://edge.forgecdn.net/files/7797/302/twilightforest-1.21.1-4.8.3345-universal.jar
+Licenca: LGPL-2.1-only
+Codigo-fonte: https://github.com/TeamTwilight/twilightforest
+
+Waystones | 21.1.47+neoforge-1.21.1
+Arquivo: waystones-neoforge-1.21.1-21.1.47.jar
+Projeto: https://modrinth.com/mod/waystones
+Download: https://cdn.modrinth.com/data/LOpKHB2A/versions/sE6fMBGR/waystones-neoforge-1.21.1-21.1.47.jar
+Licenca: LicenseRef-All-Rights-Reserved
+Codigo-fonte: https://github.com/TwelveIterations/Waystones
+
+woodwalkers | 1.21-neoforge-5.8.13
+Arquivo: walkers-5.8.13.jar
+Projeto: https://modrinth.com/mod/woodwalkers
+Download: https://cdn.modrinth.com/data/Sr1HeD8z/versions/k5PBmBwF/walkers-5.8.13.jar
+Licenca: MIT
+Codigo-fonte: https://github.com/ToCraft/woodwalkers-mod
+
+Xaero's Minimap | neoforge-1.21.1-26.6.0
+Arquivo: xaerominimap-neoforge-1.21.1-26.6.0.jar
+Projeto: https://modrinth.com/mod/xaeros-minimap
+Download: https://cdn.modrinth.com/data/1bokaNcj/versions/irjR7dHk/xaerominimap-neoforge-1.21.1-26.6.0.jar
+Licenca: LicenseRef-All-Rights-Reserved
+Codigo-fonte: Consulte a pagina do projeto
+
+Xaero's World Map | neoforge-1.21.1-1.47.0
+Arquivo: xaeroworldmap-neoforge-1.21.1-1.47.0.jar
+Projeto: https://modrinth.com/mod/xaeros-world-map
+Download: https://cdn.modrinth.com/data/NcUtCpym/versions/SnQ4SoDe/xaeroworldmap-neoforge-1.21.1-1.47.0.jar
+Licenca: LicenseRef-All-Rights-Reserved
+Codigo-fonte: Consulte a pagina do projeto
+
+YetAnotherConfigLib (YACL) | 3.8.2+1.21.1-neoforge
+Arquivo: yet_another_config_lib_v3-3.8.2+1.21.1-neoforge.jar
+Projeto: https://modrinth.com/mod/yacl
+Download: https://cdn.modrinth.com/data/1eAoo2KR/versions/7TVdVtxF/yet_another_config_lib_v3-3.8.2%2B1.21.1-neoforge.jar
+Licenca: LGPL-3.0-or-later
+Codigo-fonte: https://github.com/isXander/YetAnotherConfigLib
+
+YUNG's API | 1.21.1-NeoForge-5.1.9
+Arquivo: YungsApi-1.21.1-NeoForge-5.1.9.jar
+Projeto: https://modrinth.com/mod/yungs-api
+Download: https://cdn.modrinth.com/data/Ua7DFN59/versions/2prKITKh/YungsApi-1.21.1-NeoForge-5.1.9.jar
+Licenca: LGPL-3.0-only
+Codigo-fonte: https://github.com/YUNG-GANG/YUNGs-API

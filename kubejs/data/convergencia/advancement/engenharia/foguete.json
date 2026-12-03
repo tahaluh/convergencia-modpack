@@ -1,0 +1,28 @@
+{
+  "display": {
+    "icon": {
+      "id": "ad_astra:tier_1_rocket"
+    },
+    "title": "Contagem regressiva",
+    "description": "Prepare traje, oxigenio e combustivel antes de lancar seu primeiro foguete.",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "obter": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ad_astra:tier_1_rocket"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "parent": "convergencia:engenharia/construcao"
+}

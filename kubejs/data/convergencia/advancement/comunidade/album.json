@@ -1,0 +1,28 @@
+{
+  "display": {
+    "icon": {
+      "id": "exposure:album"
+    },
+    "title": "Álbum da temporada",
+    "description": "Monte um album com as fotos. Guardem o album cheio; usem outro vazio no trofeu.",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "obter": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "exposure:album"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "parent": "convergencia:comunidade/foto"
+}

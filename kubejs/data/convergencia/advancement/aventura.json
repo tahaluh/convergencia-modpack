@@ -1,0 +1,19 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:diamond_sword"
+    },
+    "title": "Expedições",
+    "description": "Reservem as primeiras visitas e os grandes chefes para o dia do grupo.",
+    "frame": "task",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "inicio": {
+      "trigger": "minecraft:tick"
+    }
+  },
+  "parent": "convergencia:inicio"
+}

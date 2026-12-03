@@ -1,0 +1,28 @@
+{
+  "display": {
+    "icon": {
+      "id": "ae2:controller"
+    },
+    "title": "O computador da base",
+    "description": "Construa um ME Controller. Conecte o armazenamento e planeje autocrafts.",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "obter": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ae2:controller"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "parent": "convergencia:industria/circuitos"
+}

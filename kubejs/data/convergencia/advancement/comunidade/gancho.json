@@ -1,0 +1,28 @@
+{
+  "display": {
+    "icon": {
+      "id": "grapplemod:grapplinghook"
+    },
+    "title": "Uma fuga diferente",
+    "description": "Prepare seu Grappling Hook e construa um percurso de obstaculos.",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "obter": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "grapplemod:grapplinghook"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "parent": "convergencia:comunidade"
+}

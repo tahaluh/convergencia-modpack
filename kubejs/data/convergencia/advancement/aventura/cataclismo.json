@@ -1,0 +1,28 @@
+{
+  "display": {
+    "icon": {
+      "id": "cataclysm:ignitium_ingot"
+    },
+    "title": "Preparados para Ignis?",
+    "description": "Venca os desafios de Cataclysm e obtenha Ignitium.",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "obter": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "cataclysm:ignitium_ingot"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "parent": "convergencia:aventura/estrelas"
+}

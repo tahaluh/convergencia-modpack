@@ -1,0 +1,28 @@
+{
+  "display": {
+    "icon": {
+      "id": "enchanted:attuned_stone"
+    },
+    "title": "O primeiro círculo",
+    "description": "Produza uma Attuned Stone do Enchanted e consulte seu guia de bruxaria.",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "obter": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "enchanted:attuned_stone"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "parent": "convergencia:magia/livro"
+}

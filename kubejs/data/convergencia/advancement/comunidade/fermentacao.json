@@ -1,0 +1,28 @@
+{
+  "display": {
+    "icon": {
+      "id": "brewinandchewin:keg"
+    },
+    "title": "A taverna da turma",
+    "description": "Construa um barril do Brewin and Chewin e experimente suas receitas.",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "obter": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "brewinandchewin:keg"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "parent": "convergencia:comunidade"
+}

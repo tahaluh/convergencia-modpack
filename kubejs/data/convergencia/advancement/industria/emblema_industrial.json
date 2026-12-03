@@ -1,0 +1,31 @@
+{
+  "display": {
+    "icon": {
+      "id": "kubejs:emblema_industrial"
+    },
+    "title": "Potência coletiva",
+    "description": "Combine as conquistas industriais na receita do Emblema Industrial.",
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "obter": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "kubejs:emblema_industrial"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "parent": "convergencia:industria/polonio",
+  "rewards": {
+    "experience": 100
+  }
+}

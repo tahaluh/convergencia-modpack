@@ -1,0 +1,15 @@
+mods/
+assets/
+libraries/
+versions/
+logs/
+saves/
+sklauncher/
+*.jar
+*.part
+*.zip
+launcher_profiles.json
+servers.dat
+convergencia/runtime/
+convergencia/backups/
+__pycache__/

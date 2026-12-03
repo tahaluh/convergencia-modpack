@@ -1,0 +1,28 @@
+AJUSTES DO CONVERGENCIA 2.0
+
+JARs originais sem alteracoes. Scripts e objetivos proprios via KubeJS.
+EMI 1.1.24 + JEI 19.64.0.455. Chipped e TMRV nao incluidos.
+
+1. Dragon Mounts Remastered 1.9.2:
+kubejs/assets/dmr/animations/dragon.animation.json substitui o recurso original.
+Removida a entrada tail_turn, nao referenciada pelas classes e com variaveis
+invalidas. Outras animacoes preservadas. Copyright 2025 Wyrmheart Team.
+Licenca PolyForm Noncommercial 1.0.0 em licencas/DragonMounts-LICENSE.md.txt.
+Fonte: https://github.com/Wyrmheart-Team/Dragon_Mounts_Remastered
+
+2. Critters and Companions 2.7.0:
+kubejs/assets/crittersandcompanions/animations/entity/baby_snail.animation.json
+substitui o recurso original. Na animacao sit, alguns vetores numericos
+continham a palavra easeInOutSine em vez de numeros. Esses vetores foram
+substituidos por transformacoes neutras: rotacao/posicao zero e escala um.
+As demais animacoes foram preservadas. Recurso derivado do projeto original;
+creditos aos autores de Critters and Companions. A mudanca e apenas cosmetica.
+Projeto: https://modrinth.com/mod/critters-and-companions
+
+3. Equipes: OPAC com claims desativados; posicoes do time e aliancas mutuas
+compartilhadas por padrao. Radar comum Xaero desligado por perfil do servidor.
+
+4. Transformacoes: equipamento e nome ocultos; sem bonus de saude/armadura;
+Wither, Dragon e Warden bloqueados. Voo requer minecraft:end/kill_dragon.
+
+5. Simple Voice Chat: 32 blocos de alcance normal, sussurro de 8, UDP 24454.

@@ -1,0 +1,28 @@
+{
+  "display": {
+    "icon": {
+      "id": "farmersdelight:cooking_pot"
+    },
+    "title": "Cozinha comunitária",
+    "description": "Construa um Cooking Pot do Farmers Delight e prepare comida para a expedicao.",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "obter": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "farmersdelight:cooking_pot"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "parent": "convergencia:comunidade/album"
+}

@@ -1,0 +1,28 @@
+{
+  "display": {
+    "icon": {
+      "id": "aether:ambrosium_shard"
+    },
+    "title": "Acima das nuvens",
+    "description": "Explore o Aether e encontre Ambrosium.",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "obter": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "aether:ambrosium_shard"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "parent": "convergencia:aventura/crepusculo"
+}

@@ -1,0 +1,11 @@
+{
+  "launcher": {
+    "url": "https://skmedix.pl/binaries/skl/3.2.18/SKlauncher-3.2.18.jar",
+    "sha256": "25a73e3770a1d8d14bce53e8920e2e893aacc3c715d0fb22f878ef2090d03863"
+  },
+  "loader": {
+    "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/21.1.268/neoforge-21.1.268-installer.jar",
+    "sha256": "6e9da1f350ab34b303ebdec2d446389bd176632d84b61f7ba52eb5a80086c8ff"
+  },
+  "server_manifest": "https://raw.githubusercontent.com/tahaluh/convergencia-modpack/main/servidor.json"
+}

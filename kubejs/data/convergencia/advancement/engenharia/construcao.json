@@ -1,0 +1,28 @@
+{
+  "display": {
+    "icon": {
+      "id": "buildinggadgets2:gadget_building"
+    },
+    "title": "Uma base digna dos seis",
+    "description": "Use o Building Gadget para ajudar a construir a base e a fabrica.",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "obter": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "buildinggadgets2:gadget_building"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "parent": "convergencia:engenharia/motor"
+}
