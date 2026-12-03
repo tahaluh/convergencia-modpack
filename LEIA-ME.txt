@@ -1,0 +1,31 @@
+CONVERGENCIA - WINDOWS
+Minecraft 1.21.1 | Industria, magia, animais e aventura
+
+COMO COMEÇAR
+1. Extraia o ZIP inteiro numa pasta, por exemplo Documentos\Convergencia.
+2. Abra JOGAR.bat. Não abra o arquivo de dentro do ZIP.
+3. Aguarde os downloads. Java, launcher, NeoForge e os 74 mods são preparados.
+4. No SKlauncher, entre na sua conta Microsoft com Minecraft Java.
+5. Selecione Convergencia 2.0 e clique Jogar.
+
+PARA JOGAR DE NOVO
+Abra JOGAR.bat ou o atalho Convergencia na área de trabalho.
+Não precisa baixar tudo novamente. Mantenha a pasta jogo junto de JOGAR.bat.
+
+SERVIDOR DA TURMA
+Abra Multijogador no dia do encontro.
+O servidor será adicionado automaticamente quando o endereço público estiver
+disponível, se você ainda não tiver uma lista de servidores nesta instalação.
+Se ele não aparecer, peça o endereço ao dono e use Conexão direta.
+Não use 127.0.0.1:25565: esse endereço é só o teste no PC do dono.
+
+REQUISITOS
+Windows 10/11 de 64 bits, 8 GB de RAM ou mais e 6 GB livres no disco.
+A primeira instalação precisa de internet e pode baixar cerca de 1 a 2 GB.
+Com 8 GB de RAM, o jogo usa 4 GB; com 16 GB ou mais, usa 5 GB.
+Comece sem shaders. As configurações iniciais já usam 6 chunks.
+
+SE DER ERRO
+Confira sua internet e abra JOGAR.bat novamente para retomar.
+Se continuar, envie jogo\convergencia\instalacao.log para quem montou o pack.
+O instalador não compra Minecraft nem fornece uma conta.

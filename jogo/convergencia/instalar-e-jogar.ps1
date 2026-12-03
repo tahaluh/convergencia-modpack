@@ -29,15 +29,21 @@ function Write-NbtString($Writer, $Text) {
 }
 
 try {
-    Write-Host 'Convergencia 2.0 - preparando o jogo. Na primeira vez, os downloads podem demorar.'
+    Start-Transcript -Path (Join-Path $PSScriptRoot 'instalacao.log') -Append | Out-Null
+    Write-Host ''
+    Write-Host 'CONVERGENCIA - INSTALAR E JOGAR'
+    Write-Host 'Na primeira vez, aguarde os downloads. Nas proximas, use o mesmo JOGAR.bat.'
+    Write-Host ''
     $Meta = Get-Content (Join-Path $PSScriptRoot 'downloads.json') -Raw -Encoding UTF8 | ConvertFrom-Json
     $Mods = @(Get-Content (Join-Path $PSScriptRoot 'mods.lock.json') -Raw -Encoding UTF8 | ConvertFrom-Json)
     $Index = 0
     foreach ($Mod in $Mods) {
         $Index++
-        Write-Host "[$Index/$($Mods.Count)] $($Mod.name)"
+        Write-Progress -Activity 'Preparando os mods da turma' -Status "$Index de $($Mods.Count): $($Mod.name)" -PercentComplete (($Index / $Mods.Count) * 100)
         Get-CheckedFile $Mod.url (Join-Path (Join-Path $Root 'mods') $Mod.filename) $Mod.sha512 'SHA512'
     }
+    Write-Progress -Activity 'Preparando os mods da turma' -Completed
+    Write-Host 'Mods conferidos. Preparando o Minecraft e o launcher...'
     Get-CheckedFile $Meta.loader.url (Join-Path $PSScriptRoot 'neoforge-installer.jar') $Meta.loader.sha256 'SHA256'
     $Launcher = Join-Path $PSScriptRoot 'SKlauncher-3.2.18.jar'
     Get-CheckedFile $Meta.launcher.url $Launcher $Meta.launcher.sha256 'SHA256'
@@ -58,6 +64,10 @@ try {
     $Pack.javaArgs = "-Xms1G -Xmx$Ram -XX:+UseG1GC"
     $Profiles | Add-Member -NotePropertyName selectedProfile -NotePropertyValue 'convergencia-2-0' -Force
     [IO.File]::WriteAllText($ProfilesFile, ($Profiles | ConvertTo-Json -Depth 100), (New-Object Text.UTF8Encoding($false)))
+    $OptionsFile = Join-Path $Root 'options.txt'
+    if (-not (Test-Path $OptionsFile)) {
+        [IO.File]::WriteAllText($OptionsFile, "lang:pt_br`nrenderDistance:6`nsimulationDistance:4`n", (New-Object Text.UTF8Encoding($false)))
+    }
     try {
         $Server = Invoke-RestMethod -Uri $Meta.server_manifest -UserAgent $Agent
         if ($Server.endereco) {
@@ -77,7 +87,18 @@ try {
             }
         } else { Write-Host 'O dono ainda esta preparando o endereco publico. O jogo ja pode abrir.' }
     } catch { Write-Host 'Nao consegui consultar o endereco do servidor. O jogo ja pode abrir.' }
-    Write-Host 'Abrindo SKlauncher. Entre na sua conta Microsoft e escolha Convergencia 2.0.'
+    try {
+        $Desktop = [Environment]::GetFolderPath('Desktop')
+        $Shell = New-Object -ComObject WScript.Shell
+        $Shortcut = $Shell.CreateShortcut((Join-Path $Desktop 'Convergencia.lnk'))
+        $Shortcut.TargetPath = Join-Path (Split-Path -Parent $Root) 'JOGAR.bat'
+        $Shortcut.WorkingDirectory = Split-Path -Parent $Root
+        $Shortcut.Description = 'Abrir Convergencia 2.0'
+        $Shortcut.Save()
+    } catch { Write-Host 'Use JOGAR.bat para abrir novamente.' }
+    Write-Host ''
+    Write-Host 'PRONTO! Abrindo SKlauncher.'
+    Write-Host 'Entre na sua conta Microsoft, selecione Convergencia 2.0 e clique Jogar.'
     $Info = New-Object Diagnostics.ProcessStartInfo
     $Info.FileName = $Pack.javaDir
     $Info.Arguments = '-jar "' + $Launcher + '" --workDir "' + $Root + '"'
@@ -87,4 +108,6 @@ try {
 } catch {
     Write-Host "Falha: $($_.Exception.Message)" -ForegroundColor Red
     exit 1
+} finally {
+    try { Stop-Transcript | Out-Null } catch {}
 }
